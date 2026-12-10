@@ -4,13 +4,18 @@ Our RoboBoat protoype is an unmanned RC boat with autonomous capabilities which 
 
 This repository is the documentation of our work including tutorials for future contributors.
 
-<img src="https://github.com/cpptromar/RoboBoat/blob/main/docs/images-and-videos/Hull-on-Water.jpg" width="500" alt="RoboBoat on Water">
+<div align="center">
+<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Hull-on-Water.jpg" width="500" alt="RoboBoat on Water">
+
+_RoboBoat on Water_
+
+</div>
 
 ## Hardware
 
 The RoboBoat's hardware can be categorized into these systems:
 ### 1. Cybersystem
-- Controls System
+- Controls System ([Learn more...](docs/Hardware/Controls-System/Controls-System.md))
   - Pixhawk 2.4.8 B-CUBE Flight Controller
   - B-CUBE M8N GPS with Compass Module
   - 3DR 500MW 915 Radio Telemetry Kit (Air Module)
@@ -45,7 +50,13 @@ The parts of the cybersystem architecture are organized in this diagram:
 - Catamaran-style Dual Hulls
 - Plastic Enclosure
 - All of the parts from the cybersystem
-<img src="https://github.com/cpptromar/RoboBoat/blob/main/docs/images-and-videos/Separate-Hull-and-Enclosure.jpg" width="600" alt="Hulls and Enclosure">
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Separate-Hull-and-Enclosure.jpg" width="600" alt="Hulls and Enclosure">
+
+_Dual Hulls and Enclosure_
+
+</div>
 
 ## Firmware
 The central component of the boat is the Pixhawk 2.4.8 flight controller, and it performs the essential control functions. It uses the [ArduPilot Rover](https://ardupilot.org/rover/index.html) ([stable version 4.6.3 prebuilt fmuv3 binary firmware](https://firmware.ardupilot.org/Rover/stable-4.6.3/fmuv3/ardurover.apj)) flashed into it, but it is unnecessary to download/flash it again since the firmware has already been flashed onto the Pixhawk
