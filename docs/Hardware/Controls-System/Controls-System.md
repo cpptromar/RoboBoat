@@ -7,7 +7,7 @@ This is documentation for the Controls System which includes:
 - Flysky FS-iA6B RC Receiver
 
 ## Pixhawk 2.4.8 B-CUBE Flight Controller
-The Pixhawk the central componenent that the controls system and the whole RoboBoat relies on. The top has Molex Picoblade ports which have varying numbers of pins. This is where the GPS/compass module, radio telemetry module, safety switch, and power module are connected. It was purchased from Ali Express and [here](docs/manuals/Pixhawk 2.4.8 + M8N GPS Details - 2 4 8 Simple Set A from DroneHub Store - AliExpress.pdf) is information from the seller in PDF form.
+The Pixhawk the central componenent that the controls system and the whole RoboBoat relies on. The top has Molex Picoblade ports which have varying numbers of pins. This is where the GPS/compass module, radio telemetry module, safety switch, and power module are connected. It was purchased from Ali Express and [here](docs/manuals/Pixhawk%202.4.8%20+%20M8N%20GPS%20Details%20-%202%204%208%20Simple%20Set%20A%20from%20DroneHub%20Store%20-%20AliExpress.pdf) is information from the seller in PDF form.
 
 <div align="center">
 <img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Pixhawk-Main.jpg" width="300" alt="Pixhawk and Ports">
