@@ -10,7 +10,7 @@ This is documentation for the Controls System which includes:
 This is the central componenent that the controls system and the whole RoboBoat relies on.
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Pixhawk-Main.jpg" width="600" alt="Pixhawk">
+<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Pixhawk-Main.jpg" width="300" alt="Pixhawk">
 
 _Pixhawk_
 
