@@ -1,2 +1,2 @@
 # Hardware Documentation
-This folder contains the subfolders and documentation for the RoboBoat's hardware parts. Some parts may overlap and be included in multiple systems.
+This folder contains the subfolders and documentation for the RoboBoat's hardware parts. Some parts may overlap and be included in multiple systems. The full list of hardware purchases and their sources can be downloaded [here](https://github.com/cpptromar/RoboBoat/blob/main/docs/Hardware/Hardware-List.xlsx).
