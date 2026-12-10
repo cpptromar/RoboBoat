@@ -75,15 +75,15 @@ The central component of the boat is the Pixhawk 2.4.8 flight controller, and it
 
 ## Getting Started
 1. Software Installation
-- Install [Mission Planner](https://firmware.ardupilot.org/Tools/MissionPlanner/)
-  - We used [version 1.3.83](https://firmware.ardupilot.org/Tools/MissionPlanner/MissionPlanner-1.3.83.msi)
-  - It is essential for the configuration of the Ardupilot firmware, and provides a convenient GUI for users to interface with the Pixhawk functions including the GPS-based waypoint navigation
+  - Install [Mission Planner](https://firmware.ardupilot.org/Tools/MissionPlanner/)
+    - We used [version 1.3.83](https://firmware.ardupilot.org/Tools/MissionPlanner/MissionPlanner-1.3.83.msi)
+    - It is essential for the configuration of the Ardupilot firmware, and provides a convenient GUI for users to interface with the Pixhawk functions including the GPS-based waypoint navigation
 
 2. Connect the Pixhawk to Computer
-- Two methods: Wired or Wireless (not both)
-  - Wired: Use the micro-USB to USB cable to connect the Pixhawk's micro-USB port to the computer's USB port
-    - Recommended if you just want to configure the firmware/software. Can't take the boat for navigation tests when the Pixhawk is stuck to the ground control station.
-  - Wireless: Plug the radio telemetry kit's ground module into the computer's USB port. It will connect wirelessly to its paired counterpart that is already connected to the Pixhawk.
+  - Two methods: Wired or Wireless (not both)
+    - Wired: Use the micro-USB to USB cable to connect the Pixhawk's micro-USB port to the computer's USB port
+      - Recommended if you just want to configure the firmware/software. Can't take the boat for navigation tests when the Pixhawk is stuck to the ground control station.
+    - Wireless: Plug the radio telemetry kit's ground module into the computer's USB port. It will connect wirelessly to its paired counterpart that is already connected to the Pixhawk.
 
 3. For safety, ensure the E-stop button is pressed down into the open position so no power can flow through it.
 
