@@ -2,7 +2,7 @@
 
 Our RoboBoat protoype is an unmanned RC boat with autonomous capabilities which is otherwise known as an Autonomous Surface Vehicle (ASV). Designed and constructed for our Cal Poly Pomona Senior Design Project, it is intended to be a foundation for creating an eligible competitor for the RoboBoat competition.  The boat's current autonomy level is classified as low since it operates using GPS-based waypoint navigation and has an RC override for users to take control at any time.  However, planned future improvements will increase the autonomy level with the addition of object detection and object avoidance capabilities.
 
-This repository is the documentation of our work including tutorials for future contributors.
+This repository is the documentation of our work including tutorials for future contributors. Search through all folders and files in this repository for information.
 
 <div align="center">
 <img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Hull-on-Water.jpg" width="500" alt="RoboBoat on Water">
@@ -96,6 +96,40 @@ The central component of the boat is the Pixhawk 2.4.8 flight controller, and it
     - Thrusters should make a sustained 2-beep sound pattern which means that they are receiving proper signal from the Pixhawk
 
 7. Open Mission Planner on the computer and connect to the Pixhawk
+    - Ensure that the computer has the proper COM port drivers. If it doesn't, install the [CP210x USB to UART Bridge driver](https://www.silabs.com/software-and-tools/usb-to-uart-bridge-vcp-drivers?tab=downloads)
+    - In the top right corner of Mission Planner, choose the COM port in which Ardupilot/vehicle is detected
+    - Choose the correct BAUD rate
+      - If Pixhawk is connected to the computer through wired method, BAUD rate is 115200
+      - If Pixhawk is connected to the computer through wired method, BAUD rate is 57600
+    - Click the connect button
+
+8. Turn on the RC remote
+    - First, ensure all switches at the top are at their topmost positions and the left joystick is in the down position
+    - Switch the bottom right POWER switch up into ON mode
+
+9. Look at the HUD screen in the top left side of Mission Planner. It should look like a simulation of sky and grass with DISARMED in red text on it.  If the lower right corner of the HUD says "Not Ready to Arm", click that text to see what needs to be fixed and fix that.
+
+10. Once "Ready to Arm", flip SWD switch down to switch the Pixhawk from DISARMED to ARMED
+    - SWD switch is located at top right of RC remote
+    - Mission Planner's HUD text should now say ARMED
+    - SWD can be flipped back up at any time set Emergency Motor Stop and disable the thrusters. It will stay disabled until SWD is flipped back down to ARM.
+    - Whenever the Pixhawk is initially armed, it will set its current location (as detected by GPS) to HOME location
+      - If indoors or poor connection to satellites, the GPS will not work
+
+11. Boat is now in MANUAL mode and the RC remote's right joystick is capable of controlling the speed (up to 70% of maximum thruster output) and direction (forward, backward, left, or right) of the boat through propulsion
+
+12. Use AUTO mode
+    - Click PLAN tab at the top
+    - Use GUI to add commands and set waypoint locations
+    - Write to Pixhawk
+    - Flip SWC all the way down to activate the AUTO mode. The boat should immediately start following the commands in order
+
+13. When done with trips, retrieve the boat back to land. Press the E-stop button, turn off the RC remote, click disconnect in Mission Planner, and disconnect from the battery.
+
+14. After all the trips are done, logs can be extracted to get quantifiable data and results about the testing. In the DATA tab and under the HUD, find the white tabs that say "Telemetry Logs" and "DataFlash Logs". Select the options to extract the logs for each
+    - While telemetry logs can be found in your computer's local files, dataflash logs are stored on the Pixhawk's SD card.  Connect the Pixhawk to the computer through wired method before trying to extract datafalsh logs
+
+15. If you want to make any configuation changes, check official [Ardupilot](https://ardupilot.org/rover/) and [Mission Planner](https://ardupilot.org/planner/index.html) documentation for help. Since Ardupilot/Mission Planner are both popular and open-source, it's also easy and possible to search elsewhere online for how and which parameters should be changed.
 
 ## Contribution
 
