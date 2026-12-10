@@ -9,15 +9,43 @@ This repository is the documentation of our work including tutorials for future 
 ## Hardware
 
 The RoboBoat's hardware can be categorized into these systems:
-# 1. Cybersystem
-   - Controls System
-   - Power System
-     - Low Power System
-	 - High Power System
-   - Ground Control Station
-   - Propulsion System
-#2. Physical Hull System
+### 1. Cybersystem
+- Controls System
+  - Pixhawk 2.4.8 B-CUBE Flight Controller
+  - B-CUBE M8N GPS with Compass Module
+  - 3DR 500MW 915 Radio Telemetry Kit (Air Module)
+  - Safety Switch with LED
+  - Flysky FS-iA6B RC Receiver
+- Propulsion System
+  - APISQUEEN 2-6S 45A Waterproof Bidirectional ESCs
+  - APISQUEEN U01 12V~16V 2Kg Thrust Brushless Underwater Thrusters
+- Power System
+  - Low Power System
+    - 12.8V 30Ah LiFePO4 Battery
+    - Low Power System
+    - DC Buck Converter
+    - Fuse Block/Negative Bus
+    - HolyBro PM07 Power Module
+    - Controls System
+  - High Power System
+    - Fuses (2A, 50A)
+    - Emergency Stop (E-stop) button
+    - Solenoid and Diode
+    - Propulsion System
+- Ground Control Station
+  - RC Remote
+  - Windows Laptop
+  - 3DR 500MW 915 Radio Telemetry Kit (Ground Module)
 
+The parts of the cybersystem architecture are organized in this diagram:
+![Cybersystem Diagram](docs/images-and-videos/RoboBoat-Cybersystem-Diagram.png)
+
+### 2. Physical System
+
+- Catamaran-style Dual Hulls
+- Plastic Enclosure
+- All of the parts from the cybersystem
+<img src="https://github.com/cpptromar/RoboBoat/blob/main/docs/images-and-videos/Separate-Hull-and-Enclosure.jpg" width="600" alt="Hulls and Enclosure">
 
 ## Firmware
 The central component of the boat is the Pixhawk 2.4.8 flight controller, and it performs the essential control functions. It uses the [ArduPilot Rover](https://ardupilot.org/rover/index.html) ([stable version 4.6.3 prebuilt fmuv3 binary firmware](https://firmware.ardupilot.org/Rover/stable-4.6.3/fmuv3/ardurover.apj)) flashed into it, but it is unnecessary to download/flash it again since the firmware has already been flashed onto the Pixhawk
