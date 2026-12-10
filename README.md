@@ -12,6 +12,7 @@ _RoboBoat in Puddingstone Reservoir at Frank G. Bonelli Regional Park_
 </div>
 
 ## Hardware
+The full list of hardware purchases and their sources can be downloaded [here](https://github.com/cpptromar/RoboBoat/blob/main/docs/Hardware/Hardware-List.xlsx).
 
 The RoboBoat's hardware can be categorized into these systems:
 ### 1. Cybersystem
@@ -48,6 +49,7 @@ The parts of the cybersystem architecture are organized in this diagram:
 ### 2. Physical System
 
 - Catamaran-style Dual Hulls
+  - Made of XPS foam, epoxy, fiberglass, and aluminum T-rails
 - Plastic Enclosure
 - All of the parts from the cybersystem
 
@@ -66,16 +68,34 @@ _Cybersystem Wiring_
 
 </div>
 
+All parts of the cybersystem should be secured inside the enclosure except the thrusters and where they're connected to the ESCs. The thrusters and 3D-printed mounts should be secured to the bottom of the rear railing. Using the brackets at the bottom sides, the enclosure should be bolted onto the rails that hold the two hulls together.
+
 ## Firmware
 The central component of the boat is the Pixhawk 2.4.8 flight controller, and it performs the essential control functions. It uses the [ArduPilot Rover](https://ardupilot.org/rover/index.html) ([stable version 4.6.3 prebuilt fmuv3 binary firmware](https://firmware.ardupilot.org/Rover/stable-4.6.3/fmuv3/ardurover.apj)) flashed into it, but it is unnecessary to download/flash it again since the firmware has already been flashed onto the Pixhawk
 
-## Gettting Started
+## Getting Started
 1. Software Installation
 - Install [Mission Planner](https://firmware.ardupilot.org/Tools/MissionPlanner/)
   - We used [version 1.3.83](https://firmware.ardupilot.org/Tools/MissionPlanner/MissionPlanner-1.3.83.msi)
   - It is essential for the configuration of the Ardupilot firmware, and provides a convenient GUI for users to interface with the Pixhawk functions including the GPS-based waypoint navigation
 
-2.
+2. Connect the Pixhawk to Computer
+- Two methods: Wired or Wireless (not both)
+  - Wired: Use the micro-USB to USB cable to connect the Pixhawk's micro-USB port to the computer's USB port
+    - Recommended if you just want to configure the firmware/software. Can't take the boat for navigation tests when the Pixhawk is stuck to the ground control station.
+  - Wireless: Plug the radio telemetry kit's ground module into the computer's USB port. It will connect wirelessly to its paired counterpart that is already connected to the Pixhawk.
+
+3. For safety, ensure the E-stop button is pressed down into the open position so no power can flow through it.
+
+4. Ensure that all components except to the battery are properly wired up according the the cybersystem diagram and hardware documentation. They all should be in their places already, but it's good to make sure.
+
+5. Provide power to the whole cybersystem by connecting two red cables (from the 50A fuse and fuse block/negative bus) to the red positive terminal of the 12V LiFePO battery and three blacks cables (from ESCs' 3-way split cable, fuse block/negative bus, and E-stop button) to the black negative terminal of the 12V LiFePO battery.
+    - Thusters should make a 3-beep sound pattern which signals that they are receiving proper power
+
+6. Hold the safety switch button for a few seconds until the red LED stops flashing and turns solid.
+    - Thrusters should make a sustained 2-beep sound pattern which means that they are receiving proper signal from the Pixhawk
+
+7. Open Mission Planner on the computer and connect to the Pixhawk
 
 ## Contribution
 
