@@ -4,7 +4,7 @@ Our RoboBoat protoype is an unmanned RC boat with autonomous capabilities which 
 
 This repository is the documentation of our work including tutorials for future contributors.
 
-![RoboBoat on water](docs/images-and-videos/Hull-on-Water.jpg)
+<img src="https://github.com/cpptromar/RoboBoat/blob/main/docs/images-and-videos/Hull-on-Water.jpg" width="500" alt="RoboBoat on Water">
 
 ## Hardware
 
