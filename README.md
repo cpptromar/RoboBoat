@@ -7,13 +7,17 @@ This repository is the documentation of our work including tutorials for future 
 ## Hardware and Firmware
 
 - Pixhawk 2.4.8 flight controller (Learn more...)
-  - central component of the boat and performs the essential control functions
-  - uses the [ArduPilot Rover](https://ardupilot.org/rover/index.html) ([stable version 4.6.3 prebuilt fmuv3 binary firmware](https://firmware.ardupilot.org/Rover/stable-4.6.3/fmuv3/ardurover.apj)) flashed into it, but it is unnecessary to download/flash it again since the firmware has already been flashed onto the Pixhawk
+  - Central component of the boat and performs the essential control functions
+  - Uses the [ArduPilot Rover](https://ardupilot.org/rover/index.html) ([stable version 4.6.3 prebuilt fmuv3 binary firmware](https://firmware.ardupilot.org/Rover/stable-4.6.3/fmuv3/ardurover.apj)) flashed into it, but it is unnecessary to download/flash it again since the firmware has already been flashed onto the Pixhawk
 - Modules connected to Pixhawk flight controller
 
 ## Software Installation
 
-- Install [Mission Planner](https://ardupilot.org/planner/).  We used [version 1.3.83](https://firmware.ardupilot.org/Tools/MissionPlanner/MissionPlanner-1.3.83.msi) for our project. It is essential for the configuration of the Ardupilot firmware, and provides a convenient GUI for users to interface with the Pixhawk functions including the GPS-based waypoint navigation
+- Install [Mission Planner](https://firmware.ardupilot.org/Tools/MissionPlanner/)
+  - We used [version 1.3.83](https://firmware.ardupilot.org/Tools/MissionPlanner/MissionPlanner-1.3.83.msi)
+  - It is essential for the configuration of the Ardupilot firmware, and provides a convenient GUI for users to interface with the Pixhawk functions including the GPS-based waypoint navigation
+
+## How to Get Started
 
 ## Contribution
 
