@@ -129,7 +129,9 @@ The central component of the boat is the Pixhawk 2.4.8 flight controller, and it
 14. After all the trips are done, logs can be extracted to get quantifiable data and results about the testing. In the DATA tab and under the HUD, find the white tabs that say "Telemetry Logs" and "DataFlash Logs". Select the options to extract the logs for each
     - While telemetry logs can be found in your computer's local files, dataflash logs are stored on the Pixhawk's SD card.  Connect the Pixhawk to the computer through wired method before trying to extract datafalsh logs
 
-15. If you want to make any configuation changes, check official [Ardupilot](https://ardupilot.org/rover/) and [Mission Planner](https://ardupilot.org/planner/index.html) documentation for help. Since Ardupilot/Mission Planner are both popular and open-source, it's also easy and possible to search elsewhere online for how and which parameters should be changed.
+15. The set parameters as of November 10, 2026, have been saved as a .param file. It is available for download in this repository.
+
+16. If you want to make any configuation changes, check official [Ardupilot](https://ardupilot.org/rover/) and [Mission Planner](https://ardupilot.org/planner/index.html) documentation for help. Since Ardupilot/Mission Planner are both popular and open-source, it's also easy and possible to search elsewhere online for how and which parameters should be changed.
 
 ## Contribution
 
