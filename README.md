@@ -7,7 +7,7 @@ This repository is the documentation of our work including tutorials for future 
 <div align="center">
 <img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Hull-on-Water.jpg" width="500" alt="RoboBoat on Water">
 
-_RoboBoat on Water_
+_RoboBoat in Puddingstone Reservoir at Frank G. Bonelli Regional Park_
 
 </div>
 
