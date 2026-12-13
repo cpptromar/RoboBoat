@@ -17,31 +17,36 @@ The full list of hardware purchases and their sources can be downloaded [here](h
 The RoboBoat's hardware can be categorized into these systems:
 ### 1. Cybersystem
 - Controls System ([Learn more...](docs/Hardware/Controls-System/Controls-System.md))
-  - Pixhawk 2.4.8 B-CUBE Flight Controller
-  - B-CUBE M8N GPS with Compass Module
-  - 3DR 500MW 915 Radio Telemetry Kit (Air Module)
-  - Safety Switch with LED
-  - Flysky FS-iA6B RC Receiver
+  - [Pixhawk 2.4.8 B-CUBE Flight Controller](https://bcuberc.com/products/pixhawk-2-4-8-pro-px4-pix-32-bit-flight-controller-m8n-gps-433-915mhz-100-500mw-radio-telemetry-safety-switch-buzzer-rgb-i2c?variant=46290135351544)
+  - [B-CUBE M8N GPS with Compass Module](https://bcuberc.com/products/pixhawk-2-4-8-pro-px4-pix-32-bit-flight-controller-m8n-gps-433-915mhz-100-500mw-radio-telemetry-safety-switch-buzzer-rgb-i2c?variant=46290135351544)
+  - [Safety Switch with LED](https://bcuberc.com/products/pixhawk-2-4-8-pro-px4-pix-32-bit-flight-controller-m8n-gps-433-915mhz-100-500mw-radio-telemetry-safety-switch-buzzer-rgb-i2c?variant=46290135351544)
+  - [3DR 500MW 915Mhz Radio Telemetry Kit (Air Module)](https://www.amazon.com/Soulload-Telemetry-915Mhz-Transmit-Pixhawk/dp/B0768WQ989/)
+  - [Flysky FS-iA6B RC Receiver](https://www.amazon.com/Flysky-FS-i6X-Transmitter-FS-iA6B-Receiver/dp/B0744DPPL8/)
 - Propulsion System
-  - APISQUEEN 2-6S 45A Waterproof Bidirectional ESCs
-  - APISQUEEN U01 12V~16V 2Kg Thrust Brushless Underwater Thrusters
+  - Two APISQUEEN 2-6S 45A Waterproof Bidirectional ESCs
+  - Two APISQUEEN U01 12V~16V 2Kg Thrust Brushless Underwater Thrusters
+    - Counterclockwise thruster on left side
+    - Clockwise thruster on right side
+  - APISQUEEN thruster kit available [here](https://www.underwaterthruster.com/products/apisqueen-12v-16v-2kg-thrust-u01-tow-set-brushless-underwater-thruster-propeller-with-bi-directional-control-esc-for-rov-boat)
 - Power System
+  - [HAYAEnergy 12.8V 30Ah LiFePO4 Battery](https://www.amazon.com/LiFePO4-Battery-batteries-Off-Grid-Applications/dp/B09HKRC89D/)
   - Low Power System
-    - 12.8V 30Ah LiFePO4 Battery
-    - Low Power System
-    - DC Buck Converter
-    - Fuse Block/Negative Bus
-    - HolyBro PM07 Power Module
+    - [Droking 12V to 5V DC Buck Converter](https://www.droking.com/dc-step-down-voltage-regulator-dc-12-24v-to-5v-5a-25w-buck-converter-module-waterproof-car-power-supply)
+    - [Blue Sea Systems Fuse Block/Negative Bus](https://www.amazon.com/Blue-Sea-Systems-5025-Blade/dp/B000THQ0CQ/)
+    - [15A Fuse](https://www.amazon.com/Upgraded-Waterproof-Standard-YNZDRWA-Holders/dp/B0D7D25G62/)
+    - [HolyBro PM07 Power Module](https://holybro.com/products/pixhawk-4-power-module-pm07)
     - Controls System
   - High Power System
-    - Fuses (2A, 50A)
-    - Emergency Stop (E-stop) button
-    - Solenoid and Diode
+    - [2A Fuse](https://www.amazon.com/Upgraded-Waterproof-Standard-YNZDRWA-Holders/dp/B0D7D25G62/)
+    - [50A Fuse](https://www.amazon.com/Ohleats-ANL-Fuse-Holder-Accessories/dp/B0DFWCJTMD/)
+    - [Emergency Stop (E-stop) button](https://www.amazon.com/APIELE-Mushroom-Emergency-Button-Switch/dp/B091CWYWGL/)
+    - [100A 12V DC 3 Stud Continuous Duty Solenoid](https://www.fleetpride.com/parts/cole-hersee-fan-clutch-solenoid-2461210bx)
+    -  [3A 1000V 1N5408 Rectifier Diode](https://www.amazon.com/50-Pieces-1N5408-Rectifier-Electronic/dp/B079KCH1VC/)
     - Propulsion System
 - Ground Control Station
-  - RC Remote
-  - Windows Laptop
-  - 3DR 500MW 915 Radio Telemetry Kit (Ground Module)
+  - [Flysky FS-i6X RC Remote](https://www.amazon.com/Flysky-FS-i6X-Transmitter-FS-iA6B-Receiver/dp/B0744DPPL8/)
+  - [Windows 10](https://www.microsoft.com/en-us/software-download/windows10)/[Windows 11](https://www.microsoft.com/en-us/software-download/windows11) Laptop with [Mission Planner](https://ardupilot.org/planner/)
+  - [3DR 500MW 915Mhz Radio Telemetry Kit (Ground Module)](https://www.amazon.com/Soulload-Telemetry-915Mhz-Transmit-Pixhawk/dp/B0768WQ989/)
 
 The parts of the cybersystem architecture are organized in this diagram:
 ![Cybersystem Diagram](docs/images-and-videos/RoboBoat-Cybersystem-Diagram.png)
@@ -49,8 +54,9 @@ The parts of the cybersystem architecture are organized in this diagram:
 ### 2. Physical System
 
 - Catamaran-style Dual Hulls
-  - Made of XPS foam, epoxy, fiberglass, and aluminum T-rails
-- Plastic Enclosure
+  - Made of [XPS foam](https://www.homedepot.com/p/Owens-Corning-FOAMULAR-NGX-F-150-1-in-x-4-ft-x-8-ft-SSE-R-5-XPS-Rigid-Foam-Board-Insulation-20WENGX/315197840), [epoxy](https://www.amazon.com/TotalBoat-Fiberglass-Laminating-Traditional-Marine-Grade/dp/B00HR8517A/), [fiberglass](https://www.amazon.com/Fiberglass-Glass-Fabric-Surfboard-Repair/dp/B0GL7QG6KL/), and aluminum [T-rails](https://www.amazon.com/Aluminum-Extrusion-European-Standard-27-56inch/dp/B09SF2TX3G/)/[T-tracks](https://www.amazon.com/Hot-Favorable-Woodworking-Double-Holes-Woodworking-Clamps-Fine/dp/B07ZV6G6DQ/)
+- Custom 3D Printed PETG Mounting Brackets
+- [Kobalt Large 27-Gallon Plastic Enclosure Latching Lid](https://www.lowes.com/pd/Kobalt-Kobalt-27G-Clear-Latch/5015842151)
 - All of the parts from the cybersystem
 
 <div align="center">
