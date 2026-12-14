@@ -77,6 +77,13 @@ _Cybersystem Wiring_
 
 </div>
 
+<div align="center">
+<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/RoboBoat Cybersystem Schematic.png" width="600" alt="Cybersystem Wiring Schematic">
+
+_Cybersystem Wiring Schematic_
+
+</div>
+
 All parts of the cybersystem should be secured inside the enclosure except the thrusters and where they're connected to the ESCs. The thrusters and 3D-printed mounts should be secured to the bottom of the rear railing. Using the brackets at the bottom sides, the enclosure should be bolted onto the rails that hold the two hulls together.
 
 ## Firmware
