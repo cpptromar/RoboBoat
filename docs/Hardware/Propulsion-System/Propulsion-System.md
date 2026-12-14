@@ -6,6 +6,8 @@ This is documentation for the propulsion system which includes:
   - Clockwise thruster on right side
 - APISQUEEN thrusters kit available [here](https://www.underwaterthruster.com/products/apisqueen-12v-16v-2kg-thrust-u01-tow-set-brushless-underwater-thruster-propeller-with-bi-directional-control-esc-for-rov-boat)
 
+
+
 ## APISQUEEN 2-6S 45A Waterproof Bidirectional ESCs
 There are two identical ESCs that look like this:
 
