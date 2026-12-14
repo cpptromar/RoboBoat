@@ -1,13 +1,16 @@
-# Propulsion System
+# Propulsion System Hardware
 This is documentation for the propulsion system which includes:
-- APISQUEEN 2-6S 45A Waterproof Bidirectional ESCs
-- APISQUEEN U01 12V~16V 2Kg Thrust Brushless Underwater Thrusters
+- Two [APISQUEEN 2-6S 45A Waterproof Bidirectional ESCs](#apisqueen-2-6s-45a-waterproof-bidirectional-escs)
+- Two [APISQUEEN U01 12V~16V 2Kg Thrust Brushless Underwater Thrusters](#apisqueen-u01-12v16v-2kg-thrust-brushless-underwater-thrusters)
+  - Counterclockwise thruster on left side
+  - Clockwise thruster on right side
+- APISQUEEN thrusters kit available [here](https://www.underwaterthruster.com/products/apisqueen-12v-16v-2kg-thrust-u01-tow-set-brushless-underwater-thruster-propeller-with-bi-directional-control-esc-for-rov-boat)
 
 ## APISQUEEN 2-6S 45A Waterproof Bidirectional ESCs
 There are two identical ESCs that look like this:
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/ESC.jpg" width="600" alt="ESC">
+<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/ESC.jpg" width="500" alt="ESC">
 
 _ESC_
 
@@ -23,6 +26,8 @@ _ESC Signal Wires_
 </div>
 
 The yellow XT60 terminals are connected to a 3-way split cable which is connected to a red wire and a black wire. The red wire is connected the solenoid, and the black wire is intended to be connected to the 12V battery's black negative terminal. See High Power System documentation for more info.
+
+[(back to top)](#propulsion-system-hardware)
 
 ## APISQUEEN U01 12V~16V 2Kg Thrust Brushless Underwater Thrusters
 There are two thrusters. When propelling forward, the left thruster spins counterclockwise, and the right thruster spins clockwise.
@@ -55,3 +60,5 @@ _Thruster to ESC_
 </div>
 
 Since the these three wire connections have already been secured with black electrical tape, there shouldn't be a need to readjust them.
+
+[(back to top)](#propulsion-system-hardware)

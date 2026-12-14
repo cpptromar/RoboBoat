@@ -22,12 +22,14 @@ The RoboBoat's hardware can be categorized into these systems:
   - [Safety Switch with LED](https://bcuberc.com/products/pixhawk-2-4-8-pro-px4-pix-32-bit-flight-controller-m8n-gps-433-915mhz-100-500mw-radio-telemetry-safety-switch-buzzer-rgb-i2c?variant=46290135351544)
   - [3DR 500MW 915Mhz Radio Telemetry Kit (Air Module)](https://www.amazon.com/Soulload-Telemetry-915Mhz-Transmit-Pixhawk/dp/B0768WQ989/)
   - [Flysky FS-iA6B RC Receiver](https://www.amazon.com/Flysky-FS-i6X-Transmitter-FS-iA6B-Receiver/dp/B0744DPPL8/)
-- Propulsion System
+
+- Propulsion System ([Learn more...](docs/Hardware/Propulsion-System/Propulsion-System.md))
   - Two APISQUEEN 2-6S 45A Waterproof Bidirectional ESCs
   - Two APISQUEEN U01 12V~16V 2Kg Thrust Brushless Underwater Thrusters
     - Counterclockwise thruster on left side
     - Clockwise thruster on right side
-  - APISQUEEN thruster kit available [here](https://www.underwaterthruster.com/products/apisqueen-12v-16v-2kg-thrust-u01-tow-set-brushless-underwater-thruster-propeller-with-bi-directional-control-esc-for-rov-boat)
+  - APISQUEEN thrusters kit available [here](https://www.underwaterthruster.com/products/apisqueen-12v-16v-2kg-thrust-u01-tow-set-brushless-underwater-thruster-propeller-with-bi-directional-control-esc-for-rov-boat)
+
 - Power System
   - [HAYAEnergy 12.8V 30Ah LiFePO4 Battery](https://www.amazon.com/LiFePO4-Battery-batteries-Off-Grid-Applications/dp/B09HKRC89D/)
   - Low Power System
@@ -43,6 +45,7 @@ The RoboBoat's hardware can be categorized into these systems:
     - [100A 12V DC 3 Stud Continuous Duty Solenoid](https://www.fleetpride.com/parts/cole-hersee-fan-clutch-solenoid-2461210bx)
     -  [3A 1000V 1N5408 Rectifier Diode](https://www.amazon.com/50-Pieces-1N5408-Rectifier-Electronic/dp/B079KCH1VC/)
     - Propulsion System
+
 - Ground Control Station
   - [Flysky FS-i6X RC Remote](https://www.amazon.com/Flysky-FS-i6X-Transmitter-FS-iA6B-Receiver/dp/B0744DPPL8/)
   - [Windows 10](https://www.microsoft.com/en-us/software-download/windows10)/[Windows 11](https://www.microsoft.com/en-us/software-download/windows11) Laptop with [Mission Planner](https://ardupilot.org/planner/)
