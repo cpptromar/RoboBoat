@@ -161,6 +161,15 @@ _Air Module Connected to Pixhawk_
 
 The Flysky FS-iA6B RC Receiver is paired with the Flysky FS-i6X RC remote. The RC receiver receives signals from the RC remote to change the Pixhawk's operation mode, set the boat to ARM or Emergency Motor Stop, and to control the speed/direction of the boat's propulsion. It has failsafes set up to automatically put the Pixhawk into HOLD mode and stop the thrusters if its constant connection to the RC remote is interrupted.
 
+<div align="center">
+<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/RC-Receiver.jpg" width="300" alt="Air Module Connected to Pixhawk">
+
+_RC Receiver_
+
+</div>
+
+The 
+
 <table>
   <tr>
     <td align="center"><img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/RC-Receiver-Main.jpg" width="90%" alt="RC Receiver Front"></td>
@@ -171,5 +180,7 @@ The Flysky FS-iA6B RC Receiver is paired with the Flysky FS-i6X RC remote. The R
     <td align="center">RC Receiver Side</td>
   </tr>
 </table>
+
+
 
 [(back to top)](#controls-system-hardware)
