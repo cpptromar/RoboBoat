@@ -159,7 +159,7 @@ _Air Module Connected to Pixhawk_
 
 ## Flysky FS-iA6B RC Receiver
 
-The Flysky FS-iA6B RC Receiver is paired with the Flysky FS-i6X RC remote. The RC receiver receives signals from the RC remote to change the Pixhawk's operation mode, set the boat to ARM or Emergency Motor Stop, and to control the speed/direction of the boat's propulsion. It has failsafes set up to automatically put the Pixhawk into HOLD mode and stop the thrusters if its constant connection to the RC remote is interrupted.
+The Flysky FS-iA6B RC Receiver is paired with the Flysky FS-i6X RC remote. Its manual can be found [here](https://github.com/flysky-rc/FLYSKY-ProductInformationDownload/blob/master/Receiver%20or%20Accessories/FS-iA6B/FS-iA6B%C2%A0User%C2%A0manual%C2%A020240327.pdf). The RC receiver receives signals from the RC remote to change the Pixhawk's operation mode, set the boat to ARM or Emergency Motor Stop, and to control the speed/direction of the boat's propulsion. It has failsafes set up to automatically put the Pixhawk into HOLD mode and stop the thrusters if its constant connection to the RC remote is interrupted.
 
 <div align="center">
 <img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/RC-Receiver.jpg" width="400" alt="RC Receiver">
@@ -175,19 +175,38 @@ _RC Receiver Closeup_
 
 </div>
 
-The 
-
 <table>
   <tr>
     <td align="center"><img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/RC-Receiver-Side.jpg" width="400" alt="RC Receiver Side"></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/rc receiver pins.png" width="100%" alt="RC Receiver Side"></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/rc-receiver-pins.png" width="100%" alt="RC Receiver Pinout"></td>
   </tr>
   <tr>
-    <td align="center">RC Receiver Pins</td>
+    <td align="center">RC Receiver Side</td>
     <td align="center">RC Receiver Pinout</td>
   </tr>
 </table>
 
+While there are many channel pins avaiable on the RC receiver, the i-BUS SERVO pins are the ones that are used. From left to right, the pins are for negative, positive, and signal.
 
+<div align="center">
+<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/RC-Receiver-Diagram.png" width="100%" alt="RC Receiver Diagram">
+
+_RC Receiver Diagram_
+
+</div>
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/RC-Receiver-Pins-drawing.png" width="100%" alt="RC Receiver Pinout">
+
+_RC Receiver Pinout_
+
+</div>
+
+Using female-to-female jumper wires, the RC receiver is connected to the Pixhawk RC receiver input pins: ground to ground, positive to positive, and signal to signal.
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/RC-Receiver-to-Pixhawk.jpg" width="100%" alt="RC Receiver Pinout">
+
+_RC Receiver Connected to Pixhawk_
 
 [(back to top)](#controls-system-hardware)
