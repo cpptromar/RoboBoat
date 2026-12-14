@@ -162,9 +162,16 @@ _Air Module Connected to Pixhawk_
 The Flysky FS-iA6B RC Receiver is paired with the Flysky FS-i6X RC remote. The RC receiver receives signals from the RC remote to change the Pixhawk's operation mode, set the boat to ARM or Emergency Motor Stop, and to control the speed/direction of the boat's propulsion. It has failsafes set up to automatically put the Pixhawk into HOLD mode and stop the thrusters if its constant connection to the RC remote is interrupted.
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/RC-Receiver.jpg" width="300" alt="Air Module Connected to Pixhawk">
+<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/RC-Receiver.jpg" width="400" alt="RC Receiver">
 
 _RC Receiver_
+
+</div>
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/RC-Receiver-Main.jpg" width="400" alt="RC Receiver">
+
+_RC Receiver Closeup_
 
 </div>
 
@@ -172,12 +179,12 @@ The
 
 <table>
   <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/RC-Receiver-Main.jpg" width="90%" alt="RC Receiver Front"></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/RC-Receiver-Side.jpg" width="100%" alt="RC Receiver Side"></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/RC-Receiver-Side.jpg" width="400" alt="RC Receiver Side"></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/rc receiver pins.png" width="100%" alt="RC Receiver Side"></td>
   </tr>
   <tr>
-    <td align="center">RC Receiver Front</td>
-    <td align="center">RC Receiver Side</td>
+    <td align="center">RC Receiver Pins</td>
+    <td align="center">RC Receiver Pinout</td>
   </tr>
 </table>
 
