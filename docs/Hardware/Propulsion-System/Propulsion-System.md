@@ -4,9 +4,14 @@ This is documentation for the propulsion system which includes:
 - Two [APISQUEEN U01 12V~16V 2Kg Thrust Brushless Underwater Thrusters](#apisqueen-u01-12v16v-2kg-thrust-brushless-underwater-thrusters)
   - Counterclockwise thruster on left side
   - Clockwise thruster on right side
-- APISQUEEN thrusters kit available [here](https://www.underwaterthruster.com/products/apisqueen-12v-16v-2kg-thrust-u01-tow-set-brushless-underwater-thruster-propeller-with-bi-directional-control-esc-for-rov-boat)
+- APISQUEEN thrusters kit available [here](https://www.underwaterthruster.com/products/apisqueen-12v-16v-2kg-thrust-u01-tow-set-brushless-underwater-thruster-propeller-with-bi-directional-control-esc-for-rov-boat). Kit includes the above listed parts (two ESCs, two thrusters), XT60 threeway power splitter cable, 5V-25V to 5V-6V BEC (battery eliminator circuit) power module, and paired RC remote with RC receiver. Only the thrusters, ESCs, and threeway power splitter cable will be used.
 
+<div align="center">
+<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/APISQUEEN-Kit.png" width="400" alt="Purchased APISQUEEN Thruster Kit">
 
+_Purchased APISQUEEN Thruster Kit_
+
+</div>
 
 ## APISQUEEN 2-6S 45A Waterproof Bidirectional ESCs
 There are two identical ESCs that look like this:
