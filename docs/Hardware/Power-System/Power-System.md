@@ -17,6 +17,39 @@ This documentation contains the subfolders and documentation for the RoboBoat's 
     - [Propulsion System](#propulsion-system) ([Documentation](../Propulsion-System/Propulsion-System.md))
 
 ## HAYAEnergy 12.8V 30Ah LiFePO4 Battery
+The whole cybersystem is powered by a single 12.8V 30Ah LiFePO4 battery. It supplies power to a high power path and a low power path.
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Battery-Front.jpg" width="400" alt="Battery">
+
+_Battery_
+
+</div>
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Battery-Top.jpg" width="400" alt="Battery">
+
+_Battery Terminals_
+
+</div>
+
+Physically, the negative terminal has three connections and the positive terminal has two connections.
+
+At the negative terminal:
+- Ground of fuse block/negative bus
+- Ground of the 3-way power splitter cable
+- Ground of E-stop button
+
+At the positive terminal:
+- Positive of 50A fuse
+- Positive of fuse block/negative bus
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Battery-Connections.jpg" width="400" alt="Battery with Connections">
+
+_Battery with Connections_
+
+</div>
 
 [(back to top)](#power-system-hardware)
 
