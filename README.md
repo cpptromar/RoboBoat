@@ -24,18 +24,12 @@ The RoboBoat's hardware can be categorized into these systems:
   - [Flysky FS-iA6B RC Receiver](docs/Hardware/Controls-System/Controls-System.md#flysky-fs-ia6b-rc-receiver) ([Store link](https://www.amazon.com/Flysky-FS-i6X-Transmitter-FS-iA6B-Receiver/dp/B0744DPPL8/))
 
 - #### Propulsion System ([Learn more...](docs/Hardware/Propulsion-System/Propulsion-System.md))
-  - Two [APISQUEEN 2-6S 45A Waterproof Bidirectional ESCs](#apisqueen-2-6s-45a-waterproof-bidirectional-escs)
-  - Two [APISQUEEN U01 12V~16V 2Kg Thrust Brushless Underwater Thrusters](#apisqueen-u01-12v16v-2kg-thrust-brushless-underwater-thrusters)
+  - Two [APISQUEEN 2-6S 45A Waterproof Bidirectional ESCs](docs/Hardware/Propulsion-System/Propulsion-System.md#apisqueen-2-6s-45a-waterproof-bidirectional-escs)
+  - Two [APISQUEEN U01 12V~16V 2Kg Thrust Brushless Underwater Thrusters](docs/Hardware/Propulsion-System/Propulsion-System.md#apisqueen-u01-12v16v-2kg-thrust-brushless-underwater-thrusters)
     - Counterclockwise thruster on left side
     - Clockwise thruster on right side
 
-  - APISQUEEN thrusters kit was purchased [here](https://www.underwaterthruster.com/products/apisqueen-12v-16v-2kg-thrust-u01-tow-set-brushless-underwater-thruster-propeller-with-bi-directional-control-esc-for-rov-boat). Kit includes:
-    - Above listed parts (two ESCs, two thrusters)
-    - 3-way power splitter cable with power supply side having one male XT60 plug and ESC side having three female XT60 plugs
-    - 5V-25V to 5V-6V BEC (battery eliminator circuit) power module
-    - Paired RC remote with RC receiver
-
-  - Only the thrusters, ESCs, and 3-way power splitter cable from the kit were used
+  - Above parts (two ESCs, two thrusters) were included in a purchased APISQUEEN thrusters kit ([Store link](https://www.underwaterthruster.com/products/apisqueen-12v-16v-2kg-thrust-u01-tow-set-brushless-underwater-thruster-propeller-with-bi-directional-control-esc-for-rov-boat))
 
 - #### Power System
   - [HAYAEnergy 12.8V 30Ah LiFePO4 Battery](https://www.amazon.com/LiFePO4-Battery-batteries-Off-Grid-Applications/dp/B09HKRC89D/)
