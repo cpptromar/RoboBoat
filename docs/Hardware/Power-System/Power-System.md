@@ -6,7 +6,7 @@ This documentation contains the subfolders and documentation for the RoboBoat's 
     - [Blue Sea Systems Fuse Block/Negative Bus](#blue-sea-systems-fuse-blocknegative-bus) ([Store link](https://www.amazon.com/Blue-Sea-Systems-5025-Blade/dp/B000THQ0CQ/))
     - [15A Fuse](#15a-fuse) ([Store link](https://www.amazon.com/Upgraded-Waterproof-Standard-YNZDRWA-Holders/dp/B0D7D25G62/))
     - [HolyBro PM07 Power Module](#holybro-pm07-power-module) ([Store link](https://holybro.com/products/pixhawk-4-power-module-pm07))
-    - Controls System
+    - [Controls System](#controls-system) ([Documentation](../Controls-System/Controls-System.md))
 
   - [High Power System](#high-power-system)
     - [2A Fuse](#2a-fuse) ([Store link](https://www.amazon.com/Upgraded-Waterproof-Standard-YNZDRWA-Holders/dp/B0D7D25G62/))
@@ -14,7 +14,7 @@ This documentation contains the subfolders and documentation for the RoboBoat's 
     - [Emergency Stop (E-stop) button](#emergency-stop-e-stop-button) ([Store link](https://www.amazon.com/APIELE-Mushroom-Emergency-Button-Switch/dp/B091CWYWGL/))
     - [100A 12V DC 3 Stud Continuous Duty Solenoid](#100a-12v-dc-3-stud-continuous-duty-solenoid) ([Store link](https://www.fleetpride.com/parts/cole-hersee-fan-clutch-solenoid-2461210bx))
     -  [3A 1000V 1N5408 Rectifier Diode](#3a-1000v-1n5408-rectifier-diode) ([Store link](https://www.amazon.com/50-Pieces-1N5408-Rectifier-Electronic/dp/B079KCH1VC/))
-    - Propulsion System
+    - [Propulsion System](#propulsion-system) ([Documentation](../Propulsion-System/Propulsion-System.md))
 
 ## HAYAEnergy 12.8V 30Ah LiFePO4 Battery
 
