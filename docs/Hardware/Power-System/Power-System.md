@@ -1,31 +1,73 @@
-# Power System
+# Power System Hardware
 This documentation contains the subfolders and documentation for the RoboBoat's power system hardware parts. It is divided into the high power system and low power system. Some parts may overlap and be included in multiple systems.
-- [HAYAEnergy 12.8V 30Ah LiFePO4 Battery](https://www.amazon.com/LiFePO4-Battery-batteries-Off-Grid-Applications/dp/B09HKRC89D/)
-  - Low Power System
-    - [Droking 12V to 5V DC Buck Converter](https://www.droking.com/dc-step-down-voltage-regulator-dc-12-24v-to-5v-5a-25w-buck-converter-module-waterproof-car-power-supply)
-    - [Blue Sea Systems Fuse Block/Negative Bus](https://www.amazon.com/Blue-Sea-Systems-5025-Blade/dp/B000THQ0CQ/)
-    - [15A Fuse](https://www.amazon.com/Upgraded-Waterproof-Standard-YNZDRWA-Holders/dp/B0D7D25G62/)
-    - [HolyBro PM07 Power Module](https://holybro.com/products/pixhawk-4-power-module-pm07)
+- [HAYAEnergy 12.8V 30Ah LiFePO4 Battery](#hayaenergy-128v-30ah-lifepo4-battery) ([Store link](https://www.amazon.com/LiFePO4-Battery-batteries-Off-Grid-Applications/dp/B09HKRC89D/))
+  - [Low Power System](#low-power-system)
+    - [Droking 12V to 5V DC Buck Converter](#droking-12v-to-5v-dc-buck-converter) ([Store link](https://www.droking.com/dc-step-down-voltage-regulator-dc-12-24v-to-5v-5a-25w-buck-converter-module-waterproof-car-power-supply))
+    - [Blue Sea Systems Fuse Block/Negative Bus](#blue-sea-systems-fuse-blocknegative-bus) ([Store link](https://www.amazon.com/Blue-Sea-Systems-5025-Blade/dp/B000THQ0CQ/))
+    - [15A Fuse](#15a-fuse) ([Store link](https://www.amazon.com/Upgraded-Waterproof-Standard-YNZDRWA-Holders/dp/B0D7D25G62/))
+    - [HolyBro PM07 Power Module](#holybro-pm07-power-module) ([Store link](https://holybro.com/products/pixhawk-4-power-module-pm07))
     - Controls System
-  - High Power System
-    - [2A Fuse](https://www.amazon.com/Upgraded-Waterproof-Standard-YNZDRWA-Holders/dp/B0D7D25G62/)
-    - [50A Fuse](https://www.amazon.com/Ohleats-ANL-Fuse-Holder-Accessories/dp/B0DFWCJTMD/)
-    - [Emergency Stop (E-stop) button](https://www.amazon.com/APIELE-Mushroom-Emergency-Button-Switch/dp/B091CWYWGL/)
-    - [100A 12V DC 3 Stud Continuous Duty Solenoid](https://www.fleetpride.com/parts/cole-hersee-fan-clutch-solenoid-2461210bx)
-    -  [3A 1000V 1N5408 Rectifier Diode](https://www.amazon.com/50-Pieces-1N5408-Rectifier-Electronic/dp/B079KCH1VC/)
+
+  - [High Power System](#high-power-system)
+    - [2A Fuse](#2a-fuse) ([Store link](https://www.amazon.com/Upgraded-Waterproof-Standard-YNZDRWA-Holders/dp/B0D7D25G62/))
+    - [50A Fuse](#50a-fuse) ([Store link](https://www.amazon.com/Ohleats-ANL-Fuse-Holder-Accessories/dp/B0DFWCJTMD/))
+    - [Emergency Stop (E-stop) button](#emergency-stop-e-stop-button) ([Store link](https://www.amazon.com/APIELE-Mushroom-Emergency-Button-Switch/dp/B091CWYWGL/))
+    - [100A 12V DC 3 Stud Continuous Duty Solenoid](#100a-12v-dc-3-stud-continuous-duty-solenoid) ([Store link](https://www.fleetpride.com/parts/cole-hersee-fan-clutch-solenoid-2461210bx))
+    -  [3A 1000V 1N5408 Rectifier Diode](#3a-1000v-1n5408-rectifier-diode) ([Store link](https://www.amazon.com/50-Pieces-1N5408-Rectifier-Electronic/dp/B079KCH1VC/))
     - Propulsion System
 
-- HAYAEnergy 12.8V 30Ah LiFePO4 Battery
-  - Low Power System
-    - Droking 12V to 5V DC Buck Converter
-    - Blue Sea Systems Fuse Block/Negative Bus
-    - 15A Fuse
-    - HolyBro PM07 Power Module
-    - Controls System
-  - High Power System
-    - 2A Fuse
-    - 50A Fuse
-    - Emergency Stop (E-stop) button
-    - 100A 12V DC 3 Stud Continuous Duty Solenoid
-    - 3A 1000V 1N5408 Rectifier Diode
-    - Propulsion System
+## HAYAEnergy 12.8V 30Ah LiFePO4 Battery
+
+[(back to top)](#power-system-hardware)
+
+## Low Power System
+
+[(back to top)](#power-system-hardware)
+
+### Droking 12V to 5V DC Buck Converter
+
+[(back to top)](#power-system-hardware)
+
+### Blue Sea Systems Fuse Block/Negative Bus
+
+[(back to top)](#power-system-hardware)
+
+### 15A Fuse
+
+[(back to top)](#power-system-hardware)
+
+### HolyBro PM07 Power Module
+
+[(back to top)](#power-system-hardware)
+
+### Controls System
+
+[(back to top)](#power-system-hardware)
+
+## High Power System
+
+[(back to top)](#power-system-hardware)
+
+### 2A Fuse
+
+[(back to top)](#power-system-hardware)
+
+### 50A Fuse
+
+[(back to top)](#power-system-hardware)
+
+### Emergency Stop (E-stop) button
+
+[(back to top)](#power-system-hardware)
+
+### 100A 12V DC 3 Stud Continuous Duty Solenoid
+
+[(back to top)](#power-system-hardware)
+
+### 3A 1000V 1N5408 Rectifier Diode
+
+[(back to top)](#power-system-hardware)
+
+### Propulsion System
+
+[(back to top)](#power-system-hardware)
