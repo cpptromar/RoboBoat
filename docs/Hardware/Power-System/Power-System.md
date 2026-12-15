@@ -17,7 +17,7 @@ This documentation contains the subfolders and documentation for the RoboBoat's 
     - [Propulsion System](#propulsion-system) ([Documentation](../Propulsion-System/Propulsion-System.md))
 
 ## HAYAEnergy 12.8V 30Ah LiFePO4 Battery
-The whole cybersystem is powered by a single 12.8V 30Ah LiFePO4 battery. It supplies power to a high power path and a low power path.
+The whole cybersystem is powered by a single 12.8V 30Ah LiFePO4 battery. It supplies power to a low power path and a high power path.
 
 <div align="center">
 <img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Battery-Front.jpg" width="400" alt="Battery">
