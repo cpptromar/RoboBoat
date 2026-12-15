@@ -11,7 +11,7 @@ APISQUEEN thrusters kit was purchased [here](https://www.underwaterthruster.com/
 - 5V-25V to 5V-6V BEC (battery eliminator circuit) power module
 - Paired RC remote with RC receiver
 
-Only the thrusters, ESCs, and 3-way power splitter cable were used.
+Only the thrusters, ESCs, and 3-way power splitter cable from the kit were used.
 
 <div align="center">
 <img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/APISQUEEN-Kit.png" width="400" alt="Purchased APISQUEEN Thruster Kit">
@@ -97,6 +97,6 @@ _Thruster to ESC_
 
 </div>
 
-Since the these three wire connections have already been secured with black electrical tape, there shouldn't be a need to readjust them.
+Since the these three wire connections have already been secured with black electrical tape, there shouldn't be a need to readjust them. If the thrusters or ESCs are ever replaced, the wire combinations may be different. It requires testing like what is seen in this [video tutorial](https://www.youtube.com/watch?v=KvI0WhCFS70), and a switch between any two wires if orientation is incorrect.
 
 [(back to top)](#propulsion-system-hardware)

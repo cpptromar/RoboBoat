@@ -16,21 +16,28 @@ The full list of hardware purchases and their sources can be downloaded [here](h
 
 The RoboBoat's hardware can be categorized into these systems:
 ### 1. Cybersystem
-- Controls System ([Learn more...](docs/Hardware/Controls-System/Controls-System.md))
-  - [Pixhawk 2.4.8 B-CUBE Flight Controller](https://bcuberc.com/products/pixhawk-2-4-8-pro-px4-pix-32-bit-flight-controller-m8n-gps-433-915mhz-100-500mw-radio-telemetry-safety-switch-buzzer-rgb-i2c?variant=46290135351544)
-  - [B-CUBE M8N GPS with Compass Module](https://bcuberc.com/products/pixhawk-2-4-8-pro-px4-pix-32-bit-flight-controller-m8n-gps-433-915mhz-100-500mw-radio-telemetry-safety-switch-buzzer-rgb-i2c?variant=46290135351544)
-  - [Safety Switch with LED](https://bcuberc.com/products/pixhawk-2-4-8-pro-px4-pix-32-bit-flight-controller-m8n-gps-433-915mhz-100-500mw-radio-telemetry-safety-switch-buzzer-rgb-i2c?variant=46290135351544)
-  - [3DR 500MW 915Mhz Radio Telemetry Kit (Air Module)](https://www.amazon.com/Soulload-Telemetry-915Mhz-Transmit-Pixhawk/dp/B0768WQ989/)
-  - [Flysky FS-iA6B RC Receiver](https://www.amazon.com/Flysky-FS-i6X-Transmitter-FS-iA6B-Receiver/dp/B0744DPPL8/)
+- #### Controls System ([Learn more...](docs/Hardware/Controls-System/Controls-System.md))
+  - [Pixhawk 2.4.8 B-CUBE Flight Controller](docs/Hardware/Controls-System/Controls-System.md#pixhawk-248-b-cube-flight-controller) ([Store link](https://bcuberc.com/products/pixhawk-2-4-8-pro-px4-pix-32-bit-flight-controller-m8n-gps-433-915mhz-100-500mw-radio-telemetry-safety-switch-buzzer-rgb-i2c?variant=46290135351544))
+  - [B-CUBE M8N GPS with Compass Module](docs/Hardware/Controls-System/Controls-System.md#b-cube-m8n-gps-with-compass-module) ([Store link](https://bcuberc.com/products/pixhawk-2-4-8-pro-px4-pix-32-bit-flight-controller-m8n-gps-433-915mhz-100-500mw-radio-telemetry-safety-switch-buzzer-rgb-i2c?variant=46290135351544))
+  - [Safety Switch with LED](docs/Hardware/Controls-System/Controls-System.md#safety-switch-with-led) ([Store link](https://bcuberc.com/products/pixhawk-2-4-8-pro-px4-pix-32-bit-flight-controller-m8n-gps-433-915mhz-100-500mw-radio-telemetry-safety-switch-buzzer-rgb-i2c?variant=46290135351544))
+  - [3DR 500MW 915Mhz Radio Telemetry Kit (Air Module)](docs/Hardware/Controls-System/Controls-System.md#3dr-500mw-915mhz-radio-telemetry-kit-air-module) ([Store link](https://www.amazon.com/Soulload-Telemetry-915Mhz-Transmit-Pixhawk/dp/B0768WQ989/))
+  - [Flysky FS-iA6B RC Receiver](docs/Hardware/Controls-System/Controls-System.md#flysky-fs-ia6b-rc-receiver) ([Store link](https://www.amazon.com/Flysky-FS-i6X-Transmitter-FS-iA6B-Receiver/dp/B0744DPPL8/))
 
-- Propulsion System ([Learn more...](docs/Hardware/Propulsion-System/Propulsion-System.md))
-  - Two APISQUEEN 2-6S 45A Waterproof Bidirectional ESCs
-  - Two APISQUEEN U01 12V~16V 2Kg Thrust Brushless Underwater Thrusters
+- #### Propulsion System ([Learn more...](docs/Hardware/Propulsion-System/Propulsion-System.md))
+  - Two [APISQUEEN 2-6S 45A Waterproof Bidirectional ESCs](#apisqueen-2-6s-45a-waterproof-bidirectional-escs)
+  - Two [APISQUEEN U01 12V~16V 2Kg Thrust Brushless Underwater Thrusters](#apisqueen-u01-12v16v-2kg-thrust-brushless-underwater-thrusters)
     - Counterclockwise thruster on left side
     - Clockwise thruster on right side
-  - APISQUEEN thrusters kit available [here](https://www.underwaterthruster.com/products/apisqueen-12v-16v-2kg-thrust-u01-tow-set-brushless-underwater-thruster-propeller-with-bi-directional-control-esc-for-rov-boat)
 
-- Power System
+  - APISQUEEN thrusters kit was purchased [here](https://www.underwaterthruster.com/products/apisqueen-12v-16v-2kg-thrust-u01-tow-set-brushless-underwater-thruster-propeller-with-bi-directional-control-esc-for-rov-boat). Kit includes:
+    - Above listed parts (two ESCs, two thrusters)
+    - 3-way power splitter cable with power supply side having one male XT60 plug and ESC side having three female XT60 plugs
+    - 5V-25V to 5V-6V BEC (battery eliminator circuit) power module
+    - Paired RC remote with RC receiver
+
+  - Only the thrusters, ESCs, and 3-way power splitter cable from the kit were used
+
+- #### Power System
   - [HAYAEnergy 12.8V 30Ah LiFePO4 Battery](https://www.amazon.com/LiFePO4-Battery-batteries-Off-Grid-Applications/dp/B09HKRC89D/)
   - Low Power System
     - [Droking 12V to 5V DC Buck Converter](https://www.droking.com/dc-step-down-voltage-regulator-dc-12-24v-to-5v-5a-25w-buck-converter-module-waterproof-car-power-supply)
@@ -46,7 +53,7 @@ The RoboBoat's hardware can be categorized into these systems:
     -  [3A 1000V 1N5408 Rectifier Diode](https://www.amazon.com/50-Pieces-1N5408-Rectifier-Electronic/dp/B079KCH1VC/)
     - Propulsion System
 
-- Ground Control Station
+- #### Ground Control Station
   - [Flysky FS-i6X RC Remote](https://www.amazon.com/Flysky-FS-i6X-Transmitter-FS-iA6B-Receiver/dp/B0744DPPL8/)
   - [Windows 10](https://www.microsoft.com/en-us/software-download/windows10)/[Windows 11](https://www.microsoft.com/en-us/software-download/windows11) Laptop with [Mission Planner](https://ardupilot.org/planner/)
   - [3DR 500MW 915Mhz Radio Telemetry Kit (Ground Module)](https://www.amazon.com/Soulload-Telemetry-915Mhz-Transmit-Pixhawk/dp/B0768WQ989/)
