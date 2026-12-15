@@ -186,7 +186,7 @@ _RC Receiver Closeup_
   </tr>
 </table>
 
-While there are many channel pins avaiable on the RC receiver, the i-BUS SERVO pins are the ones that are used. From left to right, the pins are for negative, positive, and signal.
+While there are many channel pins available on the RC receiver, the i-BUS SERVO pins are the ones that are used. From left to right, the pins are for negative, positive, and signal.
 
 <div align="center">
 <img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/RC-Receiver-Diagram.png" width="100%" alt="RC Receiver Diagram">

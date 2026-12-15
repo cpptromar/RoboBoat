@@ -31,7 +31,7 @@ The RoboBoat's hardware can be categorized into these systems:
 
   - Above parts (two ESCs, two thrusters) were included in a purchased APISQUEEN thrusters kit ([Store link](https://www.underwaterthruster.com/products/apisqueen-12v-16v-2kg-thrust-u01-tow-set-brushless-underwater-thruster-propeller-with-bi-directional-control-esc-for-rov-boat))
 
-- #### Power System
+- #### Power System ([Learn more...](docs/Hardware/Power-System/Power-System.md))
   - [HAYAEnergy 12.8V 30Ah LiFePO4 Battery](https://www.amazon.com/LiFePO4-Battery-batteries-Off-Grid-Applications/dp/B09HKRC89D/)
   - Low Power System
     - [Droking 12V to 5V DC Buck Converter](https://www.droking.com/dc-step-down-voltage-regulator-dc-12-24v-to-5v-5a-25w-buck-converter-module-waterproof-car-power-supply)

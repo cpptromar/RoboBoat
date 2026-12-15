@@ -1,0 +1,31 @@
+# Power System
+This documentation contains the subfolders and documentation for the RoboBoat's power system hardware parts. It is divided into the high power system and low power system. Some parts may overlap and be included in multiple systems.
+- [HAYAEnergy 12.8V 30Ah LiFePO4 Battery](https://www.amazon.com/LiFePO4-Battery-batteries-Off-Grid-Applications/dp/B09HKRC89D/)
+  - Low Power System
+    - [Droking 12V to 5V DC Buck Converter](https://www.droking.com/dc-step-down-voltage-regulator-dc-12-24v-to-5v-5a-25w-buck-converter-module-waterproof-car-power-supply)
+    - [Blue Sea Systems Fuse Block/Negative Bus](https://www.amazon.com/Blue-Sea-Systems-5025-Blade/dp/B000THQ0CQ/)
+    - [15A Fuse](https://www.amazon.com/Upgraded-Waterproof-Standard-YNZDRWA-Holders/dp/B0D7D25G62/)
+    - [HolyBro PM07 Power Module](https://holybro.com/products/pixhawk-4-power-module-pm07)
+    - Controls System
+  - High Power System
+    - [2A Fuse](https://www.amazon.com/Upgraded-Waterproof-Standard-YNZDRWA-Holders/dp/B0D7D25G62/)
+    - [50A Fuse](https://www.amazon.com/Ohleats-ANL-Fuse-Holder-Accessories/dp/B0DFWCJTMD/)
+    - [Emergency Stop (E-stop) button](https://www.amazon.com/APIELE-Mushroom-Emergency-Button-Switch/dp/B091CWYWGL/)
+    - [100A 12V DC 3 Stud Continuous Duty Solenoid](https://www.fleetpride.com/parts/cole-hersee-fan-clutch-solenoid-2461210bx)
+    -  [3A 1000V 1N5408 Rectifier Diode](https://www.amazon.com/50-Pieces-1N5408-Rectifier-Electronic/dp/B079KCH1VC/)
+    - Propulsion System
+
+- HAYAEnergy 12.8V 30Ah LiFePO4 Battery
+  - Low Power System
+    - Droking 12V to 5V DC Buck Converter
+    - Blue Sea Systems Fuse Block/Negative Bus
+    - 15A Fuse
+    - HolyBro PM07 Power Module
+    - Controls System
+  - High Power System
+    - 2A Fuse
+    - 50A Fuse
+    - Emergency Stop (E-stop) button
+    - 100A 12V DC 3 Stud Continuous Duty Solenoid
+    - 3A 1000V 1N5408 Rectifier Diode
+    - Propulsion System
