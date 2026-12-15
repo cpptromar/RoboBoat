@@ -209,4 +209,6 @@ Using female-to-female jumper wires, the RC receiver is connected to the Pixhawk
 
 _RC Receiver Connected to Pixhawk_
 
+</div>
+
 [(back to top)](#controls-system-hardware)

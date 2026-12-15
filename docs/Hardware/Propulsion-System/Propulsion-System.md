@@ -4,7 +4,14 @@ This is documentation for the propulsion system which includes:
 - Two [APISQUEEN U01 12V~16V 2Kg Thrust Brushless Underwater Thrusters](#apisqueen-u01-12v16v-2kg-thrust-brushless-underwater-thrusters)
   - Counterclockwise thruster on left side
   - Clockwise thruster on right side
-- APISQUEEN thrusters kit available [here](https://www.underwaterthruster.com/products/apisqueen-12v-16v-2kg-thrust-u01-tow-set-brushless-underwater-thruster-propeller-with-bi-directional-control-esc-for-rov-boat). Kit includes the above listed parts (two ESCs, two thrusters), XT60 threeway power splitter cable, 5V-25V to 5V-6V BEC (battery eliminator circuit) power module, and paired RC remote with RC receiver. Only the thrusters, ESCs, and threeway power splitter cable will be used.
+
+APISQUEEN thrusters kit was purchased [here](https://www.underwaterthruster.com/products/apisqueen-12v-16v-2kg-thrust-u01-tow-set-brushless-underwater-thruster-propeller-with-bi-directional-control-esc-for-rov-boat). Kit includes:
+- Above listed parts (two ESCs, two thrusters)
+- 3-way power splitter cable with power supply side having one male XT60 plug and ESC side having three female XT60 plugs
+- 5V-25V to 5V-6V BEC (battery eliminator circuit) power module
+- Paired RC remote with RC receiver
+
+Only the thrusters, ESCs, and 3-way power splitter cable were used.
 
 <div align="center">
 <img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/APISQUEEN-Kit.png" width="400" alt="Purchased APISQUEEN Thruster Kit">
@@ -32,7 +39,31 @@ _ESC Signal Wires_
 
 </div>
 
-The yellow XT60 terminals are connected to a 3-way split cable which is connected to a red wire and a black wire. The red wire is connected the solenoid, and the black wire is intended to be connected to the 12V battery's black negative terminal. See High Power System documentation for more info.
+The yellow XT60 terminals are connected to the 3-way power splitter cable which has had its male XT60 plug replaced with two crimped metal disconnect terminals: one for positive and one for ground.
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Original-3-Way-Power-Splitter.png" width="600" alt="3-Way Power Splitting Cable Before Modification">
+
+_3-Way Power Splitting Cable Before Modification_
+
+</div>
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/3-Way-Power-Splitter.jpg" width="600" alt="3-Way Power Splitting Cable After Modification">
+
+_3-Way Power Splitting Cable After Modification_
+
+</div>
+
+Then, they are each extended by connecting to wires that end in crimped ring terminals. The red wire is intended to connect to the solenoid, and the black wire is intended to connect to the 12V battery's negative terminal. See Power System documentation for more info on this power supply side of the 3-way power splitter cable.
+
+On the ESC side of the 3-way power splitter cable, the two ESCs' male XT60 plugs were plugged into two of the three available female XT60 plugs. The 3-way power splitter cable's remaining female XT60 plug is left unused.
+<div align="center">
+<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/ESCs-to-3-Way-Power-Splitter.jpg" width="600" alt="3-Way Power Splitting Cable Connected to ESCs">
+
+_3-Way Power Splitting Cable Connected to ESCs_
+
+</div>
 
 [(back to top)](#propulsion-system-hardware)
 
