@@ -55,7 +55,7 @@ _3-Way Power Splitting Cable After Modification_
 
 </div>
 
-Then, they are each extended by connecting to wires that end in crimped ring terminals. The red wire is intended to connect to the solenoid, and the black wire is intended to connect to the 12V battery's negative terminal. See Power System documentation for more info on this power supply side of the 3-way power splitter cable.
+Then, they are each extended by connecting to wires that end in crimped ring terminals. The red wire is intended to connect to the solenoid, and the black wire is intended to connect to the 12V battery's negative terminal. See [Power System documentation](../Power-System/Power-System.md) for more info on this power supply side of the 3-way power splitter cable.
 
 On the ESC side of the 3-way power splitter cable, the two ESCs' male XT60 plugs were plugged into two of the three available female XT60 plugs. The 3-way power splitter cable's remaining female XT60 plug is left unused.
 <div align="center">
