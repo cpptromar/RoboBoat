@@ -54,26 +54,27 @@ _Battery with Connections_
 [(back to top)](#power-system-hardware)
 
 ## Low Power System
+The low power system supplies power from the battery to the negative bus, buck converter, power module, and the controls system.
 
 [(back to top)](#power-system-hardware)
 
-### Droking 12V to 5V DC Buck Converter
+- ### Droking 12V to 5V DC Buck Converter
 
 [(back to top)](#power-system-hardware)
 
-### Blue Sea Systems Fuse Block/Negative Bus
+- ### Blue Sea Systems Fuse Block/Negative Bus
 
 [(back to top)](#power-system-hardware)
 
-### 15A Fuse
+- ### 15A Fuse
 
 [(back to top)](#power-system-hardware)
 
-### HolyBro PM07 Power Module
+- ### HolyBro PM07 Power Module
 
 [(back to top)](#power-system-hardware)
 
-### Controls System
+- ### Controls System
 
 [(back to top)](#power-system-hardware)
 
@@ -81,26 +82,26 @@ _Battery with Connections_
 
 [(back to top)](#power-system-hardware)
 
-### 2A Fuse
+- ### 2A Fuse
 
 [(back to top)](#power-system-hardware)
 
-### 50A Fuse
+- ### 50A Fuse
 
 [(back to top)](#power-system-hardware)
 
-### Emergency Stop (E-stop) button
+- ### Emergency Stop (E-stop) button
 
 [(back to top)](#power-system-hardware)
 
-### 100A 12V DC 3 Stud Continuous Duty Solenoid
+- ### 100A 12V DC 3 Stud Continuous Duty Solenoid
 
 [(back to top)](#power-system-hardware)
 
-### 3A 1000V 1N5408 Rectifier Diode
+- ### 3A 1000V 1N5408 Rectifier Diode
 
 [(back to top)](#power-system-hardware)
 
-### Propulsion System
+- ### Propulsion System
 
 [(back to top)](#power-system-hardware)
