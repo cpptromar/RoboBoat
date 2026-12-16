@@ -66,7 +66,7 @@ _Low Power System_
 [(back to top)](#power-system-hardware)
 
 - ### 15A Fuse
-  - The 15A fuse 
+  - The 15A fuse is stored in a waterproof inline fuse holder that connects the battery to the negative bus.
 
 <div align="center">
 <img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/15A-Fuse.jpg" width="300" alt="15A Fuse">
@@ -75,9 +75,37 @@ _15A Fuse_
 
 </div>
 
+<table>
+  <tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Fuse-Holder1.jpg" width="300" alt="Waterproof Inline Fuse Holder"></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Fuse-Holder2.jpg" width="300" alt="Included Assortment of Fuses"></td>
+  </tr>
+  <tr>
+    <td align="center">Waterproof Inline Fuse Holder</td>
+    <td align="center">Included Assortment of Fuses</td>
+  </tr>
+</table>
+
 [(back to top)](#power-system-hardware)
 
 - ### Blue Sea Systems Fuse Block/Negative Bus
+  - The fuse block with negative bus receives power from the battery, passes it through fuses and a buck converter, and provides it to the power module.
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Negative-Bus-Closeup.jpg" width="500" alt="Fuse Block with Negative Bus">
+
+_Fuse Block with Negative Bus_
+
+</div>
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Negative-Bus.jpg" width="500" alt="Fuse Block with Negative Bus and Cables">
+
+_Fuse Block with Negative Bus and Cables_
+
+</div>
+
+In reference to the above image, there are cables protruding from all sides of the negative bus.
 
 [(back to top)](#power-system-hardware)
 
