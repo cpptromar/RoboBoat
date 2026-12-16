@@ -34,9 +34,9 @@ The RoboBoat's hardware can be categorized into these systems:
 - #### Power System ([Learn more...](docs/Hardware/Power-System/Power-System.md))
   - [HAYAEnergy 12.8V 30Ah LiFePO4 Battery](https://www.amazon.com/LiFePO4-Battery-batteries-Off-Grid-Applications/dp/B09HKRC89D/)
   - Low Power System
-    - [Droking 12V to 5V DC Buck Converter](https://www.droking.com/dc-step-down-voltage-regulator-dc-12-24v-to-5v-5a-25w-buck-converter-module-waterproof-car-power-supply)
-    - [Blue Sea Systems Fuse Block/Negative Bus](https://www.amazon.com/Blue-Sea-Systems-5025-Blade/dp/B000THQ0CQ/)
     - [15A Fuse](https://www.amazon.com/Upgraded-Waterproof-Standard-YNZDRWA-Holders/dp/B0D7D25G62/)
+    - [Blue Sea Systems Fuse Block/Negative Bus](https://www.amazon.com/Blue-Sea-Systems-5025-Blade/dp/B000THQ0CQ/)
+    - [Droking 12V to 5V DC Buck Converter](https://www.droking.com/dc-step-down-voltage-regulator-dc-12-24v-to-5v-5a-25w-buck-converter-module-waterproof-car-power-supply)
     - [HolyBro PM07 Power Module](https://holybro.com/products/pixhawk-4-power-module-pm07)
     - Controls System
   - High Power System

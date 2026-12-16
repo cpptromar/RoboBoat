@@ -2,9 +2,9 @@
 This documentation contains the subfolders and documentation for the RoboBoat's power system hardware parts. It is divided into the high power system and low power system. Some parts may overlap and be included in multiple systems.
 - [HAYAEnergy 12.8V 30Ah LiFePO4 Battery](#hayaenergy-128v-30ah-lifepo4-battery) ([Store link](https://www.amazon.com/LiFePO4-Battery-batteries-Off-Grid-Applications/dp/B09HKRC89D/))
   - [Low Power System](#low-power-system)
-    - [Droking 12V to 5V DC Buck Converter](#droking-12v-to-5v-dc-buck-converter) ([Store link](https://www.droking.com/dc-step-down-voltage-regulator-dc-12-24v-to-5v-5a-25w-buck-converter-module-waterproof-car-power-supply))
-    - [Blue Sea Systems Fuse Block/Negative Bus](#blue-sea-systems-fuse-blocknegative-bus) ([Store link](https://www.amazon.com/Blue-Sea-Systems-5025-Blade/dp/B000THQ0CQ/))
     - [15A Fuse](#15a-fuse) ([Store link](https://www.amazon.com/Upgraded-Waterproof-Standard-YNZDRWA-Holders/dp/B0D7D25G62/))
+    - [Blue Sea Systems Fuse Block/Negative Bus](#blue-sea-systems-fuse-blocknegative-bus) ([Store link](https://www.amazon.com/Blue-Sea-Systems-5025-Blade/dp/B000THQ0CQ/))
+    - [Droking 12V to 5V DC Buck Converter](#droking-12v-to-5v-dc-buck-converter) ([Store link](https://www.droking.com/dc-step-down-voltage-regulator-dc-12-24v-to-5v-5a-25w-buck-converter-module-waterproof-car-power-supply))
     - [HolyBro PM07 Power Module](#holybro-pm07-power-module) ([Store link](https://holybro.com/products/pixhawk-4-power-module-pm07))
     - [Controls System](#controls-system) ([Documentation](../Controls-System/Controls-System.md))
 
@@ -54,11 +54,26 @@ _Battery with Connections_
 [(back to top)](#power-system-hardware)
 
 ## Low Power System
-The low power system supplies power from the battery to the negative bus, buck converter, power module, and the controls system.
+The low power system supplies power from the battery to  the controls system through a negative bus, buck converter, 15A fuse, and power module.
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Low-Power-Portion.png" width="300" alt="Low Power System">
+
+_Low Power System_
+
+</div>
 
 [(back to top)](#power-system-hardware)
 
-- ### Droking 12V to 5V DC Buck Converter
+- ### 15A Fuse
+  - The 15A fuse 
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/15A-Fuse.jpg" width="300" alt="15A Fuse">
+
+_15A Fuse_
+
+</div>
 
 [(back to top)](#power-system-hardware)
 
@@ -66,7 +81,7 @@ The low power system supplies power from the battery to the negative bus, buck c
 
 [(back to top)](#power-system-hardware)
 
-- ### 15A Fuse
+- ### Droking 12V to 5V DC Buck Converter
 
 [(back to top)](#power-system-hardware)
 
