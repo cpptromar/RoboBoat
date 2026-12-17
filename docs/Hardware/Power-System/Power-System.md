@@ -127,11 +127,11 @@ It is connected by its red and black input wires to the negative bus on the fuse
 
 <table>
   <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Buck-Converter-Back.jpg" width="400" alt="Buck Converter Wires"></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Buck-Converter-Back.jpg" width="400" alt="Buck Converter (Back)"></td>
     <td align="center"><img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Buck-Converter-to-Negative-Bus.jpg" width="400" alt="Buck Converter Connected"></td>
   </tr>
   <tr>
-    <td align="center">Buck Converter Wires</td>
+    <td align="center">Buck Converter (Back)</td>
     <td align="center">Buck Converter Connected</td>
   </tr>
 </table>
