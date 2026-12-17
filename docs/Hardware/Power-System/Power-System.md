@@ -114,7 +114,27 @@ _Fuse Block with Negative Bus and Cables_
 [(back to top)](#power-system-hardware)
 
 - ### Droking 12V to 5V DC Buck Converter
-  - The buck converter is intended to be used for dropping the battery's 12V down to 5V so that sensitive low voltage components can receive power from it without being damaged. It is connected
+  - The buck converter is intended to be used for dropping the battery's 12V down to 5V so that sensitive low voltage components can receive power from it without being damaged. It's currently not being used, but is available for supplying power additional components in the future.
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Buck-Converter.jpg" width="500" alt="Buck Converter">
+
+_Buck Converter_
+
+</div>
+
+It is connected by its red and black input wires to the negative bus on the fuse block. Its yellow and black output wires are currently unused.
+
+<table>
+  <tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Buck-Converter-Back.jpg" width="400" alt="Buck Converter Wires"></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Buck-Converter-to-Negative-Bus.jpg" width="400" alt="Buck Converter Connected"></td>
+  </tr>
+  <tr>
+    <td align="center">Buck Converter Wires</td>
+    <td align="center">Buck Converter Connected</td>
+  </tr>
+</table>
 
 [(back to top)](#power-system-hardware)
 
