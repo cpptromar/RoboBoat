@@ -92,7 +92,7 @@ _15A Fuse_
   - The fuse block with negative bus receives power from the battery, passes it through fuses and a buck converter, and provides it to the power module.
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Negative-Bus-Closeup.jpg" width="500" alt="Fuse Block with Negative Bus">
+<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Negative-Bus-Closeup.jpg" width="300" alt="Fuse Block with Negative Bus">
 
 _Fuse Block with Negative Bus_
 
@@ -105,11 +105,16 @@ _Fuse Block with Negative Bus and Cables_
 
 </div>
 
-In reference to the above image, there are cables protruding from all sides of the negative bus.
+- In reference to the above image, there are cables protruding from all sides of the negative bus. Starting at the left and going clockwise, the cables are:
+  - Inline fuse holder with 15A fuse that will connect to battery's positive terminal
+  - Positive and negative wires to connect to buck converter
+  - Cable that will connect to battery's negative terminal
+  - Female XT60 plug that will connect to power module
 
 [(back to top)](#power-system-hardware)
 
 - ### Droking 12V to 5V DC Buck Converter
+  - The buck converter is intended to be used for dropping the battery's 12V down to 5V so that sensitive low voltage components can receive power from it without being damaged. It is connected
 
 [(back to top)](#power-system-hardware)
 
