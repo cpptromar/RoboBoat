@@ -139,6 +139,27 @@ It is connected by its red and black input wires to the negative bus on the fuse
 [(back to top)](#power-system-hardware)
 
 - ### HolyBro PM07 Power Module
+The PM07 is an analog power module specifically designed to be compatible with and to provide power to flight controllers like the Pixhawk. It can accept an input voltage of 2S-14S (or about 7.4V to 51.8V lithium battery).
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Power-Module.jpg" width="500" alt="Power Module">
+
+_Power Module_
+
+</div>
+
+Its male XT60 plug connects to the negative bus's female XT60 plug and receives power from the battery through there. The power module converts that 12V input into 5.2V, and outputs lower power from its PWR1 port to the Pixhawk's POWER port through a 6-pin JST GH to 6-pin Molex Picoblade connector.
+
+<table>
+  <tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Power-Module-to-Negative-Bus.jpg" width="400" alt="Power Module Connected to Negative Bus"></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Power-Module-to-Pixhawk.jpg" width="400" alt="Power Module Connected to Pixhawk"></td>
+  </tr>
+  <tr>
+    <td align="center">Power Module Connected to Negative Bus</td>
+    <td align="center">Power Module Connected to Pixhawk</td>
+  </tr>
+</table>
 
 [(back to top)](#power-system-hardware)
 
