@@ -116,14 +116,14 @@ _Fuse Block with Negative Bus and Cables_
 - ### Droking 12V to 5V DC Buck Converter
   - The buck converter is intended to be used for dropping the battery's 12V down to 5V so that sensitive low voltage components can receive power from it without being damaged. It's currently not being used, but is available for supplying power additional components in the future.
 
-<div align="center">
-<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Buck-Converter.jpg" width="500" alt="Buck Converter">
+  <div align="center">
+  <img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Buck-Converter.jpg" width="500" alt="Buck Converter">
+  
+  _Buck Converter_
+  
+  </div>
 
-_Buck Converter_
-
-</div>
-
-It is connected by its red and black input wires to the negative bus on the fuse block. Its yellow and black output wires are currently unused.
+  - It is connected by its red and black input wires to the negative bus on the fuse block. Its yellow and black output wires are currently unused.
 
 <table>
   <tr>
@@ -139,16 +139,16 @@ It is connected by its red and black input wires to the negative bus on the fuse
 [(back to top)](#power-system-hardware)
 
 - ### HolyBro PM07 Power Module
-The PM07 is an analog power module specifically designed to be compatible with and to provide power to flight controllers like the Pixhawk. It can accept an input voltage of 2S-14S (or about 7.4V to 51.8V lithium battery).
+  - The PM07 is an analog power module specifically designed to be compatible with and to provide power to flight controllers like the Pixhawk. It can accept an input voltage of 2S-14S (or about 7.4V to 51.8V lithium battery).
 
-<div align="center">
-<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Power-Module.jpg" width="500" alt="Power Module">
+  <div align="center">
+  <img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Power-Module.jpg" width="500" alt="Power Module">
 
-_Power Module_
+  _Power Module_
 
-</div>
+  </div>
 
-Its male XT60 plug connects to the negative bus's female XT60 plug and receives power from the battery through there. The power module converts that 12V input into 5.2V, and outputs lower power from its PWR1 port to the Pixhawk's POWER port through a 6-pin JST GH to 6-pin Molex Picoblade connector.
+  - Its male XT60 plug connects to the negative bus's female XT60 plug and receives power from the battery through there. The power module converts that 12V input into 5.2V, and outputs lower power from its PWR1 port to the Pixhawk's POWER port through a 6-pin JST GH to 6-pin Molex Picoblade connector.
 
 <table>
   <tr>
@@ -164,6 +164,7 @@ Its male XT60 plug connects to the negative bus's female XT60 plug and receives 
 [(back to top)](#power-system-hardware)
 
 - ### Controls System
+  - The low power path delivers power from the battery to the controls system starting with the Pixhawk. Then, the Pixhawk delivers power to the rest of the controls system: GPS+Compass module, safety switch, radio telemetry kit's air module, and RC receiver. See [Controls System documentation] for more details.
 
 [(back to top)](#power-system-hardware)
 
