@@ -54,7 +54,7 @@ _Battery with Connections_
 [(back to top)](#power-system-hardware)
 
 ## Low Power System
-The low power system supplies power from the battery to  the controls system through a negative bus, buck converter, 15A fuse, and power module.
+The low power system supplies power from the battery to  the controls system through a negative bus, buck converter, 15A fuse, and power module. It begins powering the controls system with the Pixhawk and then, the Pixhawk distributes the power to the GPS/compass, RC receiver, radio telemetry kit, and safety switch.
 
 <div align="center">
 <img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Low-Power-Portion.png" width="300" alt="Low Power System">
@@ -139,7 +139,7 @@ _Fuse Block with Negative Bus and Cables_
 [(back to top)](#power-system-hardware)
 
 - ### HolyBro PM07 Power Module
-  - The PM07 is an analog power module specifically designed to be compatible with and to provide power to flight controllers like the Pixhawk. It can accept an input voltage of 2S-14S (or about 7.4V to 51.8V lithium battery). It works with Ardupilot and Mission Planner to allow users to monitor the voltage levels of the battery. The [quick start guide](https://docs.holybro.com/power-module-and-pdb/power-module/pm07-quick-start-guide) and [analog power module setup guide](https://docs.holybro.com/power-module-and-pdb/power-module/analog-power-module-setup) from the seller Holybro are useful to read.
+  - The PM07 is an analog power module specifically designed to be compatible with and to provide power to flight controllers like the Pixhawk. It can accept an input voltage of 2S-14S (or about 7.4V to 51.8V lithium battery). It works with Ardupilot and Mission Planner to allow users to monitor the voltage levels of the battery. The [quick start guide](https://docs.holybro.com/power-module-and-pdb/power-module/pm07-quick-start-guide) and [analog power module setup guide](https://docs.holybro.com/power-module-and-pdb/power-module/analog-power-module-setup) from the seller Holybro are useful to read. It can also function as a power distribution board (PDB) for other components.
 
   <div align="center">
   <img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Power-Module.jpg" width="500" alt="Power Module">
@@ -171,7 +171,7 @@ _Fuse Block with Negative Bus and Cables_
 [(back to top)](#power-system-hardware)
 
 ## High Power System
-The high power system supplies power from the battery to  the propulsion system using a 50A fuse, 2A fuse, solenoid, diode, and E-stop button.
+The high power system supplies power from the battery to  the propulsion system using a 50A fuse, 2A fuse, solenoid, diode, and E-stop button. The propulsion system (ESCs and thrusters) receives the power from the battery, but the high power system is required to easily control/regulate the flow of power for safety purposes.
 
 <div align="center">
 <img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/High-Power-Portion.png" width="300" alt="High Power System">
@@ -183,7 +183,7 @@ _High Power System_
 [(back to top)](#power-system-hardware)
 
 - ### 50A Fuse
-  - 
+  - The 50A fuse is directly connected to the battery's red terminal and delivers power to the rest of the high power system.
 
 [(back to top)](#power-system-hardware)
 
