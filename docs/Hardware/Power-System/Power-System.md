@@ -9,8 +9,8 @@ This documentation contains the subfolders and documentation for the RoboBoat's 
     - [Controls System](#controls-system) ([Documentation](../Controls-System/Controls-System.md))
 
   - [High Power System](#high-power-system)
-    - [2A Fuse](#2a-fuse) ([Store link](https://www.amazon.com/Upgraded-Waterproof-Standard-YNZDRWA-Holders/dp/B0D7D25G62/))
     - [50A Fuse](#50a-fuse) ([Store link](https://www.amazon.com/Ohleats-ANL-Fuse-Holder-Accessories/dp/B0DFWCJTMD/))
+    - [2A Fuse](#2a-fuse) ([Store link](https://www.amazon.com/Upgraded-Waterproof-Standard-YNZDRWA-Holders/dp/B0D7D25G62/))
     - [Emergency Stop (E-stop) button](#emergency-stop-e-stop-button) ([Store link](https://www.amazon.com/APIELE-Mushroom-Emergency-Button-Switch/dp/B091CWYWGL/))
     - [100A 12V DC 3 Stud Continuous Duty Solenoid](#100a-12v-dc-3-stud-continuous-duty-solenoid) ([Store link](https://www.fleetpride.com/parts/cole-hersee-fan-clutch-solenoid-2461210bx))
     -  [3A 1000V 1N5408 Rectifier Diode](#3a-1000v-1n5408-rectifier-diode) ([Store link](https://www.amazon.com/50-Pieces-1N5408-Rectifier-Electronic/dp/B079KCH1VC/))
@@ -139,7 +139,7 @@ _Fuse Block with Negative Bus and Cables_
 [(back to top)](#power-system-hardware)
 
 - ### HolyBro PM07 Power Module
-  - The PM07 is an analog power module specifically designed to be compatible with and to provide power to flight controllers like the Pixhawk. It can accept an input voltage of 2S-14S (or about 7.4V to 51.8V lithium battery).
+  - The PM07 is an analog power module specifically designed to be compatible with and to provide power to flight controllers like the Pixhawk. It can accept an input voltage of 2S-14S (or about 7.4V to 51.8V lithium battery). It works with Ardupilot and Mission Planner to allow users to monitor the voltage levels of the battery. The [quick start guide](https://docs.holybro.com/power-module-and-pdb/power-module/pm07-quick-start-guide) and [analog power module setup guide](https://docs.holybro.com/power-module-and-pdb/power-module/analog-power-module-setup) from the seller Holybro are useful to read.
 
   <div align="center">
   <img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Power-Module.jpg" width="500" alt="Power Module">
@@ -150,33 +150,44 @@ _Fuse Block with Negative Bus and Cables_
 
   - Its male XT60 plug connects to the negative bus's female XT60 plug and receives power from the battery through there. The power module converts that 12V input into 5.2V, and outputs lower power from its PWR1 port to the Pixhawk's POWER port through a 6-pin JST GH to 6-pin Molex Picoblade connector.
 
-<table>
-  <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Power-Module-to-Negative-Bus.jpg" width="400" alt="Power Module Connected to Negative Bus"></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Power-Module-to-Pixhawk.jpg" width="400" alt="Power Module Connected to Pixhawk"></td>
-  </tr>
-  <tr>
-    <td align="center">Power Module Connected to Negative Bus</td>
-    <td align="center">Power Module Connected to Pixhawk</td>
-  </tr>
-</table>
+  <table>
+    <tr>
+      <td align="center"><img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Power-Module-to-Negative-Bus.jpg" width="400" alt="Power Module Connected to Negative Bus"></td>
+      <td align="center"><img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Power-Module-to-Pixhawk.jpg" width="400" alt="Power Module Connected to Pixhawk"></td>
+    </tr>
+    <tr>
+      <td align="center">Power Module Connected to Negative Bus</td>
+      <td align="center">Power Module Connected to Pixhawk</td>
+    </tr>
+  </table>
+
+  - The rest of the power module's board can be modified/added to in the future to perform other functions.
 
 [(back to top)](#power-system-hardware)
 
 - ### Controls System
-  - The low power path delivers power from the battery to the controls system starting with the Pixhawk. Then, the Pixhawk delivers power to the rest of the controls system: GPS+Compass module, safety switch, radio telemetry kit's air module, and RC receiver. See [Controls System documentation] for more details.
+  - The low power path delivers power from the battery to the controls system starting with the Pixhawk. Then, the Pixhawk delivers power to the rest of the controls system: GPS+Compass module, safety switch, radio telemetry kit's air module, and RC receiver. See [Controls System documentation](../Controls-System/Controls-System.md) for more details.
 
 [(back to top)](#power-system-hardware)
 
 ## High Power System
+The high power system supplies power from the battery to  the propulsion system using a 50A fuse, 2A fuse, solenoid, diode, and E-stop button.
 
-[(back to top)](#power-system-hardware)
+<div align="center">
+<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/High-Power-Portion.png" width="300" alt="High Power System">
 
-- ### 2A Fuse
+_High Power System_
+
+</div>
 
 [(back to top)](#power-system-hardware)
 
 - ### 50A Fuse
+  - 
+
+[(back to top)](#power-system-hardware)
+
+- ### 2A Fuse
 
 [(back to top)](#power-system-hardware)
 

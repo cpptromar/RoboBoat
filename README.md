@@ -40,8 +40,8 @@ The RoboBoat's hardware can be categorized into these systems:
     - [HolyBro PM07 Power Module](https://holybro.com/products/pixhawk-4-power-module-pm07)
     - Controls System
   - High Power System
-    - [2A Fuse](https://www.amazon.com/Upgraded-Waterproof-Standard-YNZDRWA-Holders/dp/B0D7D25G62/)
     - [50A Fuse](https://www.amazon.com/Ohleats-ANL-Fuse-Holder-Accessories/dp/B0DFWCJTMD/)
+    - [2A Fuse](https://www.amazon.com/Upgraded-Waterproof-Standard-YNZDRWA-Holders/dp/B0D7D25G62/)
     - [Emergency Stop (E-stop) button](https://www.amazon.com/APIELE-Mushroom-Emergency-Button-Switch/dp/B091CWYWGL/)
     - [100A 12V DC 3 Stud Continuous Duty Solenoid](https://www.fleetpride.com/parts/cole-hersee-fan-clutch-solenoid-2461210bx)
     -  [3A 1000V 1N5408 Rectifier Diode](https://www.amazon.com/50-Pieces-1N5408-Rectifier-Electronic/dp/B079KCH1VC/)
