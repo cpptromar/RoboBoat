@@ -183,7 +183,28 @@ _High Power System_
 [(back to top)](#power-system-hardware)
 
 - ### 50A Fuse
-  - The 50A fuse is directly connected to the battery's red terminal and delivers power to the rest of the high power system.
+  - The 50A fuse is directly connected to the battery's red terminal and delivers power to the rest of the high power system and propulsion system.
+
+  <div align="center">
+  <img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/50A-Fuse.jpg" width="400" alt="50A Fuse in ANL Holder">
+  
+  _50A Fuse in ANL Holder_
+  
+  </div>
+
+  <div align="center">
+  <img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/50A-Fuse-to-Battery-Clean.jpg" width="400" alt="50A Fuse Connected to Battery">
+  
+  _50A Fuse Connected to Battery_
+  
+  </div>
+
+  <div align="center">
+  <img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Higher-Power-System2.jpg" width="400" alt="Higher Power System">
+  
+  _Higher Power System_
+  
+  </div>
 
 [(back to top)](#power-system-hardware)
 
