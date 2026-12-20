@@ -209,10 +209,10 @@ _High Power System_
 [(back to top)](#power-system-hardware)
 
 - ### 2A Fuse
-  - The 2A fuse is stored in a waterproof inline fuse holder that connects the 50A fuse to the solenoid. Through this connection, power from the battery is delivered to the solenoid's large battery stud.
+  - The 2A fuse is stored in a waterproof inline fuse holder that connects the 50A fuse to the solenoid. Through this connection, power from the battery is delivered to one of the solenoid's small coil/excitation studs.
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/2A-Fuse.jpg" width="300" alt="15A Fuse">
+<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/2A-Fuse.jpg" width="500" alt="15A Fuse">
 
 _2A Fuse_
 
@@ -232,6 +232,18 @@ _2A Fuse_
 [(back to top)](#power-system-hardware)
 
 - ### Emergency Stop (E-stop) button
+  - The emergency stop (E-stop) button is required as a safety measure and can be pressed at any time to disconnect the thrusters from power.
+
+  <table>
+  <tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/E-Stop-Top.jpg" width="300" alt="E-Stop Button Top View"></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/E-Stop-Side-View.jpg" width="300" alt="E-Stop Button Side View"></td>
+  </tr>
+  <tr>
+    <td align="center">E-Stop Button Top View</td>
+    <td align="center">E-Stop Button Side View</td>
+  </tr>
+  </table>
 
 [(back to top)](#power-system-hardware)
 
