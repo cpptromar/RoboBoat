@@ -202,7 +202,7 @@ _High Power System_
   <div align="center">
   <img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Higher-Power-System2.jpg" width="400" alt="Higher Power System">
   
-  _Higher Power System_
+  _Higher Power System (Early version before rewiring ESC. Loose red wire at bottom since has been replaced)_
   
   </div>
 
