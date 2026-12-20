@@ -193,22 +193,41 @@ _High Power System_
   </div>
 
   <div align="center">
-  <img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/50A-Fuse-to-Battery-Clean.jpg" width="400" alt="50A Fuse Connected to Battery">
-  
-  _50A Fuse Connected to Battery_
-  
-  </div>
-
-  <div align="center">
   <img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Higher-Power-System.jpg" width="400" alt="Higher Power System">
   
   _Higher Power System (Early version before rewiring ESC. At the bottom, loose black wire has since been moved and loose red wire has been replaced)_
   
   </div>
 
+  <div align="center">
+  <img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/50A-Fuse-to-Battery-Clean.jpg" width="400" alt="50A Fuse Connected to Battery">
+  
+  _50A Fuse Connected to Battery_
+  
+  </div>
+
 [(back to top)](#power-system-hardware)
 
 - ### 2A Fuse
+  - The 2A fuse is stored in a waterproof inline fuse holder that connects the 50A fuse to the solenoid. Through this connection, power from the battery is delivered to the solenoid's large battery stud.
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/2A-Fuse.jpg" width="300" alt="15A Fuse">
+
+_2A Fuse_
+
+</div>
+
+<table>
+  <tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Fuse-Holder1.jpg" width="300" alt="Waterproof Inline Fuse Holder"></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Fuse-Holder2.jpg" width="300" alt="Included Assortment of Fuses"></td>
+  </tr>
+  <tr>
+    <td align="center">Waterproof Inline Fuse Holder</td>
+    <td align="center">Included Assortment of Fuses</td>
+  </tr>
+</table>
 
 [(back to top)](#power-system-hardware)
 
