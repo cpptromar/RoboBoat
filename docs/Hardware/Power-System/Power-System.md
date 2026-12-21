@@ -51,6 +51,22 @@ _Battery with Connections_
 
 </div>
 
+Refer to the cybersystem diagram and schematic for guidance:
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/RoboBoat-Cybersystem-Diagram.png" width="600" alt="Cybersystem Wiring Schematic">
+
+_Cybersystem Diagram_
+
+</div>
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/RoboBoat-Cybersystem-Schematic.png" width="600" alt="Cybersystem Wiring Schematic">
+
+_Cybersystem Wiring Schematic_
+
+</div>
+
 [(back to top)](#power-system-hardware)
 
 ## Low Power System
@@ -285,9 +301,25 @@ _2A Fuse_
 [(back to top)](#power-system-hardware)
 
 - ### 3A 1000V 1N5408 Rectifier Diode
+  - The diode is used as a safety measure on the solenoid's bottom studs to prevent inductive kickback. Its cathode (-) is connected to the left excitation stud, and the anode (+) is connected to the ground stud.
+
+  <div align="center">
+  <img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Diode.png" width="400" alt="Solenoid">
+  
+  _1N5408 Rectifier Diode_
+  
+  </div>
+
+  <div align="center">
+  <img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Solenoid.jpg" width="400" alt="Solenoid">
+  
+  _Diode Connected Between Solenoid's Excitation and Ground Studs (wrapped in pink heat shrink wrap)_
+  
+  </div>
 
 [(back to top)](#power-system-hardware)
 
 - ### Propulsion System
+  - The high power path delivers power from the battery to the propulsion system starting with the 50A fuse and solenoid. Then, if the E-stop button's circuit is closed, power is delivered to the propulsion system: ESCs and thrusters. See [Propulsion System documentation](../Propulsion-System/Propulsion-System.md) for more details.
 
 [(back to top)](#power-system-hardware)
