@@ -244,18 +244,43 @@ _2A Fuse_
     <td align="center">E-Stop Button Side View</td>
   </tr>
   </table>
+  
+  - The E-stop's black wire is connected to the battery's negative terminal, and its red wire is connected to the solenoid's small coil/excitation stud opposite the 50A fuse connection.
 
   <div align="center">
   <img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/E-Stop-to-Battery-Clean.jpg" width="400" alt="E-Stop Connections">
   
-  _E-Stop Connections_
+  _E-Stop Connections to Battery and Solenoid_
   
   </div>
+
+  - When the E-stop button is pressed down, its internal circuit is close and allows current to flow through. When the E-stop button is twisted clockwise for release, the internal cicuit is open and no current can flow through.
 
 [(back to top)](#power-system-hardware)
 
 - ### 100A 12V DC 3 Stud Continuous Duty Solenoid
-  - 
+  - The solenoid is an essential component of the high power system. It works with the E-Stop to help regulate/control the flow of power to the thrusters. There are four studs on the solenoid:
+    - Top two studs are the battery and motor studs which receive power from the battery and provide it to the thrusters.
+    - Bottom two studs are coil/excitation and ground studs which control whether or not current can flow through the top two studs. It is the ignition switch. There is a diode that connects to these studs in parallel which protects this ignition switch against inductive kickback.
+
+  <div align="center">
+  <img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Solenoid.jpg" width="400" alt="Solenoid">
+  
+  _Solenoid, Diode, and Connections_
+  
+  </div>
+
+  - When the E-stop button's circuit is closed, current can flow as such:
+    1. Battery's positive terminal
+    2. 50A fuse
+    3. Left excitation stud
+    4. Through solenoid's internal coil which creates a magnetic field
+    5. Right ground stud
+    6. E-stop button
+    7. Battery's negative terminal
+    - The solenoid's internal coil creates a magnetic field that closes the circuit between the battery and motor studs which allows power to flow from battery to the propulsion system.
+
+  - When the E-stop button's circuit is open, the solenoid's excitation and ground studs have no connections to ground. The solenoid is inert and has no power flowing through it.
 
 [(back to top)](#power-system-hardware)
 
