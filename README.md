@@ -32,25 +32,26 @@ The RoboBoat's hardware can be categorized into these systems:
   - Above parts (two ESCs, two thrusters) were included in a purchased APISQUEEN thrusters kit ([Store link](https://www.underwaterthruster.com/products/apisqueen-12v-16v-2kg-thrust-u01-tow-set-brushless-underwater-thruster-propeller-with-bi-directional-control-esc-for-rov-boat))
 
 - #### Power System ([Learn more...](docs/Hardware/Power-System/Power-System.md))
-  - [HAYAEnergy 12.8V 30Ah LiFePO4 Battery](https://www.amazon.com/LiFePO4-Battery-batteries-Off-Grid-Applications/dp/B09HKRC89D/)
-  - Low Power System
-    - [15A Fuse](https://www.amazon.com/Upgraded-Waterproof-Standard-YNZDRWA-Holders/dp/B0D7D25G62/)
-    - [Blue Sea Systems Fuse Block/Negative Bus](https://www.amazon.com/Blue-Sea-Systems-5025-Blade/dp/B000THQ0CQ/)
-    - [Droking 12V to 5V DC Buck Converter](https://www.droking.com/dc-step-down-voltage-regulator-dc-12-24v-to-5v-5a-25w-buck-converter-module-waterproof-car-power-supply)
-    - [HolyBro PM07 Power Module](https://holybro.com/products/pixhawk-4-power-module-pm07)
-    - Controls System
-  - High Power System
-    - [50A Fuse](https://www.amazon.com/Ohleats-ANL-Fuse-Holder-Accessories/dp/B0DFWCJTMD/)
-    - [2A Fuse](https://www.amazon.com/Upgraded-Waterproof-Standard-YNZDRWA-Holders/dp/B0D7D25G62/)
-    - [Emergency Stop (E-stop) button](https://www.amazon.com/APIELE-Mushroom-Emergency-Button-Switch/dp/B091CWYWGL/)
-    - [100A 12V DC 3 Stud Continuous Duty Solenoid](https://www.fleetpride.com/parts/cole-hersee-fan-clutch-solenoid-2461210bx)
-    -  [3A 1000V 1N5408 Rectifier Diode](https://www.amazon.com/50-Pieces-1N5408-Rectifier-Electronic/dp/B079KCH1VC/)
-    - Propulsion System
+  - [HAYAEnergy 12.8V 30Ah LiFePO4 Battery](docs/Hardware/Power-System/Power-System.md#hayaenergy-128v-30ah-lifepo4-battery) ([Store link](https://www.amazon.com/LiFePO4-Battery-batteries-Off-Grid-Applications/dp/B09HKRC89D/))
+  - [Low Power System](docs/Hardware/Power-System/Power-System.md#low-power-system)
+    - [15A Fuse](docs/Hardware/Power-System/Power-System.md#15a-fuse) ([Store link](https://www.amazon.com/Upgraded-Waterproof-Standard-YNZDRWA-Holders/dp/B0D7D25G62/))
+    - [Blue Sea Systems Fuse Block/Negative Bus](docs/Hardware/Power-System/Power-System.md#blue-sea-systems-fuse-blocknegative-bus) ([Store link](https://www.amazon.com/Blue-Sea-Systems-5025-Blade/dp/B000THQ0CQ/))
+    - [Droking 12V to 5V DC Buck Converter](docs/Hardware/Power-System/Power-System.md#droking-12v-to-5v-dc-buck-converter) ([Store link](https://www.droking.com/dc-step-down-voltage-regulator-dc-12-24v-to-5v-5a-25w-buck-converter-module-waterproof-car-power-supply))
+    - [HolyBro PM07 Power Module](docs/Hardware/Power-System/Power-System.md#holybro-pm07-power-module) ([Store link](https://holybro.com/products/pixhawk-4-power-module-pm07))
+    - [Controls System](docs/Hardware/Power-System/Power-System.md#controls-system) ([Documentation](../Controls-System/Controls-System.md))
 
-- #### Ground Control Station
-  - [Flysky FS-i6X RC Remote](https://www.amazon.com/Flysky-FS-i6X-Transmitter-FS-iA6B-Receiver/dp/B0744DPPL8/)
-  - [Windows 10](https://www.microsoft.com/en-us/software-download/windows10)/[Windows 11](https://www.microsoft.com/en-us/software-download/windows11) Laptop with [Mission Planner](https://ardupilot.org/planner/)
+  - [High Power System](docs/Hardware/Power-System/Power-System.md#high-power-system)
+    - [50A Fuse](docs/Hardware/Power-System/Power-System.md#50a-fuse) ([Store link](https://www.amazon.com/Ohleats-ANL-Fuse-Holder-Accessories/dp/B0DFWCJTMD/))
+    - [2A Fuse](docs/Hardware/Power-System/Power-System.md#2a-fuse) ([Store link](https://www.amazon.com/Upgraded-Waterproof-Standard-YNZDRWA-Holders/dp/B0D7D25G62/))
+    - [Emergency Stop (E-stop) button](docs/Hardware/Power-System/Power-System.md#emergency-stop-e-stop-button) ([Store link](https://www.amazon.com/APIELE-Mushroom-Emergency-Button-Switch/dp/B091CWYWGL/))
+    - [100A 12V DC 3 Stud Continuous Duty Solenoid](docs/Hardware/Power-System/Power-System.md#100a-12v-dc-3-stud-continuous-duty-solenoid) ([Store link](https://www.fleetpride.com/parts/cole-hersee-fan-clutch-solenoid-2461210bx))
+    -  [3A 1000V 1N5408 Rectifier Diode](docs/Hardware/Power-System/Power-System.md#3a-1000v-1n5408-rectifier-diode) ([Store link](https://www.amazon.com/50-Pieces-1N5408-Rectifier-Electronic/dp/B079KCH1VC/))
+    - [Propulsion System](docs/Hardware/Power-System/Power-System.md#propulsion-system) ([Documentation](../Propulsion-System/Propulsion-System.md))
+
+- #### Ground Control Station ([Learn more...](docs/Hardware/Ground-Control-Station/Ground-Control-Station.md))
   - [3DR 500MW 915Mhz Radio Telemetry Kit (Ground Module)](https://www.amazon.com/Soulload-Telemetry-915Mhz-Transmit-Pixhawk/dp/B0768WQ989/)
+  - [Flysky FS-i6X RC Transmitter/Remote](https://www.amazon.com/Flysky-FS-i6X-Transmitter-FS-iA6B-Receiver/dp/B0744DPPL8/)
+  - [Windows 10](https://www.microsoft.com/en-us/software-download/windows10)/[Windows 11](https://www.microsoft.com/en-us/software-download/windows11) Laptop with [Mission Planner](https://ardupilot.org/planner/)
 
 The parts of the cybersystem architecture are organized in this diagram:
 ![Cybersystem Diagram](docs/images-and-videos/RoboBoat-Cybersystem-Diagram.png)
