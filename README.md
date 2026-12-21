@@ -80,7 +80,7 @@ _Cybersystem Wiring_
 </div>
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/RoboBoat Cybersystem Schematic.png" width="600" alt="Cybersystem Wiring Schematic">
+<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/RoboBoat-Cybersystem-Schematic.png" width="600" alt="Cybersystem Wiring Schematic">
 
 _Cybersystem Wiring Schematic_
 
