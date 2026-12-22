@@ -5,6 +5,29 @@ This is documentation for the Ground Control System which includes:
 - [Windows 10/Windows 11 Laptop with Mission Planner](#windows-10windows-11-laptop-with-mission-planner) (Links: [W10 ISO](https://www.microsoft.com/en-us/software-download/windows10), [W11 ISO](https://www.microsoft.com/en-us/software-download/windows11), and [MP Software](https://ardupilot.org/planner/))
 
 ## 3DR 500MW 915Mhz Radio Telemetry Kit (Ground Module)
+The radio telemetry kit allows for wireless communication between the Pixhawk and computer. There are two pieces in the kit:
+- Ground Module that is connected to laptop (ground control station)
+- Air Module that is connected to the Pixhawk (controls system)
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Telemetry-Modules-and-Antennas.jpg" width="500" alt="Radio Telemetry Kit Modules and Antennas">
+
+_Radio Telemetry Kit Modules and Antennas (Ground on top, Air on bottom)_
+
+</div>
+
+<table>
+  <tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/telemetry-kit.png" width="100%" alt="Telemetry Kit Parts"></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/telemetry-kit2.jpg" width="90%" alt="Safety Switch LED"></td>
+  </tr>
+  <tr>
+    <td align="center">Telemetry Kit Parts (Air on left, Ground on right)</td>
+    <td align="center">Safety Switch LED (Ground on left, Air on right)</td>
+  </tr>
+</table>
+
+When using this telemetry kit to wirelessly connect the Pixhawk to Mission Planner, the default BAUD rate should be 57600. While the Air Module is connected to the TELEM 1 port on the Pixhawk, the Ground Module is connected to the laptop's USB port.
 
 [(back to top)](#ground-control-station-hardware)
 
