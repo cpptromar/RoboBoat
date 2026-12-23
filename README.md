@@ -49,9 +49,9 @@ The RoboBoat's hardware can be categorized into these systems:
     - [Propulsion System](docs/Hardware/Power-System/Power-System.md#propulsion-system) ([Documentation](../Propulsion-System/Propulsion-System.md))
 
 - #### Ground Control Station ([Learn more...](docs/Hardware/Ground-Control-Station/Ground-Control-Station.md))
-  - [3DR 500MW 915Mhz Radio Telemetry Kit (Ground Module)](https://www.amazon.com/Soulload-Telemetry-915Mhz-Transmit-Pixhawk/dp/B0768WQ989/)
-  - [Flysky FS-i6X RC Transmitter/Remote](https://www.amazon.com/Flysky-FS-i6X-Transmitter-FS-iA6B-Receiver/dp/B0744DPPL8/)
-  - [Windows 10](https://www.microsoft.com/en-us/software-download/windows10)/[Windows 11](https://www.microsoft.com/en-us/software-download/windows11) Laptop with [Mission Planner](https://ardupilot.org/planner/)
+  - [3DR 500MW 915Mhz Radio Telemetry Kit (Ground Module)](docs/Hardware/Ground-Control-Station/Ground-Control-Station.md#3dr-500mw-915mhz-radio-telemetry-kit-ground-module) ([Store link](https://www.amazon.com/Soulload-Telemetry-915Mhz-Transmit-Pixhawk/dp/B0768WQ989/))
+  - [Flysky FS-i6X RC Transmitter/Remote](docs/Hardware/Ground-Control-Station/Ground-Control-Station.md#flysky-fs-i6x-rc-transmitterremote) ([Store link](https://www.amazon.com/Flysky-FS-i6X-Transmitter-FS-iA6B-Receiver/dp/B0744DPPL8/))
+  - [Windows 10/Windows 11 Laptop with Mission Planner](docs/Hardware/Ground-Control-Station/Ground-Control-Station.md#windows-10windows-11-laptop-with-mission-planner) (Download links: [W10 ISO](https://www.microsoft.com/en-us/software-download/windows10), [W11 ISO](https://www.microsoft.com/en-us/software-download/windows11), and [MP Software](https://ardupilot.org/planner/))
 
 The parts of the cybersystem architecture are organized in this diagram:
 ![Cybersystem Diagram](docs/images-and-videos/RoboBoat-Cybersystem-Diagram.png)
