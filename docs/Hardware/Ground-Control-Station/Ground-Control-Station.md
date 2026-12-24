@@ -59,7 +59,7 @@ _RC Remote's SWC, SWD, and Right Joystick_
 [(back to top)](#ground-control-station-hardware)
 
 ## Windows 10/Windows 11 Laptop with Mission Planner
-We used two Windows laptops (one used Windows 10 and the other used Windows 11) with the Mission Planner software installed onto them. This is essential for configuring the Ardupilot firmware's parameters and modifying the Pixhawk which is the central component of the boat's control systems.
+We used a Windows laptop with the Mission Planner software installed onto it. This is essential for configuring the Ardupilot firmware's parameters and modifying the Pixhawk which is the central component of the boat's control systems. The radio telemetry kit ground module is plugged into its USB port to facilitate wireless connection to the Pixhawk. Over this connection, they can exchange data such as commands 
 
 <div align="center">
 <img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Mission-Planner.png" width="400" alt="Mission Planner">
