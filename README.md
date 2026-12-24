@@ -143,7 +143,7 @@ _Mission Planner_
 4. Ensure that all components except to the battery are properly wired up according the cybersystem diagram/schematic/photo and hardware documentation (click "Learn more..." links above). All of the parts should be in their places already, but it's good to make sure.
 
 5. Provide power to the whole cybersystem by connecting two red cables (from the 50A fuse and fuse block/negative bus) to the red positive terminal of the battery and three blacks cables (from ESCs' 3-way split cable, fuse block/negative bus, and E-stop button) to the black negative terminal of the 12V LiFePO battery.
-    - Thusters should make a 3-beep sound pattern which signals that they are receiving proper power
+    - Thusters should make a 3-beep sound pattern which signals that they are receiving proper power ([Listen](docs/images-and-videos/Power-to-Thrusters.mp3))
 
 6. Hold the safety switch button for a few seconds until the red LED stops flashing and turns solid.
     - Thrusters should make a sustained 2-beep sound pattern which means that they are receiving proper signal from the Pixhawk
