@@ -122,20 +122,27 @@ _Mission Planner_
 
 <table>
   <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/USB-to-Micro-USB-Cable.jpg" width="500" alt="Micro-USB Cable"></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/USB-to-Micro-USB-Cable.jpg" width="700" alt="Micro-USB Cable"></td>
     <td align="center"><img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/telemetry-kit.png" width="400" alt="Telemetry Kit Parts (Air on left, Ground on right)"></td>
   </tr>
   <tr>
-    <td align="center">Micro-USB Cable</td>
-    <td align="center">Telemetry Kit Parts (Air on left, Ground on right)</td>
+    <td align="center">Micro-USB Cable for Wired</td>
+    <td align="center">Telemetry Kit Parts (Air on left, Ground on right) for Wireless</td>
   </tr>
 </table>
 
 3. For safety, ensure the E-stop button is pressed down into the open position so no power can flow through it.
 
-4. Ensure that all components except to the battery are properly wired up according the the cybersystem diagram and hardware documentation. They all should be in their places already, but it's good to make sure.
+<div align="center">
+<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/E-Stop-Top.jpg" width="300" alt="E-Stop Button Top View">
 
-5. Provide power to the whole cybersystem by connecting two red cables (from the 50A fuse and fuse block/negative bus) to the red positive terminal of the 12V LiFePO battery and three blacks cables (from ESCs' 3-way split cable, fuse block/negative bus, and E-stop button) to the black negative terminal of the 12V LiFePO battery.
+ _E-Stop Button_
+
+</div>
+
+4. Ensure that all components except to the battery are properly wired up according the cybersystem diagram/schematic/photo and hardware documentation (click "Learn more..." links above). All of the parts should be in their places already, but it's good to make sure.
+
+5. Provide power to the whole cybersystem by connecting two red cables (from the 50A fuse and fuse block/negative bus) to the red positive terminal of the battery and three blacks cables (from ESCs' 3-way split cable, fuse block/negative bus, and E-stop button) to the black negative terminal of the 12V LiFePO battery.
     - Thusters should make a 3-beep sound pattern which signals that they are receiving proper power
 
 6. Hold the safety switch button for a few seconds until the red LED stops flashing and turns solid.
