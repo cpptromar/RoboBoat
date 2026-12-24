@@ -97,6 +97,13 @@ _Thruster to ESC_
 
 </div>
 
+<div align="center">
+<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Thruster-Measurements.png" width="500" alt="Thruster Measurements">
+
+_Thruster Measurements_
+
+</div>
+
 Since the these three wire connections have already been secured with black electrical tape, there shouldn't be a need to readjust them. If the thrusters or ESCs are ever replaced, the wire combinations may be different. It requires testing like what is seen in this [video tutorial](https://www.youtube.com/watch?v=KvI0WhCFS70), and a switch between any two wires if orientation is incorrect.
 
 [(back to top)](#propulsion-system-hardware)
