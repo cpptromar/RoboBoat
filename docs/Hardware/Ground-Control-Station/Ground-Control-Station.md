@@ -50,7 +50,7 @@ The right joystick, SWC (switch C), and SWD (switch D) are used to control the f
 SWC switch controls Pixhawk's operational mode: MANUAL (up), HOLD (middle), and AUTO (down). SWD switch is set to  send signals to the Pixhawk for ARM (up) or EMERGENCY MOTOR STOP (down).
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Right-Joystick.jpg" width="400" alt="RC Remote's SWC, SWD, and Right Joystick">
+<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Right-Joystick-Labeled.jpg" width="400" alt="RC Remote's SWC, SWD, and Right Joystick">
 
 _RC Remote's SWC, SWD, and Right Joystick_
 
@@ -59,5 +59,13 @@ _RC Remote's SWC, SWD, and Right Joystick_
 [(back to top)](#ground-control-station-hardware)
 
 ## Windows 10/Windows 11 Laptop with Mission Planner
+We used two Windows laptops (one used Windows 10 and the other used Windows 11) with the Mission Planner software installed onto them. This is essential for configuring the Ardupilot firmware's parameters and modifying the Pixhawk which is the central component of the boat's control systems.
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Mission-Planner.png" width="400" alt="Mission Planner">
+
+_Mission Planner_
+
+</div>
 
 [(back to top)](#ground-control-station-hardware)
