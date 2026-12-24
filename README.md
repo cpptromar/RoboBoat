@@ -71,6 +71,16 @@ _Dual Hulls and Enclosure_
 
 </div>
 
+<table>
+  <tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/3d-Bracket-A.png" width="425" alt="Mounting Bracket (Side A)"></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/3d-Bracket-B.png" width="400" alt="Mounting Bracket (Side B)"></td>
+  </tr>
+  <tr>
+    <td align="center">Mounting Bracket (Side A)</td>
+    <td align="center">Mounting Bracket (Side B)</td>
+  </tr>
+</table>
 
 <div align="center">
 <img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Updated-Power-Wiring.jpg" width="600" alt="Cybersystem Wiring">
