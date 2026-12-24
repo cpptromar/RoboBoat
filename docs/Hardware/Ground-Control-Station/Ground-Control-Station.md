@@ -32,7 +32,7 @@ When using this telemetry kit to wirelessly connect the Pixhawk to Mission Plann
 [(back to top)](#ground-control-station-hardware)
 
 ## Flysky FS-i6X RC Transmitter/Remote
-The Flysky FS-i6X RC remote is paired with the Flysky FS-iA6B RC Receiver. Its user manual can be found [here](https://github.com/cpptromar/RoboBoat/blob/main/docs/manuals/FS-i6X%2BUser%2Bmanual%2B20160817.pdf), and quick start guide is [here](https://github.com/cpptromar/RoboBoat/blob/main/docs/manuals/FS-i6X-Quick%2BStart%2B20171202.pdf). There is also a collection of manuals that can be found [here](https://github.com/flysky-rc/FLYSKY-ProductInformationDownload/tree/master/Transmitter/FS-i6X). The RC remote sends signals to the RC receiver to change the Pixhawk's operation mode, set the boat to ARM or Emergency Motor Stop, and to control the speed/direction of the boat's propulsion. It can also set up the RC receiver to have failsafes to automatically put the Pixhawk into HOLD mode and stop the thrusters if its constant connection between them is interrupted.
+The Flysky FS-i6X RC remote is paired with the Flysky FS-iA6B RC Receiver. Its user manual can be found [here](https://github.com/cpptromar/RoboBoat/blob/main/docs/manuals/FS-i6X%2BUser%2Bmanual%2B20160817.pdf), and quick start guide is [here](https://github.com/cpptromar/RoboBoat/blob/main/docs/manuals/FS-i6X-Quick%2BStart%2B20171202.pdf). There is also a collection of manuals that can be found [here](https://github.com/flysky-rc/FLYSKY-ProductInformationDownload/tree/master/Transmitter/FS-i6X). The RC remote sends signals to the RC receiver to change the Pixhawk's operation mode, set the boat to ARM or Emergency Motor Stop, and to control the speed/direction of the boat's propulsion. It was also used to set up the RC receiver to have failsafes to automatically put the Pixhawk into HOLD mode and stop the thrusters if its constant connection between them is interrupted. To turn on the RC remote, all of the switches have to be in the up position and the left joystick must be down. Then, flip up the POWER switch on the bottom right.
 
 <table>
   <tr>
@@ -44,6 +44,17 @@ The Flysky FS-i6X RC remote is paired with the Flysky FS-iA6B RC Receiver. Its u
     <td align="center">RC Remote On</td>
   </tr>
 </table>
+
+The right joystick, SWC (switch C), and SWD (switch D) are used to control the functions of the boat.
+
+SWC switch controls Pixhawk's operational mode: MANUAL (up), HOLD (middle), and AUTO (down). SWD switch is set to  send signals to the Pixhawk for ARM (up) or EMERGENCY MOTOR STOP (down).
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Right-Joystick.jpg" width="400" alt="RC Remote's SWC, SWD, and Right Joystick">
+
+_RC Remote's SWC, SWD, and Right Joystick_
+
+</div>
 
 [(back to top)](#ground-control-station-hardware)
 
