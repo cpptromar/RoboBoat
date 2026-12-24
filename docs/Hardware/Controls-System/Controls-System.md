@@ -46,7 +46,14 @@ _Pixhawk SD Card Slot_
 </div>
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Micro-USB-Plugged-In.jpg" width="400" alt="Pixhawk Pins">
+<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/USB-to-Micro-USB-Cable.jpg" width="400" alt="Micro-USB Cable">
+
+_Micro-USB Cable_
+
+</div>
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Micro-USB-Plugged-In.jpg" width="400" alt="Micro-USB Cable Plugged In">
 
 _Micro-USB Cable Plugged In_
 
