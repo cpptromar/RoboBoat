@@ -1,0 +1,2 @@
+The Dataflash telemetry log file was too large to upload so it was compressed into a zip file first.
+Please extract the file before inspecting it in Mission Planner.
