@@ -107,11 +107,29 @@ The central component of the boat is the Pixhawk 2.4.8 flight controller, and it
       - We used version 1.3.83 which can be downloaded [here](https://firmware.ardupilot.org/Tools/MissionPlanner/MissionPlanner-1.3.83.msi)
       - It is essential for the configuration of the Ardupilot firmware, and provides a convenient GUI for users to interface with the Pixhawk functions including the GPS-based waypoint navigation
 
+<div align="center">
+<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Mission-Planner.png" width="400" alt="Mission Planner">
+
+_Mission Planner_
+
+</div>
+
 2. Connect the Pixhawk to Computer
     - Two methods: Wired or Wireless (not both simultaneously)
       - Wired: Use the micro-USB to USB cable to connect the Pixhawk's micro-USB port to the computer's USB port
         - Recommended if you just want to configure the firmware/software. Can't take the boat for navigation tests when the Pixhawk is stuck to the ground control station.
       - Wireless: Plug the radio telemetry kit's ground module into the computer's USB port. It will connect wirelessly to its paired counterpart that is already connected to the Pixhawk.
+
+<table>
+  <tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/USB-to-Micro-USB-Cable.jpg" width="500" alt="Micro-USB Cable"></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/telemetry-kit.png" width="400" alt="Telemetry Kit Parts (Air on left, Ground on right)"></td>
+  </tr>
+  <tr>
+    <td align="center">Micro-USB Cable</td>
+    <td align="center">Telemetry Kit Parts (Air on left, Ground on right)</td>
+  </tr>
+</table>
 
 3. For safety, ensure the E-stop button is pressed down into the open position so no power can flow through it.
 

@@ -145,11 +145,11 @@ _Radio Telemetry Kit Modules and Antennas (Ground on top, Air on bottom)_
 <table>
   <tr>
     <td align="center"><img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/telemetry-kit.png" width="100%" alt="Telemetry Kit Parts"></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/telemetry-kit2.jpg" width="90%" alt="Safety Switch LED"></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/telemetry-kit2.jpg" width="90%" alt="Telemetry Kit Parts (Ground on right, Air on left)"></td>
   </tr>
   <tr>
     <td align="center">Telemetry Kit Parts (Air on left, Ground on right)</td>
-    <td align="center">Safety Switch LED (Ground on left, Air on right)</td>
+    <td align="center">Telemetry Kit Parts (Ground on right, Air on left)</td>
   </tr>
 </table>
 
