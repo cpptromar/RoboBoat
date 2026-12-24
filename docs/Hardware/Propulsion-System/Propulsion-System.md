@@ -84,6 +84,13 @@ _Right Thruster_
 
 </div>
 
+<div align="center">
+<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Thruster-Measurements.png" width="500" alt="Thruster Measurements">
+
+_Thruster Measurements_
+
+</div>
+
 The left thruster is connected to the left ESC, and the right thruster is connected to the right ESC. Each thruster's three wires are connected to the its respective ESC's three wires in the the same way.
 - Thruster to ESC
   - Yellow to Red
@@ -94,13 +101,6 @@ The left thruster is connected to the left ESC, and the right thruster is connec
 <img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Thruster-to-ESC.jpg" width="600" alt="Thruster to ESC">
 
 _Thruster to ESC_
-
-</div>
-
-<div align="center">
-<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Thruster-Measurements.png" width="500" alt="Thruster Measurements">
-
-_Thruster Measurements_
 
 </div>
 
