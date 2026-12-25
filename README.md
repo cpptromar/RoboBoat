@@ -117,8 +117,11 @@ _Mission Planner_
 2. Connect the Pixhawk to Computer
     - Two methods: Wired or Wireless (not both simultaneously)
       - Wired: Use the micro-USB to USB cable to connect the Pixhawk's micro-USB port to the computer's USB port
-        - Recommended if you just want to configure the firmware/software. Can't take the boat for navigation tests when the Pixhawk is stuck to the ground control station.
-      - Wireless: Plug the radio telemetry kit's ground module into the computer's USB port. It will connect wirelessly to its paired counterpart that is already connected to the Pixhawk.
+        - Recommended if you just want to configure the firmware/software or download telemetry logs
+        - Can't take the boat for navigation tests when the Pixhawk is stuck to the ground control station
+      - Wireless: Plug the radio telemetry kit's ground module into the computer's USB port
+        - Automatically connect wirelessly to its paired counterpart that is already connected to the Pixhawk
+        - Used during field testing for the boat
 
 <table>
   <tr>
@@ -131,12 +134,19 @@ _Mission Planner_
   </tr>
 </table>
 
-3. For safety, ensure the E-stop button is pressed down into the open position so no power can flow through it.
+3. For safety, ensure the E-stop button is pushed down into the open position so no power can flow through it. It is located on the boat's left side exterior on the plastic electronics enclosure.
 
 <div align="center">
 <img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/E-Stop-Top.jpg" width="300" alt="E-Stop Button Top View">
 
  _E-Stop Button_
+
+</div>
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/E-Stop-Location.jpg" width="300" alt="E-Stop Button Location">
+
+ _E-Stop Button Location on Boat (note: boat in photo is not fully finished)_
 
 </div>
 
