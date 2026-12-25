@@ -174,7 +174,7 @@ _Mission Planner_
     - Black wire from the E-stop button
 
     <div align="center">
-    <img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Battery-Connections.jpg" width="400" alt="Battery with Connections">
+    <img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Battery-Connections.jpg" width="600" alt="Battery with Connections">
     
     _Battery with Connections_
     
