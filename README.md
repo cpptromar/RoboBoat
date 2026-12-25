@@ -197,11 +197,11 @@ _Mission Planner_
     
       https://github.com/user-attachments/assets/91f484e6-5160-4d22-a8ce-c3f29ba83819
       
-    - If the safety switch is already solid red when releasing the E-stop button, then both beeping patterns will play automatically with the power indicator before the signal indicator (Listen to Power-and-Signal-to-Thrusters-Audio.mp4 below)
+    - If the safety switch is already solid red when releasing the E-stop button, then both beeping patterns will play automatically with the power indicator before the signal indicator (Watch Power-and-Signal-to-Thrusters.mp4 below)
     
-      https://github.com/user-attachments/assets/84e36991-ba9e-42a3-85ac-b8e260abf7bc
-      
-7. Open Mission Planner on the computer and connect to the Pixhawk
+    https://github.com/user-attachments/assets/4cf03125-3202-4237-a0a3-e5e7ffee2848
+   
+8. Open Mission Planner on the computer and connect to the Pixhawk
     - Ensure that the computer has the proper COM port drivers. If it doesn't, install the [CP210x USB to UART Bridge driver](https://www.silabs.com/software-and-tools/usb-to-uart-bridge-vcp-drivers?tab=downloads)
     - In the top right corner of Mission Planner, choose the COM port in which ArduPilot/vehicle is detected
     - Choose the correct BAUD rate
