@@ -66,7 +66,7 @@ The parts of the cybersystem architecture are organized in this diagram:
 - All of the parts from the cybersystem
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Separate-Hull-and-Enclosure.jpg" width="600" alt="Hulls and Enclosure">
+<img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Separate-Hull-and-Enclosure.jpg" width="600" alt="Hulls and Enclosure">
 
 _Dual Hulls and Enclosure_
 
@@ -74,8 +74,8 @@ _Dual Hulls and Enclosure_
 
 <table>
   <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/3d-Bracket-A.png" width="500" alt="Mounting Bracket (Side A)"></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/3d-Bracket-B.png" width="400" alt="Mounting Bracket (Side B)"></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/3d-Bracket-A.png" width="500" alt="Mounting Bracket (Side A)"></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/3d-Bracket-B.png" width="400" alt="Mounting Bracket (Side B)"></td>
   </tr>
   <tr>
     <td align="center">Mounting Bracket (T-Rail Side in Front Right)</td>
@@ -87,14 +87,14 @@ _Dual Hulls and Enclosure_
 The cybersystem wiring of all parts is shown in the below photo and schematic:
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Updated-Power-Wiring.jpg" width="600" alt="Cybersystem Wiring">
+<img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Updated-Power-Wiring.jpg" width="600" alt="Cybersystem Wiring">
 
 _Cybersystem Wiring_
 
 </div>
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/RoboBoat-Cybersystem-Schematic.png" width="600" alt="Cybersystem Wiring Schematic">
+<img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/RoboBoat-Cybersystem-Schematic.png" width="600" alt="Cybersystem Wiring Schematic">
 
 _Cybersystem Wiring Schematic_
 
