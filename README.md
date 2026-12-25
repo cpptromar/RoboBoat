@@ -231,7 +231,18 @@ _Mission Planner_
   </tr>
 </table>
 
-9. Look at the HUD screen in the top left side of Mission Planner. It should look like a simulation of sky and grass with DISARMED in red text on it.  If the lower right corner of the HUD says "Not Ready to Arm", click that text to see what needs to be fixed and fix that.
+9. Look at the HUD screen in the top left side of Mission Planner. It should look like a simulation of sky and grass with DISARMED in red text on it.  If the lower right corner of the HUD says "Not Ready to Arm", click that text to see what issues need to be fixed and fix them.
+
+<table>
+  <tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Preflight-Checks.png" width="400" alt="Not Ready to Arm"></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Ready-to-Arm.png" width="400" alt="Ready to Arm"></td>
+  </tr>
+  <tr>
+    <td align="center">Not Ready to Arm</td>
+    <td align="center">Ready to Arm</td>
+  </tr>
+</table>
 
 10. Once "Ready to Arm", flip SWD switch down to switch the Pixhawk from DISARMED to ARMED
     - SWD switch is located at top right of RC remote
