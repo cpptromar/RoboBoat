@@ -145,18 +145,17 @@ _Mission Planner_
 5. Provide power to the whole cybersystem by connecting two red cables (from the 50A fuse and fuse block/negative bus) to the red positive terminal of the battery and three blacks cables (from ESCs' 3-way split cable, fuse block/negative bus, and E-stop button) to the black negative terminal of the 12V LiFePO battery.
     - Thusters should make a 3-beep sound pattern which signals that they are receiving proper power (Listen to Power-to-Thrusters-Audio.mp4 below)
       
-      https://github.com/user-attachments/assets/1d340d65-7d26-47e0-93cb-57446f191cfc
-
+      https://github.com/user-attachments/assets/f31e8861-a642-4b84-b059-b617c621e6ba
+      
 6. Hold the safety switch button for a few seconds until the red LED stops flashing and turns solid.
     - Thrusters should make a sustained 2-beep sound pattern which means that they are receiving proper signal from the Pixhawk (Listen to Signal-to-Thrusters-Audio.mp4 below)
     
-      https://github.com/user-attachments/assets/67bc8d82-38aa-445e-accd-e014e33299a3
-
+      https://github.com/user-attachments/assets/91f484e6-5160-4d22-a8ce-c3f29ba83819
+      
     - If the safety switch is already solid red when releasing the E-stop button, then both beeping patterns will play automatically with the power indicator before the signal indicator (Listen to Power-and-Signal-to-Thrusters-Audio.mp4 below)
     
-      https://github.com/user-attachments/assets/83de4b14-60ea-4e5b-bcf7-a276ba42b08d
-
-
+      https://github.com/user-attachments/assets/84e36991-ba9e-42a3-85ac-b8e260abf7bc
+      
 7. Open Mission Planner on the computer and connect to the Pixhawk
     - Ensure that the computer has the proper COM port drivers. If it doesn't, install the [CP210x USB to UART Bridge driver](https://www.silabs.com/software-and-tools/usb-to-uart-bridge-vcp-drivers?tab=downloads)
     - In the top right corner of Mission Planner, choose the COM port in which Ardupilot/vehicle is detected
