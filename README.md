@@ -199,7 +199,7 @@ _Mission Planner_
       
     - If the safety switch is already solid red when releasing the E-stop button, then both beeping patterns will play automatically with the power indicator before the signal indicator (Watch Power-and-Signal-to-Thrusters.mp4 below)
     
-    https://github.com/user-attachments/assets/4cf03125-3202-4237-a0a3-e5e7ffee2848
+      https://github.com/user-attachments/assets/4cf03125-3202-4237-a0a3-e5e7ffee2848
    
 8. Open Mission Planner on the computer and connect to the Pixhawk
     - Ensure that the computer has the proper COM port drivers. If it doesn't, install the [CP210x USB to UART Bridge driver](https://www.silabs.com/software-and-tools/usb-to-uart-bridge-vcp-drivers?tab=downloads)
@@ -219,6 +219,17 @@ _Mission Planner_
 8. Turn on the RC remote
     - First, ensure all switches at the top are at their topmost positions and the left joystick is in the down position
     - Switch the bottom right POWER switch up into ON mode
+
+<table>
+  <tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/RC-Remote.jpg" width="425" alt="RC Remote Off"></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/RC-Remote-On.jpg" width="400" alt="RC Remote On"></td>
+  </tr>
+  <tr>
+    <td align="center">RC Remote Off</td>
+    <td align="center">RC Remote On</td>
+  </tr>
+</table>
 
 9. Look at the HUD screen in the top left side of Mission Planner. It should look like a simulation of sky and grass with DISARMED in red text on it.  If the lower right corner of the HUD says "Not Ready to Arm", click that text to see what needs to be fixed and fix that.
 
