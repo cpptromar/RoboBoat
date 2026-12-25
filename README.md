@@ -247,6 +247,14 @@ _Mission Planner_
 10. Once "Ready to Arm", flip SWD switch down to switch the Pixhawk from DISARMED to ARMED
     - SWD switch is located at top right of RC remote
     - Mission Planner's HUD text should now say ARMED
+
+      <div align="center">
+      <img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Armed.png" width="600" alt="Mission Planner">
+      
+      _Pixhawk is Armed_
+      
+      </div>
+
     - SWD can be flipped back up at any time to set EMERGENCY MOTOR STOP. In this state, the Pixhawk can't send signals to the ESCs and the thrusters are effectively disabled despite signals being sent from the RC remote. They will stay disabled until SWD is flipped back down to ARM.
     - Watch the Pixhawk being ARMED, a demonstration of MANUAL mode propulsion in the thrusters, and then, the Pixhawk set to EMERGENCY MOTOR STOP in Arm-Propel-and-Emergency-Motor-Stop-3xSpeed-Compressed.mp4 below
       
