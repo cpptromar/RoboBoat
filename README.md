@@ -103,16 +103,11 @@ The central component of the boat is the Pixhawk 2.4.8 flight controller, and it
 
 ## Getting Started
 1. Software Installation
-   - Install [Mission Planner](https://firmware.ardupilot.org/Tools/MissionPlanner/)
+   - Install [Mission Planner](https://firmware.ardupilot.org/Tools/MissionPlanner/) from the Ardupilot website
       - We used version 1.3.83 which can be downloaded [here](https://firmware.ardupilot.org/Tools/MissionPlanner/MissionPlanner-1.3.83.msi)
       - It is essential for the configuration of the Ardupilot firmware, and provides a convenient GUI for users to interface with the Pixhawk functions including the GPS-based waypoint navigation
 
-<div align="center">
-<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Mission-Planner.png" width="400" alt="Mission Planner">
 
-_Mission Planner_
-
-</div>
 
 2. Connect the Pixhawk to Computer
     - Two methods: Wired or Wireless (not both simultaneously)
@@ -163,6 +158,13 @@ _Mission Planner_
       - If Pixhawk is connected to the computer through wired method, BAUD rate is 115200
       - If Pixhawk is connected to the computer through wired method, BAUD rate is 57600
     - Click the connect button
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Mission-Planner.png" width="600" alt="Mission Planner">
+
+_Mission Planner_
+
+</div>
 
 8. Turn on the RC remote
     - First, ensure all switches at the top are at their topmost positions and the left joystick is in the down position
