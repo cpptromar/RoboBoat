@@ -248,10 +248,12 @@ _Mission Planner_
     - SWD switch is located at top right of RC remote
     - Mission Planner's HUD text should now say ARMED
     - SWD can be flipped back up at any time set Emergency Motor Stop and disable the thrusters. It will stay disabled until SWD is flipped back down to ARM.
+    - Watch the Pixhawk being set to ARMED, propulsion activated in MANUAL mode, and then, being set to EMERGENCY MOTOR STOP in Arm-Propel-and-Emergency-Motor-Stop-3xSpeed.mp4 below
+    
     - Whenever the Pixhawk is initially armed, it will set its current location (as detected by GPS) to HOME location
       - If indoors or poor connection to satellites, the GPS will not work
 
-11. Boat is now in MANUAL mode and the RC remote's right joystick is capable of controlling the speed (up to 70% of maximum thruster output) and direction (forward, backward, left, or right) of the boat through propulsion
+11. Boat is now in MANUAL mode and the RC remote's right joystick is capable of controlling the speed (up to 70% of maximum thruster output or MOT_THR_MAX = 70) and direction (forward, backward, left, or right) of the boat through propulsion
 
 12. Use AUTO mode
     - Click PLAN tab at the top
