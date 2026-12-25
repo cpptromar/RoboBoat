@@ -53,6 +53,7 @@ The RoboBoat's hardware can be categorized into these systems:
   - [Flysky FS-i6X RC Transmitter/Remote](docs/Hardware/Ground-Control-Station/Ground-Control-Station.md#flysky-fs-i6x-rc-transmitterremote) ([Store link](https://www.amazon.com/Flysky-FS-i6X-Transmitter-FS-iA6B-Receiver/dp/B0744DPPL8/))
   - [Windows 10/Windows 11 Laptop with Mission Planner](docs/Hardware/Ground-Control-Station/Ground-Control-Station.md#windows-10windows-11-laptop-with-mission-planner) (Download links: [W10 ISO](https://www.microsoft.com/en-us/software-download/windows10), [W11 ISO](https://www.microsoft.com/en-us/software-download/windows11), and [MP Software](https://ardupilot.org/planner/))
 
+#### Cybersystem Diagram
 The parts of the cybersystem architecture are organized in this diagram:
 ![Cybersystem Diagram](docs/images-and-videos/RoboBoat-Cybersystem-Diagram.png)
 
@@ -81,6 +82,9 @@ _Dual Hulls and Enclosure_
     <td align="center">Mounting Bracket (Thruster Side in Front Left)</td>
   </tr>
 </table>
+
+#### Cybersystem Wiring
+The cybersystem wiring of all parts is shown in the below photo and schematic:
 
 <div align="center">
 <img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Updated-Power-Wiring.jpg" width="600" alt="Cybersystem Wiring">
@@ -144,20 +148,51 @@ _Mission Planner_
 </div>
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/E-Stop-Location.jpg" width="300" alt="E-Stop Button Location">
+<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/E-Stop-Location.jpg" width="500" alt="E-Stop Button Location">
 
  _E-Stop Button Location on Boat (note: boat in photo is not fully finished)_
 
 </div>
 
-4. Ensure that all components except to the battery are properly wired up according the cybersystem diagram/schematic/photo and hardware documentation (click "Learn more..." links above). All of the parts should be in their places already, but it's good to make sure.
+4. Except for the five wires (2 red and 3 black) meant to be connected to the battery (wait until the next step), ensure that all components are properly wired up according the cybersystem [diagram](#cybersystem-diagram) and [photo/schematic](#cybersystem-wiring). The detailed hardware documentation for each of the boat's systems can be accessed by clicking the "Learn more..." links above in the [Cybersystem section](#1-cybersystem) near each of the system subheadings, or from here:
+    - [Controls System](docs/Hardware/Controls-System/Controls-System.md)
+    - [Propulsion System](docs/Hardware/Propulsion-System/Propulsion-System.md)
+    - [Power System](docs/Hardware/Power-System/Power-System.md)
+    - [Ground Control Station](docs/Hardware/Ground-Control-Station/Ground-Control-Station.md)
 
-5. Provide power to the whole cybersystem by connecting two red cables (from the 50A fuse and fuse block/negative bus) to the red positive terminal of the battery and three blacks cables (from ESCs' 3-way split cable, fuse block/negative bus, and E-stop button) to the black negative terminal of the 12V LiFePO battery.
+    All of the parts should be in their places already, but it's good to make sure.
+
+5. Provide power from the battery to the whole cybersystem by screwing in the five loose cables from the previous step to the battery's terminals. Physically, the positive terminal has two connections and the negative terminal has three connections and.
+
+    At the positive terminal:
+    - Red wire from 50A fuse
+    - Red wire from fuse block/negative bus
+
+    At the negative terminal:
+    - Black wire from fuse block/negative bus
+    - Black wire from the 3-way power splitter cable
+    - Black wire from the E-stop button
+
+    <div align="center">
+    <img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Battery-Connections.jpg" width="400" alt="Battery with Connections">
+    
+    _Battery with Connections_
+    
+    </div>
+
     - Thusters should make a 3-beep sound pattern which signals that they are receiving proper power (Listen to Power-to-Thrusters-Audio.mp4 below)
       
       https://github.com/user-attachments/assets/f31e8861-a642-4b84-b059-b617c621e6ba
       
 6. Hold the safety switch button for a few seconds until the red LED stops flashing and turns solid.
+
+    <div align="center">
+    <img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Safety-Switch-LED.jpg" width="300" alt="Safety Switch LED">
+    
+    _Safety Switch LED_
+    
+    </div>
+
     - Thrusters should make a sustained 2-beep sound pattern which means that they are receiving proper signal from the Pixhawk (Listen to Signal-to-Thrusters-Audio.mp4 below)
     
       https://github.com/user-attachments/assets/91f484e6-5160-4d22-a8ce-c3f29ba83819

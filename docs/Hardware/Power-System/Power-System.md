@@ -33,16 +33,16 @@ _Battery Terminals_
 
 </div>
 
-Physically, the negative terminal has three connections and the positive terminal has two connections.
-
-At the negative terminal:
-- Ground of fuse block/negative bus
-- Ground of the 3-way power splitter cable
-- Ground of E-stop button
+Physically, the positive terminal has two connections and the negative terminal has three connections and.
 
 At the positive terminal:
-- Positive of 50A fuse
-- Positive of fuse block/negative bus
+- Red wire from 50A fuse
+- Red wire from fuse block/negative bus
+
+At the negative terminal:
+- Black wire from fuse block/negative bus
+- Black wire from the 3-way power splitter cable
+- Black wire from the E-stop button
 
 <div align="center">
 <img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Battery-Connections.jpg" width="400" alt="Battery with Connections">
