@@ -112,7 +112,7 @@ The central component of the boat is the Pixhawk 2.4.8 flight controller, and it
       - It is essential for the configuration of the ArduPilot firmware, and provides a convenient GUI for users to interface with the Pixhawk functions including the GPS-based waypoint navigation
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Mission-Planner-Home-Page.png" width="600" alt="Mission Planner Website">
+<img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Mission-Planner-Home-Page.png" width="600" alt="Mission Planner Website">
 
 _Mission Planner_
 
@@ -129,8 +129,8 @@ _Mission Planner_
 
 <table>
   <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/USB-to-Micro-USB-Cable.jpg" width="700" alt="Micro-USB Cable"></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/telemetry-kit.png" width="400" alt="Telemetry Kit Parts (Air on left, Ground on right)"></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/USB-to-Micro-USB-Cable.jpg" width="700" alt="Micro-USB Cable"></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/telemetry-kit.png" width="400" alt="Telemetry Kit Parts (Air on left, Ground on right)"></td>
   </tr>
   <tr>
     <td align="center">Micro-USB Cable for Wired</td>
@@ -141,14 +141,14 @@ _Mission Planner_
 3. For safety, ensure the E-stop button is pushed down into the open position so no power can flow through it. It is located on the boat's left side exterior on the plastic electronics enclosure.
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/E-Stop-Top.jpg" width="300" alt="E-Stop Button Top View">
+<img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/E-Stop-Top.jpg" width="300" alt="E-Stop Button Top View">
 
  _E-Stop Button_
 
 </div>
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/E-Stop-Location.jpg" width="500" alt="E-Stop Button Location">
+<img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/E-Stop-Location.jpg" width="500" alt="E-Stop Button Location">
 
  _E-Stop Button Location on Boat (note: boat in photo is not fully finished)_
 
@@ -174,7 +174,7 @@ _Mission Planner_
     - Black wire from the E-stop button
 
     <div align="center">
-    <img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Battery-Connections.jpg" width="600" alt="Battery with Connections">
+    <img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Battery-Connections.jpg" width="600" alt="Battery with Connections">
     
     _Battery with Connections_
     
@@ -187,7 +187,7 @@ _Mission Planner_
 6. Hold the safety switch button for a few seconds until the red LED stops flashing and turns solid.
 
     <div align="center">
-    <img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Safety-Switch-LED.jpg" width="300" alt="Safety Switch LED">
+    <img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Safety-Switch-LED.jpg" width="300" alt="Safety Switch LED">
     
     _Safety Switch LED_
     
@@ -210,7 +210,7 @@ _Mission Planner_
     - Click the connect button
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Mission-Planner.png" width="600" alt="Mission Planner">
+<img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Mission-Planner.png" width="600" alt="Mission Planner">
 
 _Mission Planner_
 
@@ -222,8 +222,8 @@ _Mission Planner_
 
 <table>
   <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/RC-Remote.jpg" width="425" alt="RC Remote Off"></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/RC-Remote-On.jpg" width="400" alt="RC Remote On"></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/RC-Remote.jpg" width="425" alt="RC Remote Off"></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/RC-Remote-On.jpg" width="400" alt="RC Remote On"></td>
   </tr>
   <tr>
     <td align="center">RC Remote Off</td>
@@ -235,8 +235,8 @@ _Mission Planner_
 
 <table>
   <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Preflight-Checks.png" width="400" alt="Not Ready to Arm"></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Ready-to-Arm.png" width="400" alt="Ready to Arm"></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Preflight-Checks.png" width="400" alt="Not Ready to Arm"></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Ready-to-Arm.png" width="400" alt="Ready to Arm"></td>
   </tr>
   <tr>
     <td align="center">Not Ready to Arm</td>

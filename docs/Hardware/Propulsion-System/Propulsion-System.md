@@ -14,7 +14,7 @@ APISQUEEN thrusters kit was purchased [here](https://www.underwaterthruster.com/
 Only the thrusters, ESCs, and 3-way power splitter cable from the kit were used.
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/APISQUEEN-Kit.png" width="400" alt="Purchased APISQUEEN Thruster Kit">
+<img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/APISQUEEN-Kit.png" width="400" alt="Purchased APISQUEEN Thruster Kit">
 
 _Purchased APISQUEEN Thruster Kit_
 
@@ -24,7 +24,7 @@ _Purchased APISQUEEN Thruster Kit_
 There are two identical ESCs that look like this:
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/ESC.jpg" width="500" alt="ESC">
+<img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/ESC.jpg" width="500" alt="ESC">
 
 _ESC_
 
@@ -33,7 +33,7 @@ _ESC_
 Ensure the ESCs signal wires are properly connected to the Pixhawk's pins. With the black wires in the top row and white wires at the bottom row, the left ESC is connected to MAIN OUT pin 2 and the right ESC is connected to MAIN OUT pin 5.
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/ESCs-to-Pixhawk2.jpg" width="600" alt="ESC Signal Wires">
+<img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/ESCs-to-Pixhawk2.jpg" width="600" alt="ESC Signal Wires">
 
 _ESC Signal Wires_
 
@@ -42,14 +42,14 @@ _ESC Signal Wires_
 The yellow XT60 terminals are connected to the 3-way power splitter cable which has had its male XT60 plug replaced with two crimped metal disconnect terminals: one for positive and one for ground.
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Original-3-Way-Power-Splitter.png" width="600" alt="3-Way Power Splitting Cable Before Modification">
+<img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Original-3-Way-Power-Splitter.png" width="600" alt="3-Way Power Splitting Cable Before Modification">
 
 _3-Way Power Splitting Cable Before Modification_
 
 </div>
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/3-Way-Power-Splitter.jpg" width="600" alt="3-Way Power Splitting Cable After Modification">
+<img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/3-Way-Power-Splitter.jpg" width="600" alt="3-Way Power Splitting Cable After Modification">
 
 _3-Way Power Splitting Cable After Modification_
 
@@ -57,7 +57,7 @@ _3-Way Power Splitting Cable After Modification_
 
 On the ESC side of the 3-way power splitter cable, the two ESCs' male XT60 plugs were plugged into two of the three available female XT60 plugs. The 3-way power splitter cable's remaining female XT60 plug is left unused.
 <div align="center">
-<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/ESCs-to-3-Way-Power-Splitter.jpg" width="600" alt="3-Way Power Splitting Cable Connected to ESCs">
+<img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/ESCs-to-3-Way-Power-Splitter.jpg" width="600" alt="3-Way Power Splitting Cable Connected to ESCs">
 
 _3-Way Power Splitting Cable Connected to ESCs_
 
@@ -71,21 +71,21 @@ Then, the metal ends of the splitter are each extended by connecting to wires th
 There are two thrusters. When propelling forward, the left thruster spins counterclockwise, and the right thruster spins clockwise.
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Left-Thruster.jpg" width="600" alt="Left Thruster">
+<img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Left-Thruster.jpg" width="600" alt="Left Thruster">
 
 _Left Thruster_
 
 </div>
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Right-Thruster.jpg" width="600" alt="Right Thruster">
+<img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Right-Thruster.jpg" width="600" alt="Right Thruster">
 
 _Right Thruster_
 
 </div>
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Thruster-Measurements.png" width="500" alt="Thruster Measurements">
+<img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Thruster-Measurements.png" width="500" alt="Thruster Measurements">
 
 _Thruster Measurements_
 
@@ -98,7 +98,7 @@ The left thruster is connected to the left ESC, and the right thruster is connec
   - Green to Black
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Thruster-to-ESC.jpg" width="600" alt="Thruster to ESC">
+<img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Thruster-to-ESC.jpg" width="600" alt="Thruster to ESC">
 
 _Thruster to ESC_
 

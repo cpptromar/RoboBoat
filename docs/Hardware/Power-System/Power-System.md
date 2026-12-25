@@ -20,14 +20,14 @@ This documentation contains the subfolders and documentation for the RoboBoat's 
 The whole cybersystem is powered by a single 12.8V 30Ah LiFePO4 battery. It supplies power to a low power path and a high power path.
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Battery-Front.jpg" width="400" alt="Battery">
+<img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Battery-Front.jpg" width="400" alt="Battery">
 
 _Battery_
 
 </div>
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Battery-Top.jpg" width="400" alt="Battery">
+<img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Battery-Top.jpg" width="400" alt="Battery">
 
 _Battery Terminals_
 
@@ -45,7 +45,7 @@ At the negative terminal:
 - Black wire from the E-stop button
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Battery-Connections.jpg" width="400" alt="Battery with Connections">
+<img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Battery-Connections.jpg" width="400" alt="Battery with Connections">
 
 _Battery with Connections_
 
@@ -54,14 +54,14 @@ _Battery with Connections_
 Refer to the cybersystem diagram and schematic for guidance:
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/RoboBoat-Cybersystem-Diagram.png" width="600" alt="Cybersystem Wiring Schematic">
+<img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/RoboBoat-Cybersystem-Diagram.png" width="600" alt="Cybersystem Wiring Schematic">
 
 _Cybersystem Diagram_
 
 </div>
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/RoboBoat-Cybersystem-Schematic.png" width="600" alt="Cybersystem Wiring Schematic">
+<img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/RoboBoat-Cybersystem-Schematic.png" width="600" alt="Cybersystem Wiring Schematic">
 
 _Cybersystem Wiring Schematic_
 
@@ -73,7 +73,7 @@ _Cybersystem Wiring Schematic_
 The low power system supplies power from the battery to  the controls system through a negative bus, buck converter, 15A fuse, and power module. It begins powering the controls system with the Pixhawk and then, the Pixhawk distributes the power to the GPS/compass, RC receiver, radio telemetry kit, and safety switch.
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Low-Power-Portion.png" width="300" alt="Low Power System">
+<img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Low-Power-Portion.png" width="300" alt="Low Power System">
 
 _Low Power System_
 
@@ -85,7 +85,7 @@ _Low Power System_
   - The 15A fuse is stored in a waterproof inline fuse holder that connects the battery to the negative bus.
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/15A-Fuse.jpg" width="300" alt="15A Fuse">
+<img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/15A-Fuse.jpg" width="300" alt="15A Fuse">
 
 _15A Fuse_
 
@@ -93,8 +93,8 @@ _15A Fuse_
 
 <table>
   <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Fuse-Holder1.jpg" width="300" alt="Waterproof Inline Fuse Holder"></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Fuse-Holder2.jpg" width="300" alt="Included Assortment of Fuses"></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Fuse-Holder1.jpg" width="300" alt="Waterproof Inline Fuse Holder"></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Fuse-Holder2.jpg" width="300" alt="Included Assortment of Fuses"></td>
   </tr>
   <tr>
     <td align="center">Waterproof Inline Fuse Holder</td>
@@ -108,14 +108,14 @@ _15A Fuse_
   - The fuse block with negative bus receives power from the battery, passes it through fuses and a buck converter, and provides it to the power module.
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Negative-Bus-Closeup.jpg" width="300" alt="Fuse Block with Negative Bus">
+<img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Negative-Bus-Closeup.jpg" width="300" alt="Fuse Block with Negative Bus">
 
 _Fuse Block with Negative Bus_
 
 </div>
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Negative-Bus.jpg" width="500" alt="Fuse Block with Negative Bus and Cables">
+<img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Negative-Bus.jpg" width="500" alt="Fuse Block with Negative Bus and Cables">
 
 _Fuse Block with Negative Bus and Cables_
 
@@ -133,7 +133,7 @@ _Fuse Block with Negative Bus and Cables_
   - The buck converter is intended to be used for dropping the battery's 12V down to 5V so that sensitive low voltage components can receive power from it without being damaged. It's currently not being used, but is available for supplying power additional components in the future.
 
   <div align="center">
-  <img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Buck-Converter.jpg" width="500" alt="Buck Converter">
+  <img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Buck-Converter.jpg" width="500" alt="Buck Converter">
   
   _Buck Converter_
   
@@ -143,8 +143,8 @@ _Fuse Block with Negative Bus and Cables_
 
 <table>
   <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Buck-Converter-Back.jpg" width="400" alt="Buck Converter (Back)"></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Buck-Converter-to-Negative-Bus.jpg" width="400" alt="Buck Converter Connected"></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Buck-Converter-Back.jpg" width="400" alt="Buck Converter (Back)"></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Buck-Converter-to-Negative-Bus.jpg" width="400" alt="Buck Converter Connected"></td>
   </tr>
   <tr>
     <td align="center">Buck Converter (Back)</td>
@@ -158,7 +158,7 @@ _Fuse Block with Negative Bus and Cables_
   - The PM07 is an analog power module specifically designed to be compatible with and to provide power to flight controllers like the Pixhawk. It can accept an input voltage of 2S-14S (or about 7.4V to 51.8V lithium battery). It works with ArduPilot and Mission Planner to allow users to monitor the voltage levels of the battery. The [quick start guide](https://docs.holybro.com/power-module-and-pdb/power-module/pm07-quick-start-guide) and [analog power module setup guide](https://docs.holybro.com/power-module-and-pdb/power-module/analog-power-module-setup) from the seller Holybro are useful to read. It can also function as a power distribution board (PDB) for other components.
 
   <div align="center">
-  <img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Power-Module.jpg" width="500" alt="Power Module">
+  <img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Power-Module.jpg" width="500" alt="Power Module">
 
   _Power Module_
 
@@ -168,8 +168,8 @@ _Fuse Block with Negative Bus and Cables_
 
   <table>
     <tr>
-      <td align="center"><img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Power-Module-to-Negative-Bus.jpg" width="400" alt="Power Module Connected to Negative Bus"></td>
-      <td align="center"><img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Power-Module-to-Pixhawk.jpg" width="400" alt="Power Module Connected to Pixhawk"></td>
+      <td align="center"><img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Power-Module-to-Negative-Bus.jpg" width="400" alt="Power Module Connected to Negative Bus"></td>
+      <td align="center"><img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Power-Module-to-Pixhawk.jpg" width="400" alt="Power Module Connected to Pixhawk"></td>
     </tr>
     <tr>
       <td align="center">Power Module Connected to Negative Bus</td>
@@ -190,7 +190,7 @@ _Fuse Block with Negative Bus and Cables_
 The high power system supplies power from the battery to  the propulsion system using a 50A fuse, 2A fuse, solenoid, diode, and E-stop button. The propulsion system (ESCs and thrusters) receives the power from the battery, but the high power system is required to easily control/regulate the flow of power for safety purposes.
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/High-Power-Portion.png" width="300" alt="High Power System">
+<img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/High-Power-Portion.png" width="300" alt="High Power System">
 
 _High Power System_
 
@@ -202,21 +202,21 @@ _High Power System_
   - The 50A fuse is directly connected to the battery's red terminal and delivers power to the rest of the high power system and propulsion system.
 
   <div align="center">
-  <img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/50A-Fuse.jpg" width="400" alt="50A Fuse in ANL Holder">
+  <img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/50A-Fuse.jpg" width="400" alt="50A Fuse in ANL Holder">
   
   _50A Fuse in ANL Holder_
   
   </div>
 
   <div align="center">
-  <img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Higher-Power-System.jpg" width="400" alt="Higher Power System">
+  <img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Higher-Power-System.jpg" width="400" alt="Higher Power System">
   
   _Higher Power System (Early version before rewiring ESC. At the bottom, loose black wire has since been moved and loose red wire has been replaced)_
   
   </div>
 
   <div align="center">
-  <img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/50A-Fuse-to-Battery-Clean.jpg" width="400" alt="50A Fuse Connected to Battery">
+  <img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/50A-Fuse-to-Battery-Clean.jpg" width="400" alt="50A Fuse Connected to Battery">
   
   _50A Fuse Connected to Battery_
   
@@ -228,7 +228,7 @@ _High Power System_
   - The 2A fuse is stored in a waterproof inline fuse holder that connects the 50A fuse to the solenoid. Through this connection, power from the battery is delivered to one of the solenoid's small coil/excitation studs.
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/2A-Fuse.jpg" width="500" alt="2A Fuse">
+<img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/2A-Fuse.jpg" width="500" alt="2A Fuse">
 
 _2A Fuse_
 
@@ -236,8 +236,8 @@ _2A Fuse_
 
 <table>
   <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Fuse-Holder1.jpg" width="300" alt="Waterproof Inline Fuse Holder"></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Fuse-Holder2.jpg" width="300" alt="Included Assortment of Fuses"></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Fuse-Holder1.jpg" width="300" alt="Waterproof Inline Fuse Holder"></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Fuse-Holder2.jpg" width="300" alt="Included Assortment of Fuses"></td>
   </tr>
   <tr>
     <td align="center">Waterproof Inline Fuse Holder</td>
@@ -252,8 +252,8 @@ _2A Fuse_
 
   <table>
   <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/E-Stop-Top.jpg" width="300" alt="E-Stop Button Top View"></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/E-Stop-Side-View.jpg" width="350" alt="E-Stop Button Side View"></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/E-Stop-Top.jpg" width="300" alt="E-Stop Button Top View"></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/E-Stop-Side-View.jpg" width="350" alt="E-Stop Button Side View"></td>
   </tr>
   <tr>
     <td align="center">E-Stop Button Top View</td>
@@ -264,7 +264,7 @@ _2A Fuse_
   - The E-stop's black wire is connected to the battery's negative terminal, and its red wire is connected to the solenoid's small coil/excitation stud opposite the 50A fuse connection.
 
   <div align="center">
-  <img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/E-Stop-to-Battery-Clean.jpg" width="400" alt="E-Stop Connections">
+  <img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/E-Stop-to-Battery-Clean.jpg" width="400" alt="E-Stop Connections">
   
   _E-Stop Connections to Battery and Solenoid_
   
@@ -280,7 +280,7 @@ _2A Fuse_
     - Bottom two studs are coil/excitation and ground studs which control whether or not current can flow through the top two studs. It is the ignition switch. There is a diode that connects to these studs in parallel which protects this ignition switch against inductive kickback.
 
   <div align="center">
-  <img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Solenoid.jpg" width="400" alt="Solenoid">
+  <img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Solenoid.jpg" width="400" alt="Solenoid">
   
   _Solenoid, Diode, and Connections_
   
@@ -304,14 +304,14 @@ _2A Fuse_
   - The diode is used as a safety measure on the solenoid's bottom studs to prevent inductive kickback. Its cathode (-) is connected to the left excitation stud, and the anode (+) is connected to the ground stud.
 
   <div align="center">
-  <img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Diode.png" width="400" alt="Solenoid">
+  <img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Diode.png" width="400" alt="Solenoid">
   
   _1N5408 Rectifier Diode_
   
   </div>
 
   <div align="center">
-  <img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Solenoid.jpg" width="400" alt="Solenoid">
+  <img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Solenoid.jpg" width="400" alt="Solenoid">
   
   _Diode Connected Between Solenoid's Excitation and Ground Studs (wrapped in pink heat shrink wrap)_
   

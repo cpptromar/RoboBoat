@@ -10,7 +10,7 @@ The radio telemetry kit allows for wireless communication between the Pixhawk an
 - Air Module that is connected to the Pixhawk (controls system)
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Telemetry-Modules-and-Antennas.jpg" width="500" alt="Radio Telemetry Kit Modules and Antennas">
+<img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Telemetry-Modules-and-Antennas.jpg" width="500" alt="Radio Telemetry Kit Modules and Antennas">
 
 _Radio Telemetry Kit Modules and Antennas (Ground on top, Air on bottom)_
 
@@ -18,8 +18,8 @@ _Radio Telemetry Kit Modules and Antennas (Ground on top, Air on bottom)_
 
 <table>
   <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/telemetry-kit.png" width="100%" alt="Telemetry Kit Parts"></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/telemetry-kit2.jpg" width="90%" alt="Safety Switch LED"></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/telemetry-kit.png" width="100%" alt="Telemetry Kit Parts"></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/telemetry-kit2.jpg" width="90%" alt="Safety Switch LED"></td>
   </tr>
   <tr>
     <td align="center">Telemetry Kit Parts (Air on left, Ground on right)</td>
@@ -36,8 +36,8 @@ The Flysky FS-i6X RC remote is paired with the Flysky FS-iA6B RC Receiver. Its u
 
 <table>
   <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/RC-Remote.jpg" width="425" alt="RC Remote Off"></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/RC-Remote-On.jpg" width="400" alt="RC Remote On"></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/RC-Remote.jpg" width="425" alt="RC Remote Off"></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/RC-Remote-On.jpg" width="400" alt="RC Remote On"></td>
   </tr>
   <tr>
     <td align="center">RC Remote Off</td>
@@ -50,7 +50,7 @@ The right joystick, SWC (switch C), and SWD (switch D) are used to control the f
 SWC switch controls Pixhawk's operational mode: MANUAL (up), HOLD (middle), and AUTO (down). SWD switch is set to  send signals to the Pixhawk for ARM (up) or EMERGENCY MOTOR STOP (down).
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Right-Joystick-Labeled.jpg" width="400" alt="RC Remote's SWC, SWD, and Right Joystick">
+<img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Right-Joystick-Labeled.jpg" width="400" alt="RC Remote's SWC, SWD, and Right Joystick">
 
 _RC Remote's SWC, SWD, and Right Joystick_
 
@@ -62,7 +62,7 @@ _RC Remote's SWC, SWD, and Right Joystick_
 We used a Windows laptop with the Mission Planner software installed onto it. This is essential for configuring the ArduPilot firmware's parameters and modifying the Pixhawk which is the central component of the boat's control systems. The radio telemetry kit ground module is plugged into its USB port to facilitate wireless connection to the Pixhawk. Over this connection, they can exchange data such as mission commands and location coordinates.
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Mission-Planner.png" width="400" alt="Mission Planner">
+<img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Mission-Planner.png" width="400" alt="Mission Planner">
 
 _Mission Planner_
 
