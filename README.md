@@ -247,28 +247,30 @@ _Mission Planner_
 10. Once "Ready to Arm", flip SWD switch down to switch the Pixhawk from DISARMED to ARMED
     - SWD switch is located at top right of RC remote
     - Mission Planner's HUD text should now say ARMED
-    - SWD can be flipped back up at any time set Emergency Motor Stop and disable the thrusters. It will stay disabled until SWD is flipped back down to ARM.
-    - Watch the Pixhawk being set to ARMED, propulsion activated in MANUAL mode, and then, being set to EMERGENCY MOTOR STOP in Arm-Propel-and-Emergency-Motor-Stop-3xSpeed.mp4 below
-    
+    - SWD can be flipped back up at any time to set EMERGENCY MOTOR STOP. In this state, the Pixhawk can't send signals to the ESCs and the thrusters are effectively disabled despite signals being sent from the RC remote. They will stay disabled until SWD is flipped back down to ARM.
+    - Watch the Pixhawk being ARMED, a demonstration of MANUAL mode propulsion in the thrusters, and then, the Pixhawk set to EMERGENCY MOTOR STOP in Arm-Propel-and-Emergency-Motor-Stop-3xSpeed-Compressed.mp4 below
+      
+      https://github.com/user-attachments/assets/c8ac5b5d-bde1-4ccd-afb5-4644144c8bf9
+      
     - Whenever the Pixhawk is initially armed, it will set its current location (as detected by GPS) to HOME location
       - If indoors or poor connection to satellites, the GPS will not work
 
-11. Boat is now in MANUAL mode and the RC remote's right joystick is capable of controlling the speed (up to 70% of maximum thruster output or MOT_THR_MAX = 70) and direction (forward, backward, left, or right) of the boat through propulsion
+10. Boat is now in MANUAL mode and the RC remote's right joystick is capable of controlling the speed (up to 70% of maximum thruster output or MOT_THR_MAX = 70) and direction (forward, backward, left, or right) of the boat through propulsion
 
-12. Use AUTO mode
+11. Use AUTO mode
     - Click PLAN tab at the top
     - Use GUI to add commands and set waypoint locations
     - Write to Pixhawk
     - Flip SWC all the way down to activate the AUTO mode. The boat should immediately start following the commands in order
 
-13. When done with trips, retrieve the boat back to land. Press the E-stop button, turn off the RC remote, click disconnect in Mission Planner, and disconnect from the battery.
+12. When done with trips, retrieve the boat back to land. Press the E-stop button, turn off the RC remote, click disconnect in Mission Planner, and disconnect from the battery.
 
-14. After all the trips are done, logs can be extracted to get quantifiable data and results about the testing. In the DATA tab and under the HUD, find the white tabs that say "Telemetry Logs" and "DataFlash Logs". Select the options to extract the logs for each
+13. After all the trips are done, logs can be extracted to get quantifiable data and results about the testing. In the DATA tab and under the HUD, find the white tabs that say "Telemetry Logs" and "DataFlash Logs". Select the options to extract the logs for each
     - While telemetry logs can be found in your computer's local files, dataflash logs are stored on the Pixhawk's SD card.  Connect the Pixhawk to the computer through wired method before trying to extract datafalsh logs
 
-15. The set parameters as of November 10, 2026, have been saved as a .param file. It is available for download in this repository.
+14. The set parameters as of November 10, 2026, have been saved as a .param file. It is available for download in this repository.
 
-16. If you want to make any configuation changes, check official [ArduPilot](https://ardupilot.org/rover/) and [Mission Planner](https://ardupilot.org/planner/index.html) documentation for help. Since ArduPilot/Mission Planner are both popular and open-source, it's also easy and possible to search elsewhere online for how and which parameters should be changed.
+15. If you want to make any configuation changes, check official [ArduPilot](https://ardupilot.org/rover/) and [Mission Planner](https://ardupilot.org/planner/index.html) documentation for help. Since ArduPilot/Mission Planner are both popular and open-source, it's also easy and possible to search elsewhere online for how and which parameters should be changed.
 
 ## Contribution
 
