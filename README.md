@@ -155,10 +155,6 @@ _Mission Planner_
     - If the safety switch is already solid red when releasing the E-stop button, then both beeping patterns will play automatically with the power indicator before the signal indicator (Listen to Power-and-Signal-to-Thrusters-Audio.mp4 below)
     
       https://github.com/user-attachments/assets/83de4b14-60ea-4e5b-bcf7-a276ba42b08d
-    
-      (Power-and-Signal-to-Thrusters.mp3 below)
-    
-      https://github.com/user-attachments/files/36824967/Power-and-Signal-to-Thrusters.mp3
 
 
 7. Open Mission Planner on the computer and connect to the Pixhawk
