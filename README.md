@@ -103,11 +103,16 @@ The central component of the boat is the Pixhawk 2.4.8 flight controller, and it
 
 ## Getting Started
 1. Software Installation
-   - Install [Mission Planner](https://firmware.ardupilot.org/Tools/MissionPlanner/) from the Ardupilot website
+   - Install [Mission Planner](https://firmware.ardupilot.org/Tools/MissionPlanner/) from the ArduPilot website
       - We used version 1.3.83 which can be downloaded [here](https://firmware.ardupilot.org/Tools/MissionPlanner/MissionPlanner-1.3.83.msi)
-      - It is essential for the configuration of the Ardupilot firmware, and provides a convenient GUI for users to interface with the Pixhawk functions including the GPS-based waypoint navigation
+      - It is essential for the configuration of the ArduPilot firmware, and provides a convenient GUI for users to interface with the Pixhawk functions including the GPS-based waypoint navigation
 
+<div align="center">
+<img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Mission-Planner-Home-Page.png" width="600" alt="Mission Planner Website">
 
+_Mission Planner_
+
+</div>
 
 2. Connect the Pixhawk to Computer
     - Two methods: Wired or Wireless (not both simultaneously)
@@ -153,7 +158,7 @@ The central component of the boat is the Pixhawk 2.4.8 flight controller, and it
       
 7. Open Mission Planner on the computer and connect to the Pixhawk
     - Ensure that the computer has the proper COM port drivers. If it doesn't, install the [CP210x USB to UART Bridge driver](https://www.silabs.com/software-and-tools/usb-to-uart-bridge-vcp-drivers?tab=downloads)
-    - In the top right corner of Mission Planner, choose the COM port in which Ardupilot/vehicle is detected
+    - In the top right corner of Mission Planner, choose the COM port in which ArduPilot/vehicle is detected
     - Choose the correct BAUD rate
       - If Pixhawk is connected to the computer through wired method, BAUD rate is 115200
       - If Pixhawk is connected to the computer through wired method, BAUD rate is 57600
@@ -194,7 +199,7 @@ _Mission Planner_
 
 15. The set parameters as of November 10, 2026, have been saved as a .param file. It is available for download in this repository.
 
-16. If you want to make any configuation changes, check official [Ardupilot](https://ardupilot.org/rover/) and [Mission Planner](https://ardupilot.org/planner/index.html) documentation for help. Since Ardupilot/Mission Planner are both popular and open-source, it's also easy and possible to search elsewhere online for how and which parameters should be changed.
+16. If you want to make any configuation changes, check official [ArduPilot](https://ardupilot.org/rover/) and [Mission Planner](https://ardupilot.org/planner/index.html) documentation for help. Since ArduPilot/Mission Planner are both popular and open-source, it's also easy and possible to search elsewhere online for how and which parameters should be changed.
 
 ## Contribution
 

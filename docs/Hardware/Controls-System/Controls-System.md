@@ -27,7 +27,7 @@ _Pixhawk Pins_
 
 </div>
 
-The bottom of the Pixhawk (near the pointing arrow symbol) has the SD card slot. The SD card is essential for storing the Ardupilot firmware and DataFlash logs.
+The bottom of the Pixhawk (near the pointing arrow symbol) has the SD card slot. The SD card is essential for storing the ArduPilot firmware and DataFlash logs.
 
 <div align="center">
 <img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Pixhawk-Bottom.jpg" width="400" alt="Pixhawk SD Card Slot">
@@ -122,7 +122,7 @@ The safety switch has two modes which are visually indicated by the light patter
   </tr>
 </table>
 
-The behavior of the safety switch can be configured by changing the Ardupilot parameters:
+The behavior of the safety switch can be configured by changing the ArduPilot parameters:
 - BRD_SAFETY_DEFLT
 - BRD_SAFETY_MASK
 - BRD_SAFETYOPTION

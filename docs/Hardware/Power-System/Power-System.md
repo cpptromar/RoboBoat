@@ -155,7 +155,7 @@ _Fuse Block with Negative Bus and Cables_
 [(back to top)](#power-system-hardware)
 
 - ### HolyBro PM07 Power Module
-  - The PM07 is an analog power module specifically designed to be compatible with and to provide power to flight controllers like the Pixhawk. It can accept an input voltage of 2S-14S (or about 7.4V to 51.8V lithium battery). It works with Ardupilot and Mission Planner to allow users to monitor the voltage levels of the battery. The [quick start guide](https://docs.holybro.com/power-module-and-pdb/power-module/pm07-quick-start-guide) and [analog power module setup guide](https://docs.holybro.com/power-module-and-pdb/power-module/analog-power-module-setup) from the seller Holybro are useful to read. It can also function as a power distribution board (PDB) for other components.
+  - The PM07 is an analog power module specifically designed to be compatible with and to provide power to flight controllers like the Pixhawk. It can accept an input voltage of 2S-14S (or about 7.4V to 51.8V lithium battery). It works with ArduPilot and Mission Planner to allow users to monitor the voltage levels of the battery. The [quick start guide](https://docs.holybro.com/power-module-and-pdb/power-module/pm07-quick-start-guide) and [analog power module setup guide](https://docs.holybro.com/power-module-and-pdb/power-module/analog-power-module-setup) from the seller Holybro are useful to read. It can also function as a power distribution board (PDB) for other components.
 
   <div align="center">
   <img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Power-Module.jpg" width="500" alt="Power Module">
