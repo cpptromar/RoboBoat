@@ -106,7 +106,7 @@ All parts of the cybersystem should be secured inside the enclosure except the t
 The central component of the boat is the Pixhawk 2.4.8 flight controller, and it performs the essential control functions. It uses the [ArduPilot Rover](https://ardupilot.org/rover/index.html) ([stable version 4.6.3 prebuilt fmuv3 binary firmware](https://firmware.ardupilot.org/Rover/stable-4.6.3/fmuv3/ardurover.apj)) flashed into it, but it is unnecessary to download/flash it again since the firmware has already been flashed onto the Pixhawk
 
 ## Getting Started
-#### 1. Software Installation
+### 1. Software Installation
   - Install [Mission Planner](https://firmware.ardupilot.org/Tools/MissionPlanner/) from the ArduPilot website
     - We used version 1.3.83 which can be downloaded [here](https://firmware.ardupilot.org/Tools/MissionPlanner/MissionPlanner-1.3.83.msi)
     - It is essential for the configuration of the ArduPilot firmware, and provides a convenient GUI for users to interface with the Pixhawk functions including the GPS-based waypoint navigation
@@ -118,7 +118,7 @@ _Mission Planner_
 
 </div>
 
-#### 2. Connect the Pixhawk to Computer
+### 2. Connect the Pixhawk to Computer
   - Two methods: Wired or Wireless (not both simultaneously)
     - Wired: Use the micro-USB to USB cable to connect the Pixhawk's micro-USB port to the computer's USB port
       - Recommended if you just want to configure the firmware/software or download telemetry logs
@@ -138,7 +138,7 @@ _Mission Planner_
   </tr>
 </table>
 
-#### 3. For safety, ensure the E-stop button is pushed down into the open position so no power can flow through it. It is located on the boat's left side exterior on the plastic electronics enclosure.
+### 3. For safety, ensure the E-stop button is pushed down into the open position so no power can flow through it. It is located on the boat's left side exterior on the plastic electronics enclosure.
 
 <div align="center">
 <img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/E-Stop-Top.jpg" width="300" alt="E-Stop Button Top View">
@@ -154,7 +154,7 @@ _Mission Planner_
 
 </div>
 
-#### 4. Except for the five wires (2 red and 3 black) meant to be connected to the battery (wait until the next step), ensure that all components are properly wired up according the cybersystem [diagram](#cybersystem-diagram) and [photo/schematic](#cybersystem-wiring). The detailed hardware documentation for each of the boat's systems can be accessed by clicking the "Learn more..." links above in the [Cybersystem section](#1-cybersystem) near each of the system subheadings, or from here:
+### 4. Except for the five wires (2 red and 3 black) meant to be connected to the battery (wait until the next step), ensure that all components are properly wired up according the cybersystem [diagram](#cybersystem-diagram) and [photo/schematic](#cybersystem-wiring). The detailed hardware documentation for each of the boat's systems can be accessed by clicking the "Learn more..." links above in the [Cybersystem section](#1-cybersystem) near each of the system subheadings, or from here:
   - [Controls System](docs/Hardware/Controls-System/Controls-System.md)
   - [Propulsion System](docs/Hardware/Propulsion-System/Propulsion-System.md)
   - [Power System](docs/Hardware/Power-System/Power-System.md)
@@ -162,7 +162,7 @@ _Mission Planner_
 
 All of the parts should be in their places already, but it's good to make sure.
 
-#### 5. Provide power from the battery to the whole cybersystem by screwing in the five loose cables from the previous step to the battery's terminals. Physically, the positive terminal has two connections and the negative terminal has three connections.
+### 5. Provide power from the battery to the whole cybersystem by screwing in the five loose cables from the previous step to the battery's terminals. Physically, the positive terminal has two connections and the negative terminal has three connections.
 At the positive terminal:
   - Red wire from 50A fuse
   - Red wire from fuse block/negative bus
@@ -183,7 +183,7 @@ At the negative terminal:
       
       https://github.com/user-attachments/assets/f31e8861-a642-4b84-b059-b617c621e6ba
       
-#### 6. Hold the safety switch button for a few seconds until the red LED stops flashing and turns solid.
+### 6. Hold the safety switch button for a few seconds until the red LED stops flashing and turns solid.
   <div align="center">
   <img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Safety-Switch-LED.jpg" width="300" alt="Safety Switch LED">
   
@@ -199,7 +199,7 @@ At the negative terminal:
     
     https://github.com/user-attachments/assets/4cf03125-3202-4237-a0a3-e5e7ffee2848
 
-#### 7. Open Mission Planner on the computer and connect to the Pixhawk
+### 7. Open Mission Planner on the computer and connect to the Pixhawk
   - Ensure that the computer has the proper COM port drivers. If it doesn't, install the [CP210x USB to UART Bridge driver](https://www.silabs.com/software-and-tools/usb-to-uart-bridge-vcp-drivers?tab=downloads)
   - In the top right corner of Mission Planner, choose the COM port in which ArduPilot/vehicle is detected
   - Choose the correct BAUD rate
@@ -214,7 +214,7 @@ _Mission Planner_
 
 </div>
 
-#### 8. Turn on the RC remote
+### 8. Turn on the RC remote
   - First, ensure all switches at the top are at their topmost positions and the left joystick is in the down position
   - Switch the bottom right POWER switch up into ON mode
 
@@ -229,7 +229,7 @@ _Mission Planner_
   </tr>
 </table>
 
-#### 9. Look at the HUD screen in the top left side of Mission Planner. It should look like a simulation of sky and grass with DISARMED in red text on it.  If the lower right corner of the HUD says "Not Ready to Arm", click that text to see what issues need to be fixed and fix them.
+### 9. Look at the HUD screen in the top left side of Mission Planner. It should look like a simulation of sky and grass with DISARMED in red text on it.  If the lower right corner of the HUD says "Not Ready to Arm", click that text to see what issues need to be fixed and fix them.
 
 <table>
   <tr>
@@ -242,42 +242,42 @@ _Mission Planner_
   </tr>
 </table>
 
-#### 10. Once "Ready to Arm", flip SWD switch down to switch the Pixhawk from DISARMED to ARMED
+### 10. Once "Ready to Arm", flip SWD switch down to switch the Pixhawk from DISARMED to ARMED
   - SWD switch is located at top right of RC remote
   - Mission Planner's HUD text should now say ARMED
 
     <div align="center">
-    <img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Armed.png" width="600" alt="Mission Planner">
+    <img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Armed.png" width="300" alt="ARMED">
     
     _Pixhawk is Armed_
     
     </div>
 
   - SWD can be flipped back up at any time to set EMERGENCY MOTOR STOP. In this state, the Pixhawk can't send signals to the ESCs and the thrusters are effectively disabled despite signals being sent from the RC remote. They will stay disabled until SWD is flipped back down to ARM.
-  - Watch the Pixhawk being ARMED, a demonstration of MANUAL mode propulsion in the thrusters, and then, the Pixhawk set to EMERGENCY MOTOR STOP in Arm-Propel-and-Emergency-Motor-Stop-3xSpeed-Compressed.mp4 below
+  - Watch the Pixhawk being ARMED, a demonstration of MANUAL mode propulsion in the thrusters, and then, the Pixhawk set to EMERGENCY MOTOR STOP in Arm-Propel-and-Emergency-Motor-Stop-3xSpeed-Compressed.mp4 below. _Note: Video was taken before wiring was finalized, but featured functions are the same._
       
       https://github.com/user-attachments/assets/c8ac5b5d-bde1-4ccd-afb5-4644144c8bf9
       
   - Whenever the Pixhawk is initially armed, it will set its current location (as detected by GPS) to HOME location
       - If indoors or poor connection to satellites, the GPS will not work
 
-#### 11. Boat is now in MANUAL mode
+### 11. Boat is now in MANUAL mode
   - RC remote's right joystick is capable of controlling the speed (up to 70% of maximum thruster output or MOT_THR_MAX = 70) and direction (forward, backward, left, or right) of the boat through propulsion
 
-#### 12. Use AUTO mode
+### 12. Use AUTO mode
   - Click PLAN tab at the top
   - Use GUI to add commands and set waypoint locations
   - Write to Pixhawk
   - Flip SWC all the way down to activate the AUTO mode. The boat should immediately start following the commands in order
 
-#### 13. When done with trips, retrieve the boat back to land. Press the E-stop button, turn off the RC remote, click disconnect in Mission Planner, and disconnect from the battery.
+### 13. When done with trips, retrieve the boat back to land. Press the E-stop button, turn off the RC remote, click disconnect in Mission Planner, and disconnect from the battery.
 
-#### 14. After all the trips are done, logs can be extracted to get quantifiable data and results about the testing. In the DATA tab and under the HUD, find the white tabs that say "Telemetry Logs" and "DataFlash Logs". Select the options to extract the logs for each
+### 14. After all the trips are done, logs can be extracted to get quantifiable data and results about the testing. In the DATA tab and under the HUD, find the white tabs that say "Telemetry Logs" and "DataFlash Logs". Select the options to extract the logs for each
   - While telemetry logs can be found in your computer's local files, dataflash logs are stored on the Pixhawk's SD card.  Connect the Pixhawk to the computer through wired method before trying to extract datafalsh logs
 
-#### 15. The set parameters as of November 10, 2026, have been saved as a .param file. It is available for download in this repository.
+### 15. The set parameters as of November 10, 2026, have been saved as a .param file. It is available for download in this repository.
 
-#### 16. If you want to make any configuation changes, check official [ArduPilot](https://ardupilot.org/rover/) and [Mission Planner](https://ardupilot.org/planner/index.html) documentation for help. Since ArduPilot/Mission Planner are both popular and open-source, it's also easy and possible to search elsewhere online for how and which parameters should be changed.
+### 16. If you want to make any configuation changes, check official [ArduPilot](https://ardupilot.org/rover/) and [Mission Planner](https://ardupilot.org/planner/index.html) documentation for help. Since ArduPilot/Mission Planner are both popular and open-source, it's also easy and possible to search elsewhere online for how and which parameters should be changed.
 
 ## Contribution
 
