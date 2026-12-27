@@ -301,6 +301,13 @@ Look at the HUD screen in the top left side of Mission Planner. It should look l
 ### 11. Prepare and position the physical boat
 Close the lid of the plastic enclosure and seal the latches for protection against water. Place boat into the body of water (must be freshwater!) to be used for testing. It should be close to enough to land for manual retrieval, but in deep enough water for it to float without the thrusters scraping the bottom. The GPS coordinates of this location will be considered the HOME location for the boat.
 
+<div align="center">
+<img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Boat-Placement.jpg" width="600" alt="Mission Planner">
+
+_Boat Placed and Floating Near Shore_
+
+</div>
+
 ### 12. Arm the Pixhawk
 Once "Ready to Arm", find SWD switch located at top right of RC remote.
   - Flip SWD switch down to switch the Pixhawk from DISARMED to ARMED
