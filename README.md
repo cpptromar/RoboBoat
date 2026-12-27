@@ -302,7 +302,7 @@ Look at the HUD screen in the top left side of Mission Planner. It should look l
 Close the lid of the plastic enclosure and seal the latches for protection against water. Place boat into the body of water (must be freshwater!) to be used for testing. It should be close to enough to land for manual retrieval, but in deep enough water for it to float without the thrusters scraping the bottom. The GPS coordinates of this location will be considered the HOME location for the boat.
 
 <div align="center">
-<img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Boat-Placement.jpg" width="600" alt="Mission Planner">
+<img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Boat-Placement.jpg" width="600" alt="Boat Placement">
 
 _Boat Placed and Floating Near Shore_
 
