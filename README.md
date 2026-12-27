@@ -308,6 +308,8 @@ _Boat Placed and Floating Near Shore_
 
 </div>
 
+We performed our tests in the Puddingstone Reservoir at Frank G. Bonelli Regional Park, near the Wheel Fun Rentals East Shore Location.
+
 ### 12. Arm the Pixhawk
 Once "Ready to Arm", find SWD switch located at top right of RC remote.
   - Flip SWD switch down to switch the Pixhawk from DISARMED to ARMED
