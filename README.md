@@ -5,7 +5,14 @@ Our RoboBoat protoype is an unmanned RC boat with autonomous capabilities which 
 This repository is the documentation of our work including tutorials for future contributors. Search through all folders and files in this repository for information.
 
 <div align="center">
+<img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Hull-on-Water.jpg" width="500" alt="RoboBoat on Water">
+
+<!-- This is a multi-line HTML comment
+     that spans several lines.
+     Below is a valid way to embed an image
+     but was replaced by above due to rate-limiting.
 <img src="https://raw.githubusercontent.com/cpptromar/RoboBoat/main/docs/images-and-videos/Hull-on-Water.jpg" width="500" alt="RoboBoat on Water">
+     -->
 
 _RoboBoat in Puddingstone Reservoir at Frank G. Bonelli Regional Park_
 
@@ -55,7 +62,19 @@ The RoboBoat's hardware can be categorized into these systems:
 
 #### Cybersystem Diagram
 The parts of the cybersystem architecture are organized in this diagram:
+<div align="center">
+<img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/RoboBoat-Cybersystem-Diagram.png" alt="Cybersystem Diagram">
+
+<!-- This is a multi-line HTML comment
+     that spans several lines.
+     Below is a valid way to embed an image
+     but was replaced by above due to rate-limiting.
 ![Cybersystem Diagram](docs/images-and-videos/RoboBoat-Cybersystem-Diagram.png)
+     -->
+
+_Cybersystem Diagram_
+
+</div>
 
 ### 2. Physical System
 
