@@ -186,6 +186,33 @@ All of the parts should be in their places already, but it's good to make sure.
 ### 5. Construct the physical boat
 The cybersystem should already be attached to a plastic stand and stored in the plastic enclosure. Put the plastic enclosure onto the front and middle T-rails, center it between the two hulls, and bolt it down to the T-rails using the four brackets on the sides. Ensure that the arrows on both the Pixhawk and GPS module point toward the front of the boat. The battery should also be at the front of the boat. It's recommended to use a table and have the back T-rail hang over the edge because the thrusters protrude out of the bottom and prevents the hulls from laying flat. Bolt the thrusters onto the bottom of the back T-rail with the red propellers pointing back and underneath the bottom corners of the plastic enclosure. Keep the plastic enclosure's lid open for now to access the cybersystem components inside. Use the photos of the boat in this repository as guidance.
 
+- The below collage shows an unfinished form of the boat, but the placement of the plastic enclosure upon the T-rails and the mounting of the thrusters to the back T-rail remained to the final form.
+
+  <div align="center">
+  <img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Boat-Structure-Collage.jpg" width="600" alt="Physical Boat Structure">
+  
+  _Physical Boat Structure_
+  
+  </div>
+
+- The below image shows the later addition of a third T-rail between the two from earlier. The plastic enclosure is meant to be bolted on the front and middle T-rails while the back is used for mounting the thrusters.
+
+  <div align="center">
+  <img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Hull-Three-T-Rails.jpg" width="600" alt="Hulls with Three T-Rails">
+  
+  _Hulls with Three T-Rails (final form of boat had middle T-Rail added)_
+  
+  </div>
+
+- The below image show a preliminary buoyancy test of the physical system. The cybersystem was removed for security, and replaced with weights for simulating its mass. The enclosure was bolted with brackets onto the front and middle T-rails which were spread to accommodate the enclosure's length. The boat was pushed out into the water to check for floating capability and retrieved by means of pulling a rope tied to the back T-rail.
+
+<div align="center">
+<img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Boat-Physical-Only.jpg" width="600" alt="Physical Boat without Cybersystem">
+
+_Physical Boat without Cybersystem (preliminary bouyancy test performed on boat with weights and retrieval rope)_
+
+</div>
+
 ### 6. Connect cybersystem to battery
 Provide power from the battery to the whole cybersystem by screwing in the five loose cables from the previous step to the battery's terminals. Physically, the positive terminal has two connections and the negative terminal has three connections.
 
