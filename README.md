@@ -125,7 +125,7 @@ All parts of the cybersystem should be secured inside the enclosure except the t
 The central component of the boat is the Pixhawk 2.4.8 flight controller, and it performs the essential control functions. It uses the [ArduPilot Rover](https://ardupilot.org/rover/index.html) ([stable version 4.6.3 prebuilt fmuv3 binary firmware](https://firmware.ardupilot.org/Rover/stable-4.6.3/fmuv3/ardurover.apj)) flashed into it, but it is unnecessary to download/flash it again since the firmware has already been flashed onto the Pixhawk
 
 ## Getting Started
-### 1. Software Installation
+### 1. Mission Planner Software Installation
   - Install [Mission Planner](https://firmware.ardupilot.org/Tools/MissionPlanner/) from the ArduPilot website
     - We used version 1.3.83 which can be downloaded [here](https://firmware.ardupilot.org/Tools/MissionPlanner/MissionPlanner-1.3.83.msi)
     - It is essential for the configuration of the ArduPilot firmware, and provides a convenient GUI for users to interface with the Pixhawk functions including the GPS-based waypoint navigation
@@ -149,15 +149,16 @@ _Mission Planner_
 <table>
   <tr>
     <td align="center"><img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/USB-to-Micro-USB-Cable.jpg" width="700" alt="Micro-USB Cable"></td>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/telemetry-kit.png" width="400" alt="Telemetry Kit Parts (Air on left, Ground on right)"></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/telemetry-kit2-ground-module.png" width="400" alt="Telemetry Kit Parts (Air on left, Ground on right)"></td>
   </tr>
   <tr>
     <td align="center">Micro-USB Cable for Wired</td>
-    <td align="center">Telemetry Kit Parts (Air on left, Ground on right) for Wireless</td>
+    <td align="center">Telemetry Kit Ground Module for Wireless</td>
   </tr>
 </table>
 
-### 3. For safety, ensure the E-stop button is pushed down into the open position so no power can flow through it. It is located on the boat's left side exterior on the plastic electronics enclosure.
+### 3. Push E-top button
+For safety, ensure the E-stop button is pushed down into the open circuit position so no power can flow through it. It is located on the boat's left side exterior on the plastic electronics enclosure. This can be pushed at any time to cut off battery power from the ESCs and thrusters.
 
 <div align="center">
 <img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/E-Stop-Top.jpg" width="300" alt="E-Stop Button Top View">
@@ -173,7 +174,8 @@ _Mission Planner_
 
 </div>
 
-### 4. Except for the five wires (2 red and 3 black) meant to be connected to the battery (wait until the next step), ensure that all components are properly wired up according the cybersystem [diagram](#cybersystem-diagram) and [photo/schematic](#cybersystem-wiring). The detailed hardware documentation for each of the boat's systems can be accessed by clicking the "Learn more..." links above in the [Cybersystem section](#1-cybersystem) near each of the system subheadings, or from here:
+### 4. Connect the cybersystem components
+Except for the five wires (2 red and 3 black) meant to be connected to the battery (wait until the next step), ensure that all components are properly wired up according the cybersystem [diagram](#cybersystem-diagram) and [photo/schematic](#cybersystem-wiring). The detailed hardware documentation for each of the boat's systems can be accessed by clicking the "Learn more..." links above in the [Cybersystem section](#1-cybersystem) near each of the system subheadings, or from here:
   - [Controls System](docs/Hardware/Controls-System/Controls-System.md)
   - [Propulsion System](docs/Hardware/Propulsion-System/Propulsion-System.md)
   - [Power System](docs/Hardware/Power-System/Power-System.md)
@@ -181,7 +183,9 @@ _Mission Planner_
 
 All of the parts should be in their places already, but it's good to make sure.
 
-### 5. Provide power from the battery to the whole cybersystem by screwing in the five loose cables from the previous step to the battery's terminals. Physically, the positive terminal has two connections and the negative terminal has three connections.
+### 5. Connect cybersystem to battery
+Provide power from the battery to the whole cybersystem by screwing in the five loose cables from the previous step to the battery's terminals. Physically, the positive terminal has two connections and the negative terminal has three connections.
+
 At the positive terminal:
   - Red wire from 50A fuse
   - Red wire from fuse block/negative bus
@@ -194,15 +198,17 @@ At the negative terminal:
     <div align="center">
     <img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Battery-Connections.jpg" width="600" alt="Battery with Connections">
     
-    _Battery with Connections_
+    _Battery with Connections (counterclockwise from top left): Negative Bus's Ground, ESCs' 3-way Split Cable Ground, E-Stop Button's Ground, 50A Fuse's Positive, and Negative Bus's Positive_
     
     </div>
 
+  - Refer to the cybersystem [diagram](#cybersystem-diagram) if it is unclear which wires are meant to be connected to the battery.
   - Thusters should make a 3-beep sound pattern which signals that they are receiving proper power (Listen to Power-to-Thrusters-Audio.mp4 below)
       
       https://github.com/user-attachments/assets/f31e8861-a642-4b84-b059-b617c621e6ba
       
-### 6. Hold the safety switch button for a few seconds until the red LED stops flashing and turns solid.
+### 6. Disable safety switch
+Connected to the Pixhawk, hold the safety switch button for a few seconds until the red LED stops flashing and turns solid red.
   <div align="center">
   <img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Safety-Switch-LED.jpg" width="300" alt="Safety Switch LED">
   
@@ -214,7 +220,7 @@ At the negative terminal:
   
     https://github.com/user-attachments/assets/91f484e6-5160-4d22-a8ce-c3f29ba83819
     
-  - If the safety switch is already solid red when releasing the E-stop button, then both beeping patterns will play automatically with the power indicator before the signal indicator (Watch Power-and-Signal-to-Thrusters.mp4 below)
+  - If the safety switch is already disabled/solid red when releasing the E-stop button, then both beeping patterns will play automatically with the power indicator before the signal indicator (Watch Power-and-Signal-to-Thrusters.mp4 below)
     
     https://github.com/user-attachments/assets/4cf03125-3202-4237-a0a3-e5e7ffee2848
 
@@ -223,13 +229,13 @@ At the negative terminal:
   - In the top right corner of Mission Planner, choose the COM port in which ArduPilot/vehicle is detected
   - Choose the correct BAUD rate
     - If Pixhawk is connected to the computer through wired method, BAUD rate is 115200
-    - If Pixhawk is connected to the computer through wired method, BAUD rate is 57600
+    - If Pixhawk is connected to the computer through wireless method, BAUD rate is 57600
   - Click the connect button (white and red plugs symbol)
 
 <div align="center">
 <img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Mission-Planner.png" width="600" alt="Mission Planner">
 
-_Mission Planner_
+_Mission Planner (Ready for Wired Connection)_
 
 </div>
 
@@ -248,7 +254,8 @@ _Mission Planner_
   </tr>
 </table>
 
-### 9. Look at the HUD screen in the top left side of Mission Planner. It should look like a simulation of sky and grass with DISARMED in red text on it.  If the lower right corner of the HUD says "Not Ready to Arm", click that text to see what issues need to be fixed and fix them.
+### 9. Prepare Pixhawk for Arming
+Look at the HUD screen in the top left side of Mission Planner. It should look like a simulation of sky and grass with DISARMED in red text on it.  If the lower right corner of the HUD says "Not Ready to Arm", click that text to see what issues need to be fixed and fix them.
 
 <table>
   <tr>
@@ -261,9 +268,15 @@ _Mission Planner_
   </tr>
 </table>
 
-### 10. Once "Ready to Arm", flip SWD switch down to switch the Pixhawk from DISARMED to ARMED
-  - SWD switch is located at top right of RC remote
-  - Mission Planner's HUD text should now say ARMED
+### 10. Arm the Pixhawk
+Once "Ready to Arm", find SWD switch located at top right of RC remote.
+  - Flip SWD switch down to switch the Pixhawk from DISARMED to ARMED
+  - SWD can be flipped back up at any time to set EMERGENCY MOTOR STOP. In this state, the Pixhawk can't send signals to the ESCs and the thrusters are effectively disabled despite signals being sent from the RC remote. They will stay disabled until SWD is flipped back down to ARM.
+  - Watch the Pixhawk being ARMED, a demonstration of MANUAL mode propulsion in the thrusters, and then, the Pixhawk set to EMERGENCY MOTOR STOP in Arm-Propel-and-Emergency-Motor-Stop-3xSpeed-Compressed.mp4 below. _Note: Video was taken before wiring was finalized, but featured functions are the same._
+      
+      https://github.com/user-attachments/assets/c8ac5b5d-bde1-4ccd-afb5-4644144c8bf9
+      
+  - Mission Planner's HUD text now says ARMED, and the operation mode says "Manual" in HUD's bottom right corner along with how far away it is from the next waypoint
 
     <div align="center">
     <img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Armed.png" width="300" alt="ARMED">
@@ -271,16 +284,11 @@ _Mission Planner_
     _Pixhawk is Armed_
     
     </div>
-
-  - SWD can be flipped back up at any time to set EMERGENCY MOTOR STOP. In this state, the Pixhawk can't send signals to the ESCs and the thrusters are effectively disabled despite signals being sent from the RC remote. They will stay disabled until SWD is flipped back down to ARM.
-  - Watch the Pixhawk being ARMED, a demonstration of MANUAL mode propulsion in the thrusters, and then, the Pixhawk set to EMERGENCY MOTOR STOP in Arm-Propel-and-Emergency-Motor-Stop-3xSpeed-Compressed.mp4 below. _Note: Video was taken before wiring was finalized, but featured functions are the same._
-      
-      https://github.com/user-attachments/assets/c8ac5b5d-bde1-4ccd-afb5-4644144c8bf9
-      
   - Whenever the Pixhawk is initially armed, it will set its current location (as detected by GPS) to HOME location
       - If indoors or poor connection to satellites, the GPS will not work
 
-### 11. Boat is now in MANUAL mode
+### 11. Use RC remote to control the boat's propulsion
+  - Boat is now in MANUAL mode
   - RC remote's right joystick is capable of controlling the speed (up to 70% of maximum thruster output or MOT_THR_MAX = 70) and direction (forward, backward, left, or right) of the boat through propulsion
 
 ### 12. Use AUTO mode
