@@ -290,9 +290,12 @@ Once "Ready to Arm", find SWD switch located at top right of RC remote.
 ### 11. Use RC remote to control the boat's propulsion
   - Boat is now in MANUAL mode
   - RC remote's right joystick is capable of controlling the speed (up to 70% of maximum thruster output or MOT_THR_MAX = 70) and direction (forward, backward, left, or right) of the boat through propulsion
-  - Watch a demonstration of the MANUAL mode in the clip below (it's called Manual-Mode-Testing-Session-2-(11-7-26)-Clipped-Compressed.mp4)
+  - Watch a demonstration of the MANUAL mode in the clip below in Manual-Mode-Testing-Session-2-(11-7-26)-Clipped-Compressed.mp4
     
     https://github.com/user-attachments/assets/89e25a9c-23a5-45c5-8266-cfe58fec0c26
+    
+    - Better quality clip is Manual-Mode-Testing-Session-2-(11-7-26)-Clipped.mp4
+    - Full MANUAL mode test can be found in Manual-Mode-Testing-Session-2-(11-7-26)-Compressed.mp4
     
 ### 12. Use AUTO mode
   - Click PLAN tab at the top
