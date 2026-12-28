@@ -365,12 +365,12 @@ Once "Ready to Arm", find SWD switch located at top right of RC remote.
 ### 14. Use AUTO mode
   - Click PLAN tab at the top
   - Use GUI to add commands and set waypoint locations
-    - Can add waypoints by right-clicking on map and "Insert Wp"
-  - Write to Pixhawk
+    - Can add waypoints by right-clicking points on the map and choosing "Insert Wp"
+  - Write to Pixhawk with the green "Write" button
   - Watch Planning-a-Mission.mp4 below to see how to plan a mission with three WAYPOINTs and a command to RETURN_TO_LAUNCH/HOME
-  .
-  .
-  .
+  
+    https://github.com/user-attachments/assets/2ed3ac5b-6c13-4a3c-9463-4cacc1738e00
+  
   - Flip SWC all the way down to activate the AUTO mode. The boat should immediately start following the commands in order
 
 ### 15. Retrieve the boat for shutdown procedure
