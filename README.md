@@ -349,6 +349,7 @@ Once "Ready to Arm", find SWD switch located at top right of RC remote.
     _Pixhawk is Armed_
     
     </div>
+
   - Wherever the Pixhawk is initially armed, it will set its current location (as detected by GPS) as the HOME location
       - If indoors or poor connection to satellites, the GPS will not work
 
@@ -371,6 +372,15 @@ Once "Ready to Arm", find SWD switch located at top right of RC remote.
   
     https://github.com/user-attachments/assets/2ed3ac5b-6c13-4a3c-9463-4cacc1738e00
   
+  - The waypoints we used have been saved to the text file in this repository called "2026-11-07 12-45-36 (Main).bin12wp.txt". It can be reused by clicking "Load File" in the PLAN tab and will load our mission.
+  
+    <div align="center">
+    <img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Loaded-Mission.png" width="300" alt="Mission Waypoints">
+    
+    _Our Mission Waypoints_
+    
+    </div>
+
   - Flip SWC all the way down to activate the AUTO mode. The boat should immediately start following the commands in order
 
 ### 15. Retrieve the boat for shutdown procedure
