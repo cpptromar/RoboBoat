@@ -175,8 +175,15 @@ For safety, ensure the E-stop button is pushed down into the open circuit positi
 </div>
 
 ### 4. Construct the physical boat
-The cybersystem should already be attached to a plastic stand and stored in the plastic enclosure. Put the plastic enclosure onto the front and middle T-rails, center it between the two hulls, and bolt it down to the T-rails using the four brackets on the sides. Ensure that the arrows on both the Pixhawk and GPS module point toward the front of the boat. The battery should also be at the front of the boat. It's recommended to use a table and have the back T-rail hang over the edge because the thrusters protrude out of the bottom and prevents the hulls from laying flat. Bolt the thrusters onto the bottom of the back T-rail with the red propellers pointing back and underneath the bottom corners of the plastic enclosure. Keep the plastic enclosure's lid open for now to access the cybersystem components inside. Use the photos of the boat in this repository as guidance.
+The cybersystem should already be attached to a plastic stand and stored in the plastic enclosure.
+- Put the plastic enclosure onto the front and middle T-rails, center it between the two hulls, and bolt it down to the T-rails using the four brackets on the sides
+  - Ensure that the arrows on both the Pixhawk and GPS module point toward the front of the boat
+  - Battery should also be at the front of the boat
 
+- Bolt the thrusters onto the bottom of the back T-rail with the red propellers pointing back and with the mounting parallel to the bottom corners of the plastic enclosure
+  - It's recommended to place the hulls on a table with the back T-rail hanging over the edge because the thrusters protrude out of the bottom and prevents the hulls from laying flat
+  
+- Keep the plastic enclosure's lid open for now to allow access the cybersystem components inside. Use the photos of the boat in this repository as guidance.
 - The below collage shows an unfinished form of the boat, but the placement of the plastic enclosure upon the T-rails and the mounting of the thrusters to the back T-rail remained to the final form.
 
   <div align="center">
@@ -241,7 +248,9 @@ At the negative terminal:
     
     </div>
 
-  - Refer to the cybersystem [diagram](#cybersystem-diagram) if it is unclear which wires are meant to be connected to the battery.
+Refer to the cybersystem [diagram](#cybersystem-diagram) if it is unclear which wires are meant to be connected to the battery.
+
+Once the wires are connected, twist the E-stop button clockwise to release the spring and close the circuit that provides power from the battery to the propulsion system
   - Thusters should make a 3-beep sound pattern which signals that they are receiving proper power (Listen to Power-to-Thrusters-Audio.mp4 below)
       
       https://github.com/user-attachments/assets/f31e8861-a642-4b84-b059-b617c621e6ba
@@ -293,22 +302,12 @@ _Mission Planner (Ready for Wired Connection)_
   </tr>
 </table>
 
-### 10. Prepare Pixhawk for Arming
-Look at the HUD screen in the top left side of Mission Planner. It should look like a simulation of sky and grass with DISARMED in red text on it.  If the lower right corner of the HUD says "Not Ready to Arm", click that text to see what issues need to be fixed and fix them.
-
-<table>
-  <tr>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Preflight-Checks.png" width="400" alt="Not Ready to Arm"></td>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Ready-to-Arm.png" width="400" alt="Ready to Arm"></td>
-  </tr>
-  <tr>
-    <td align="center">Not Ready to Arm</td>
-    <td align="center">Ready to Arm</td>
-  </tr>
-</table>
-
-### 11. Prepare the boat for water and position it
-Close the lid of the plastic enclosure and seal the latches for protection against water. Place boat into the body of water (must be freshwater!) to be used for testing. It should be close to enough to land for manual retrieval, but in deep enough water for it to float without scraping the bottom on the ground. The GPS coordinates of this location will be considered the HOME location for the boat.
+### 10. Prepare the boat for water and position it
+- Close the lid of the plastic enclosure and seal the latches for protection against water
+- Place boat into the body of water (must be freshwater!) to be used for testing
+  - It should be close to enough to land for manual retrieval, but in deep enough water for it to float without scraping the bottom on the ground
+- The GPS coordinates of this location will be considered the HOME location for the boat
+- Supervise the boat closely and don't let it float away!
 
 <div align="center">
 <img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Boat-Placement.jpg" width="400" alt="Boat Placement">
@@ -333,6 +332,20 @@ _Boat Placed and Floating Near Shore_
   
   </div>
 
+### 11. Prepare Pixhawk for Arming
+Look at the HUD screen in the top left side of Mission Planner. It should look like a simulation of sky and grass with DISARMED in red text on it.  If the lower right corner of the HUD says "Not Ready to Arm", click that text to see what issues need to be fixed and fix them.
+
+<table>
+  <tr>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Preflight-Checks.png" width="400" alt="Not Ready to Arm"></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Ready-to-Arm.png" width="400" alt="Ready to Arm"></td>
+  </tr>
+  <tr>
+    <td align="center">Not Ready to Arm</td>
+    <td align="center">Ready to Arm</td>
+  </tr>
+</table>
+
 ### 12. Arm the Pixhawk
 Once "Ready to Arm", find SWD switch located at top right of RC remote.
   - Flip SWD switch down to switch the Pixhawk from DISARMED to ARMED
@@ -353,7 +366,7 @@ Once "Ready to Arm", find SWD switch located at top right of RC remote.
   - Wherever the Pixhawk is initially armed, it will set its current location (as detected by GPS) as the HOME location
       - If indoors or poor connection to satellites, the GPS will not work
 
-### 13. Use RC remote to control the boat's propulsion
+### 13. Use RC remote to manually control the boat's propulsion
   - Boat is now in MANUAL mode
   - RC remote's right joystick is capable of controlling the speed (up to 70% of maximum thruster output or MOT_THR_MAX = 70) and direction (forward, backward, left, or right) of the boat through propulsion
   - Watch a demonstration of the MANUAL mode in the clip below in Manual-Mode-Testing-Session-2-(11-7-26)-Clipped-Compressed.mp4
@@ -362,9 +375,11 @@ Once "Ready to Arm", find SWD switch located at top right of RC remote.
     
     - Better quality clip is Manual-Mode-Testing-Session-2-(11-7-26)-Clipped.mp4
     - Full MANUAL mode test can be found in Manual-Mode-Testing-Session-2-(11-7-26)-Compressed.mp4
+  
+  - The boat's location, positioning, and other metrics will be tracked in real-time on the map in Mission Planner
     
-### 14. Use AUTO mode
-  - Click PLAN tab at the top
+### 14. Plan a mission and use AUTO mode
+  - Click PLAN tab at the top of Mission Planner
   - Use GUI to add commands and set waypoint locations
     - Can add waypoints by right-clicking points on the map and choosing "Insert Wp"
   - Write to Pixhawk with the green "Write" button
@@ -381,10 +396,10 @@ Once "Ready to Arm", find SWD switch located at top right of RC remote.
     
     </div>
 
-  - Flip the SWC switch on the RC remote all the way down to activate the AUTO mode. The boat should immediately start following the commands in order. Watch Mission-Planner-vs-Live-Testing-Compressed.mp4 below to see the boat's path on the Mission Planner map compared side-by-side with live video of it
-    .
-    .
-    .
+  - Flip the SWC switch on the RC remote all the way down to activate the AUTO mode. The boat should immediately start following the commands in order. Watch Mission-Planner-vs-Live-Testing-Compressed.mp4 below to see the boat's path on the Mission Planner map compared side-by-side with live video
+    
+    https://github.com/user-attachments/assets/56028ee8-fd31-4d2a-92e0-4f5bdb3be2bb
+    
     - See Mission-Planner-vs-Live-Testing.mp4 for the same video but in better quality
 
 ### 15. Retrieve the boat for shutdown procedure
