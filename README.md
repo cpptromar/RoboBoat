@@ -381,7 +381,11 @@ Once "Ready to Arm", find SWD switch located at top right of RC remote.
     
     </div>
 
-  - Flip SWC all the way down to activate the AUTO mode. The boat should immediately start following the commands in order
+  - Flip the SWC switch on the RC remote all the way down to activate the AUTO mode. The boat should immediately start following the commands in order. Watch Mission-Planner-vs-Live-Testing-Compressed.mp4 below to see the boat's path on the Mission Planner map compared side-by-side with live video of it
+    .
+    .
+    .
+    - See Mission-Planner-vs-Live-Testing.mp4 for the same video but in better quality
 
 ### 15. Retrieve the boat for shutdown procedure
 When done, retrieve the boat back to land. Press the E-stop button, turn off the RC remote, click disconnect in Mission Planner, and unscrew the five wires to disconnect cybersystem from the battery.
