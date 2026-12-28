@@ -189,7 +189,7 @@ The cybersystem should already be attached to a plastic stand and stored in the 
 - The below collage shows an unfinished form of the boat, but the placement of the plastic enclosure upon the T-rails and the mounting of the thrusters to the back T-rail remained to the final form.
 
   <div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Boat-Structure-Collage.jpg" width="600" alt="Physical Boat Structure">
+  <img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Boat-Structure-Collage.jpg" width="500" alt="Physical Boat Structure">
   
   _Physical Boat Structure_
   
