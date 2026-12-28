@@ -191,7 +191,7 @@ The cybersystem should already be attached to a plastic stand and stored in the 
   <div align="center">
   <img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Physical-Boat-Structural-Collage.jpg" width="650" alt="Physical Boat Structure">
   
-  _Physical Boat Structure_
+  _Physical Boat Structure Collage_
   
   </div>
 
@@ -209,7 +209,16 @@ The cybersystem should already be attached to a plastic stand and stored in the 
 <div align="center">
 <img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Boat-Physical-Only.jpg" width="600" alt="Physical Boat without Cybersystem">
 
-_Physical Boat without Cybersystem (preliminary bouyancy test performed on boat with weights and retrieval rope)_
+_Physical Boat without Cybersystem_
+
+</div>
+
+Iterating from the above image, the final form of the boat is shown below. It has the cybersystem fully connected inside of the enclosure. To access a deeper water level, the thrusters are mounted to protrude below the hulls' bottoms which are lower than pictured in the collage above. The entire diameter of the thrusters are now able to be submerged in the water.
+
+<div align="center">
+<img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Completed-Boat.jpg" width="600" alt="Finished Boat">
+
+_Finished Test-Ready Boat_
 
 </div>
 
