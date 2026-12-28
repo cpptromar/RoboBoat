@@ -175,7 +175,7 @@ For safety, ensure the E-stop button is pushed down into the open circuit positi
 </div>
 
 ### 4. Construct the physical boat
-The cybersystem should already be attached to a plastic stand and stored in the plastic enclosure.
+The cybersystem should already be attached to its plastic stand and stored in the plastic enclosure. If the boat is not already assembled, follow these instructions:
 - Put the plastic enclosure onto the front and middle T-rails, center it between the two hulls, and bolt it down to the T-rails using the four brackets on the sides
   - Ensure that the arrows on both the Pixhawk and GPS module point toward the front of the boat
   - Battery should also be at the front of the boat
@@ -402,8 +402,23 @@ Once "Ready to Arm", find SWD switch located at top right of RC remote.
     
     - See Mission-Planner-vs-Live-Testing.mp4 for the same video but in better quality
 
+  - If anything goes wrong:
+    - SWD can be flipped up at any time to activate EMERGENCY MOTOR STOP and halt the thrusters
+    - SWC can be flipped up at any time to put the boat back into MANUAL mode and piloted back to safety with the RC remote
+
 ### 15. Retrieve the boat for shutdown procedure
-When done, retrieve the boat back to land. Press the E-stop button, turn off the RC remote, click disconnect in Mission Planner, and unscrew the five wires to disconnect cybersystem from the battery.
+From a fully charged, it's recommended that the testing session be limited to no more than 2 hours.
+
+When done with testing:
+- Retrieve the boat back to land
+- Press the E-stop button to cut off power to thrusters
+- Turn off the RC remote
+- Check the battery voltage level on Mission Planner
+  - On DATA tab > Quick tab, you can double click on one of the six the colored numbers to choose which measurements you want to display such as battery voltage
+    - It's wise to keep an eye on the voltage level during testing to ensure that the boat won't run out of power and end up stranded out in the water
+  - Should be greater than 11.4V or else the power is at risk of shutting off
+- Click disconnect in Mission Planner
+- Unscrew the five wires to disconnect cybersystem from the battery.
 
 ### 16. After all the trips are done, logs can be extracted to get quantifiable data and results about the testing. In the DATA tab and under the HUD, find the white tabs that say "Telemetry Logs" and "DataFlash Logs". Select the options to extract the logs for each
   - While telemetry logs can be found in your computer's local files, dataflash logs are stored on the Pixhawk's SD card.  Connect the Pixhawk to the computer through wired method before trying to extract datafalsh logs
