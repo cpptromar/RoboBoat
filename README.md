@@ -375,7 +375,7 @@ Once "Ready to Arm", find SWD switch located at top right of RC remote.
   - The waypoints we used have been saved to the text file in this repository called "2026-11-07 12-45-36 (Main).bin12wp.txt". It can be reused by clicking "Load File" in the PLAN tab and will load our mission.
   
     <div align="center">
-    <img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Loaded-Mission.png" width="300" alt="Mission Waypoints">
+    <img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Loaded-Mission.png" width="600" alt="Mission Waypoints">
     
     _Our Mission Waypoints_
     
