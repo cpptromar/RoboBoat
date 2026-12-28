@@ -174,16 +174,7 @@ For safety, ensure the E-stop button is pushed down into the open circuit positi
 
 </div>
 
-### 4. Connect the cybersystem components
-Except for the five wires (2 red and 3 black) meant to be connected to the battery (wait until the next two steps), ensure that all components are properly wired up according the cybersystem [diagram](#cybersystem-diagram) and [photo/schematic](#cybersystem-wiring). The detailed hardware documentation for each of the boat's systems can be accessed by clicking the "Learn more..." links above in the [Cybersystem section](#1-cybersystem) near each of the system subheadings, or from here:
-  - [Controls System](docs/Hardware/Controls-System/Controls-System.md)
-  - [Propulsion System](docs/Hardware/Propulsion-System/Propulsion-System.md)
-  - [Power System](docs/Hardware/Power-System/Power-System.md)
-  - [Ground Control Station](docs/Hardware/Ground-Control-Station/Ground-Control-Station.md)
-
-All of the parts should be in their places already, but it's good to make sure.
-
-### 5. Construct the physical boat
+### 4. Construct the physical boat
 The cybersystem should already be attached to a plastic stand and stored in the plastic enclosure. Put the plastic enclosure onto the front and middle T-rails, center it between the two hulls, and bolt it down to the T-rails using the four brackets on the sides. Ensure that the arrows on both the Pixhawk and GPS module point toward the front of the boat. The battery should also be at the front of the boat. It's recommended to use a table and have the back T-rail hang over the edge because the thrusters protrude out of the bottom and prevents the hulls from laying flat. Bolt the thrusters onto the bottom of the back T-rail with the red propellers pointing back and underneath the bottom corners of the plastic enclosure. Keep the plastic enclosure's lid open for now to access the cybersystem components inside. Use the photos of the boat in this repository as guidance.
 
 - The below collage shows an unfinished form of the boat, but the placement of the plastic enclosure upon the T-rails and the mounting of the thrusters to the back T-rail remained to the final form.
@@ -205,22 +196,31 @@ The cybersystem should already be attached to a plastic stand and stored in the 
   </div>
 
 - The below image show a preliminary buoyancy test of the physical system. The cybersystem was removed for security, and replaced with weights for simulating its mass. The enclosure was bolted with brackets onto the front and middle T-rails which were spread to accommodate the enclosure's length. The boat was pushed out into the water to check for floating capability and retrieved by means of pulling a rope tied to the back T-rail.
+  
+  <div align="center">
+  <img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Boat-Physical-Only.jpg" width="600" alt="Physical Boat without Cybersystem">
+  
+  _Physical Boat without Cybersystem_
+  
+  </div>
+  
+- Iterating from the above image, the final form of the boat is shown below. It has the cybersystem placed inside of the enclosure. To access a deeper water level, the thrusters are mounted to protrude below the hulls' bottoms which are lower than pictured in the collage above. The entire diameter of the thrusters are now able to be submerged in the water, but WAIT! Don't put the boat into water yet!
+  
+  <div align="center">
+  <img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Completed-Boat.jpg" width="600" alt="Finished Boat">
+  
+  _Finished Test-Ready Boat_
+  
+  </div>
 
-<div align="center">
-<img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Boat-Physical-Only.jpg" width="600" alt="Physical Boat without Cybersystem">
+### 5. Connect the cybersystem components
+Except for the five wires (2 red and 3 black) meant to be connected to the battery (wait until the next step), ensure that all components are properly wired up according the cybersystem [diagram](#cybersystem-diagram) and [photo/schematic](#cybersystem-wiring). The detailed hardware documentation for each of the boat's systems can be accessed by clicking the "Learn more..." links above in the [Cybersystem section](#1-cybersystem) near each of the system subheadings, or from here:
+  - [Controls System](docs/Hardware/Controls-System/Controls-System.md)
+  - [Propulsion System](docs/Hardware/Propulsion-System/Propulsion-System.md)
+  - [Power System](docs/Hardware/Power-System/Power-System.md)
+  - [Ground Control Station](docs/Hardware/Ground-Control-Station/Ground-Control-Station.md)
 
-_Physical Boat without Cybersystem_
-
-</div>
-
-Iterating from the above image, the final form of the boat is shown below. It has the cybersystem fully connected inside of the enclosure. To access a deeper water level, the thrusters are mounted to protrude below the hulls' bottoms which are lower than pictured in the collage above. The entire diameter of the thrusters are now able to be submerged in the water.
-
-<div align="center">
-<img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Completed-Boat.jpg" width="600" alt="Finished Boat">
-
-_Finished Test-Ready Boat_
-
-</div>
+All of the parts should already be in their proper places and inside the plastic enclosure, but it's good to make sure.
 
 ### 6. Connect cybersystem to battery
 Provide power from the battery to the whole cybersystem by screwing in the five loose cables from the previous step to the battery's terminals. Physically, the positive terminal has two connections and the negative terminal has three connections.
@@ -307,8 +307,8 @@ Look at the HUD screen in the top left side of Mission Planner. It should look l
   </tr>
 </table>
 
-### 11. Prepare and position the physical boat
-Close the lid of the plastic enclosure and seal the latches for protection against water. Place boat into the body of water (must be freshwater!) to be used for testing. It should be close to enough to land for manual retrieval, but in deep enough water for it to float without the thrusters scraping the bottom. The GPS coordinates of this location will be considered the HOME location for the boat.
+### 11. Prepare the boat for water and position it
+Close the lid of the plastic enclosure and seal the latches for protection against water. Place boat into the body of water (must be freshwater!) to be used for testing. It should be close to enough to land for manual retrieval, but in deep enough water for it to float without scraping the bottom on the ground. The GPS coordinates of this location will be considered the HOME location for the boat.
 
 <div align="center">
 <img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Boat-Placement.jpg" width="400" alt="Boat Placement">
