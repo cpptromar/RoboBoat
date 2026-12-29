@@ -111,7 +111,7 @@ _Safety Switch Plugged In_
 
 The safety switch has two modes which are visually indicated by the light pattern of its red LED button. If the light is solid, the servos are enabled to provide output. If the light is flashing, the servos are disabled from providing output.
 
-<table>
+<table align="center">
   <tr>
     <td align="center"><img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Safety-Switch-Off.jpg" width="90%" alt="Safety Switch Off"></td>
     <td align="center"><img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Safety-Switch-LED.jpg" width="65%" alt="Safety Switch LED"></td>
@@ -142,7 +142,7 @@ _Radio Telemetry Kit Modules and Antennas (Ground on top, Air on bottom)_
 
 </div>
 
-<table>
+<table align="center">
   <tr>
     <td align="center"><img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/telemetry-kit.png" width="100%" alt="Telemetry Kit Parts"></td>
     <td align="center"><img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/telemetry-kit2.jpg" width="90%" alt="Telemetry Modules with Antennas (Air on left, Ground on right)"></td>
@@ -182,7 +182,7 @@ _RC Receiver Closeup_
 
 </div>
 
-<table>
+<table align="center">
   <tr>
     <td align="center"><img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/RC-Receiver-Side.jpg" width="500" alt="RC Receiver Side"></td>
     <td align="center"><img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/rc-receiver-pins.png" width="100%" alt="RC Receiver Pinout"></td>

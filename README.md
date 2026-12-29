@@ -91,7 +91,7 @@ _Dual Hulls and Enclosure (Middle T-Rail Added later)_
 
 </div>
 
-<table>
+<table align="center">
   <tr>
     <td align="center"><img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/3d-Bracket-A.png" width="500" alt="Mounting Bracket (Side A)"></td>
     <td align="center"><img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/3d-Bracket-B.png" width="400" alt="Mounting Bracket (Side B)"></td>
@@ -146,7 +146,7 @@ _Mission Planner_
       - Automatically connect wirelessly to its paired counterpart that is already connected to the Pixhawk
       - Used during field testing for the boat
 
-<table>
+<table align="center">
   <tr>
     <td align="center"><img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/USB-to-Micro-USB-Cable.jpg" width="700" alt="Micro-USB Cable"></td>
     <td align="center"><img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/telemetry-kit2-ground-module.jpg" width="400" alt="Telemetry Kit Parts (Air on left, Ground on right)"></td>
@@ -326,7 +326,7 @@ _Mission Planner (Ready for Wired Connection)_
   - First, ensure all switches at the top are at their topmost positions and the left joystick is in the down position
   - Switch the bottom right POWER switch up into ON mode
 
-<table>
+<table align="center">
   <tr>
     <td align="center"><img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/RC-Remote.jpg" width="425" alt="RC Remote Off"></td>
     <td align="center"><img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/RC-Remote-On.jpg" width="400" alt="RC Remote On"></td>
@@ -370,7 +370,7 @@ _Boat Placed and Floating Near Shore_
 ### 13. Prepare Pixhawk for Arming
 Look at the HUD screen in the top left side of Mission Planner. It should look like a simulation of sky and grass with DISARMED in red text on it.  If the lower right corner of the HUD says "Not Ready to Arm", click that text to see what issues need to be fixed and fix them.
 
-<table>
+<table align="center">
   <tr>
     <td align="center"><img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Preflight-Checks.png" width="400" alt="Not Ready to Arm"></td>
     <td align="center"><img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Ready-to-Arm.png" width="400" alt="Ready to Arm"></td>

@@ -16,7 +16,7 @@ _Radio Telemetry Kit Modules and Antennas (Ground on top, Air on bottom)_
 
 </div>
 
-<table>
+<table align="center">
   <tr>
     <td align="center"><img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/telemetry-kit.png" width="100%" alt="Telemetry Kit Parts"></td>
     <td align="center"><img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/telemetry-kit2.jpg" width="90%" alt="Safety Switch LED"></td>
@@ -34,7 +34,7 @@ When using this telemetry kit to wirelessly connect the Pixhawk to Mission Plann
 ## Flysky FS-i6X RC Transmitter/Remote
 The Flysky FS-i6X RC remote is paired with the Flysky FS-iA6B RC Receiver. Its user manual can be found [here](https://github.com/cpptromar/RoboBoat/blob/main/docs/manuals/FS-i6X%2BUser%2Bmanual%2B20160817.pdf), and quick start guide is [here](https://github.com/cpptromar/RoboBoat/blob/main/docs/manuals/FS-i6X-Quick%2BStart%2B20171202.pdf). There is also a collection of manuals that can be found [here](https://github.com/flysky-rc/FLYSKY-ProductInformationDownload/tree/master/Transmitter/FS-i6X). The RC remote sends signals to the RC receiver to change the Pixhawk's operation mode, set the boat to ARM or Emergency Motor Stop, and to control the speed/direction of the boat's propulsion. It was also used to set up the RC receiver to have failsafes to automatically put the Pixhawk into HOLD mode and stop the thrusters if its constant connection between them is interrupted. To turn on the RC remote, all of the switches have to be in the up position and the left joystick must be down. Then, flip up the POWER switch on the bottom right.
 
-<table>
+<table align="center">
   <tr>
     <td align="center"><img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/RC-Remote.jpg" width="425" alt="RC Remote Off"></td>
     <td align="center"><img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/RC-Remote-On.jpg" width="400" alt="RC Remote On"></td>

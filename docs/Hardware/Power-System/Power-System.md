@@ -91,7 +91,7 @@ _15A Fuse_
 
 </div>
 
-<table>
+<table align="center">
   <tr>
     <td align="center"><img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Fuse-Holder1.jpg" width="300" alt="Waterproof Inline Fuse Holder"></td>
     <td align="center"><img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Fuse-Holder2.jpg" width="300" alt="Included Assortment of Fuses"></td>
@@ -141,7 +141,7 @@ _Fuse Block with Negative Bus and Cables_
 
   - It is connected by its red and black input wires to the negative bus on the fuse block. Its yellow and black output wires are currently unused.
 
-<table>
+<table align="center">
   <tr>
     <td align="center"><img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Buck-Converter-Back.jpg" width="400" alt="Buck Converter (Back)"></td>
     <td align="center"><img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Buck-Converter-to-Negative-Bus.jpg" width="400" alt="Buck Converter Connected"></td>
@@ -166,7 +166,7 @@ _Fuse Block with Negative Bus and Cables_
 
   - Its male XT60 plug connects to the negative bus's female XT60 plug and receives power from the battery through there. The power module converts that 12V input into 5.2V, and outputs lower power from its PWR1 port to the Pixhawk's POWER port through a 6-pin JST GH to 6-pin Molex Picoblade connector.
 
-  <table>
+  <table align="center">
     <tr>
       <td align="center"><img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Power-Module-to-Negative-Bus.jpg" width="400" alt="Power Module Connected to Negative Bus"></td>
       <td align="center"><img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Power-Module-to-Pixhawk.jpg" width="400" alt="Power Module Connected to Pixhawk"></td>
@@ -234,7 +234,7 @@ _2A Fuse_
 
 </div>
 
-<table>
+<table align="center">
   <tr>
     <td align="center"><img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Fuse-Holder1.jpg" width="300" alt="Waterproof Inline Fuse Holder"></td>
     <td align="center"><img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Fuse-Holder2.jpg" width="300" alt="Included Assortment of Fuses"></td>
@@ -250,15 +250,15 @@ _2A Fuse_
 - ### Emergency Stop (E-stop) button
   - The emergency stop (E-stop) button is required as a safety measure and can be pressed at any time to disconnect the thrusters from power.
 
-  <table>
-  <tr>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/E-Stop-Top.jpg" width="300" alt="E-Stop Button Top View"></td>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/E-Stop-Side-View.jpg" width="350" alt="E-Stop Button Side View"></td>
-  </tr>
-  <tr>
-    <td align="center">E-Stop Button Top View</td>
-    <td align="center">E-Stop Button Side View</td>
-  </tr>
+  <table align="center">
+    <tr>
+      <td align="center"><img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/E-Stop-Top.jpg" width="300" alt="E-Stop Button Top View"></td>
+      <td align="center"><img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/E-Stop-Side-View.jpg" width="350" alt="E-Stop Button Side View"></td>
+    </tr>
+    <tr>
+      <td align="center">E-Stop Button Top View</td>
+      <td align="center">E-Stop Button Side View</td>
+    </tr>
   </table>
   
   - The E-stop's black wire is connected to the battery's negative terminal, and its red wire is connected to the solenoid's small coil/excitation stud opposite the 50A fuse connection.
