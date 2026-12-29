@@ -289,11 +289,13 @@ _Mission Planner (Ready for Wired Connection)_
 
 ### 9. Check the battery's voltage level
 - Check the battery voltage level on Mission Planner
+  - This value can be seen in the bottom left corner of the HUD on the DATA tab
   - On DATA tab > Quick tab (under HUD), you can double click on one of the six colored numbers to choose which measurements you want to keep on display such as battery voltage. Watch Monitor-Battery-Voltage.mp4 to see how to set this up below:
     
     https://github.com/user-attachments/assets/b7f221bb-cb31-4e83-ae33-77af9732e679
     
     - It's wise to keep an eye on the voltage level to ensure that the boat won't run out of power and end up stranded out in the water
+    - It's also possible to set the Quick tab to show other values
 - If equal to or less than 11.4V, the power is at risk of shutting off suddenly
 - IF LESS THAN 12V, it's recommended to charge to full before running any tests. Allocate a maximum of six hours of supervised charging and use the [ExpertPower 12.8V LiFePO Smart Charger](https://www.amazon.com/ExpertPower-Charger-Lithium-Rechargeable-Batteries/dp/B082LV7RKL/)
   
