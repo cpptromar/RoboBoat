@@ -287,7 +287,42 @@ _Mission Planner (Ready for Wired Connection)_
 
 </div>
 
-### 9. Turn on the RC remote
+### 9. Check the battery's voltage level
+- Check the battery voltage level on Mission Planner
+  - On DATA tab > Quick tab (under HUD), you can double click on one of the six colored numbers to choose which measurements you want to keep on display such as battery voltage
+
+    <div align="center">
+    <img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Monitor-Battery-Voltage.gif" width="600" alt="Battery Voltage Level">
+    
+    _Battery Voltage Level_
+    
+    </div>
+
+    - It's wise to keep an eye on the voltage level to ensure that the boat won't run out of power and end up stranded out in the water
+- If equal to or less than 11.4V, the power is at risk of shutting off suddenly
+- IF LESS THAN 12V, it's recommended to charge to full before running any tests. Allocate a maximum of six hours of supervised charging and use the [ExpertPower 12.8V LiFePO Smart Charger](https://www.amazon.com/ExpertPower-Charger-Lithium-Rechargeable-Batteries/dp/B082LV7RKL/)
+  
+  <div align="center">
+  <img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Battery-Charger.jpg" width="600" alt="Battery Charger">
+  
+  _Battery Charger_
+  
+  </div>
+  
+  - Download the PDF instructions from [here](https://github.com/cpptromar/RoboBoat/blob/main/docs/manuals/ExpertPower-12.8V-LiFePO-Battery-Charger-Manual.pdf) or follow them here:
+    1. DISCONNECT THE PIXHAWK FROM MISSION PLANNER AND REMOVE ALL CYBERSYSTEM WIRES FROM BATTERY
+    2. Ensure that the charger's alligator clips aren't touching each other or anything else
+    3. Plug in the charger to power outlet and observe that the LED indicator is green
+    4. Connect the black wire's alligator clip to the battery's negative terminal
+    5. Connect the red wire's alligator clip to the battery's positive terminal
+    6. Observe that the LED indicator has turned red
+    7. Do not leave the battery charging unattended. Be aware that it can take up to six hours to fully charge so disconnect the charger if you need a break.
+    8. Wait until the LED indicator turns green.
+    9. Promptly, disconnect in backwards connection order (red wire, black wire, power outlet)
+       - If you don't disconnect soon, the charger will enter a cycle of green light, discharge, red light, charge, and repeat.
+    10. Go back to redo [step 6](#6-connect-cybersystem-to-battery) (connect cybersystem to battery) through step 9 and continue "Getting Started" guide on to step 10
+
+### 10. Turn on the RC remote
   - First, ensure all switches at the top are at their topmost positions and the left joystick is in the down position
   - Switch the bottom right POWER switch up into ON mode
 
@@ -302,7 +337,7 @@ _Mission Planner (Ready for Wired Connection)_
   </tr>
 </table>
 
-### 10. Prepare the boat for water and position it
+### 12. Prepare the boat for water and position it
 - Close the lid of the plastic enclosure and seal the latches for protection against water
 - Place boat into the body of water (must be freshwater!) to be used for testing
   - It should be close to enough to land for manual retrieval, but in deep enough water for it to float without scraping the bottom on the ground
@@ -332,7 +367,7 @@ _Boat Placed and Floating Near Shore_
   
   </div>
 
-### 11. Prepare Pixhawk for Arming
+### 13. Prepare Pixhawk for Arming
 Look at the HUD screen in the top left side of Mission Planner. It should look like a simulation of sky and grass with DISARMED in red text on it.  If the lower right corner of the HUD says "Not Ready to Arm", click that text to see what issues need to be fixed and fix them.
 
 <table>
@@ -346,7 +381,7 @@ Look at the HUD screen in the top left side of Mission Planner. It should look l
   </tr>
 </table>
 
-### 12. Arm the Pixhawk
+### 14. Arm the Pixhawk
 Once "Ready to Arm", find SWD switch located at top right of RC remote.
   - Flip SWD switch down to switch the Pixhawk from DISARMED to ARMED
   - SWD can be flipped back up at any time to set EMERGENCY MOTOR STOP. In this state, the Pixhawk can't send signals to the ESCs and the thrusters are effectively disabled despite signals being sent from the RC remote. They will stay disabled until SWD is flipped back down to ARM.
@@ -366,7 +401,7 @@ Once "Ready to Arm", find SWD switch located at top right of RC remote.
   - Wherever the Pixhawk is initially armed, it will set its current location (as detected by GPS) as the HOME location
       - If indoors or poor connection to satellites, the GPS will not work
 
-### 13. Use RC remote to manually control the boat's propulsion
+### 15. Use RC remote to manually control the boat's propulsion
   - Boat is now in MANUAL mode
   - RC remote's right joystick is capable of controlling the speed (up to 70% of maximum thruster output or MOT_THR_MAX = 70) and direction (forward, backward, left, or right) of the boat through propulsion
   - Watch a demonstration of the MANUAL mode in the clip below in Manual-Mode-Testing-Session-2-(11-7-26)-Clipped-Compressed.mp4
@@ -378,7 +413,7 @@ Once "Ready to Arm", find SWD switch located at top right of RC remote.
   
   - The boat's location, positioning, and other metrics will be tracked in real-time on the map in Mission Planner
     
-### 14. Plan a mission and use AUTO mode
+### 16. Plan a mission and use AUTO mode
   - Click PLAN tab at the top of Mission Planner
   - Use GUI to add commands and set waypoint locations
     - Can add waypoints by right-clicking points on the map and choosing "Insert Wp"
@@ -406,7 +441,7 @@ Once "Ready to Arm", find SWD switch located at top right of RC remote.
     - SWD can be flipped up at any time to activate EMERGENCY MOTOR STOP and halt the thrusters
     - SWC can be flipped up at any time to put the boat back into MANUAL mode and piloted back to safety with the RC remote
 
-### 15. Retrieve the boat for shutdown procedure
+### 17. Retrieve the boat for shutdown procedure
 From a fully charged, it's recommended that the testing session be limited to no more than 2 hours.
 
 When done with testing:
@@ -414,18 +449,16 @@ When done with testing:
 - Press the E-stop button to cut off power to thrusters
 - Turn off the RC remote
 - Check the battery voltage level on Mission Planner
-  - On DATA tab > Quick tab, you can double click on one of the six the colored numbers to choose which measurements you want to display such as battery voltage
-    - It's wise to keep an eye on the voltage level during testing to ensure that the boat won't run out of power and end up stranded out in the water
-  - Should be greater than 11.4V or else the power is at risk of shutting off
 - Click disconnect in Mission Planner
-- Unscrew the five wires to disconnect cybersystem from the battery.
+- Unscrew all of the five wires to fully disconnect the cybersystem from the battery
+- If necessary, follow the battery charging instructions from [step 9](#9-check-the-batterys-voltage-level)
 
-### 16. After all the trips are done, logs can be extracted to get quantifiable data and results about the testing. In the DATA tab and under the HUD, find the white tabs that say "Telemetry Logs" and "DataFlash Logs". Select the options to extract the logs for each
+### 18. After all the trips are done, logs can be extracted to get quantifiable data and results about the testing. In the DATA tab and under the HUD, find the white tabs that say "Telemetry Logs" and "DataFlash Logs". Select the options to extract the logs for each
   - While telemetry logs can be found in your computer's local files, dataflash logs are stored on the Pixhawk's SD card.  Connect the Pixhawk to the computer through wired method before trying to extract datafalsh logs
 
-### 17. The set parameters as of November 10, 2026, have been saved as a .param file. It is available for download in this repository.
+### 19. The set parameters as of November 10, 2026, have been saved as a .param file. It is available for download in this repository.
 
-### 18. If you want to make any configuation changes, check official [ArduPilot](https://ardupilot.org/rover/) and [Mission Planner](https://ardupilot.org/planner/index.html) documentation for help. Since ArduPilot/Mission Planner are both popular and open-source, it's also easy and possible to search elsewhere online for how and which parameters should be changed.
+### 20. If you want to make any configuation changes, check official [ArduPilot](https://ardupilot.org/rover/) and [Mission Planner](https://ardupilot.org/planner/index.html) documentation for help. Since ArduPilot/Mission Planner are both popular and open-source, it's also easy and possible to search elsewhere online for how and which parameters should be changed.
 
 ## Contribution
 
