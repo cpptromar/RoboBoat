@@ -54,7 +54,7 @@ _Battery with Connections_
 Refer to the cybersystem diagram and schematic for guidance:
 
 <div align="center">
-<img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/RoboBoat-Cybersystem-Diagram.png" width="600" alt="Cybersystem Wiring Schematic">
+<img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/RoboBoat-Cybersystem-Diagram.png" alt="Cybersystem Wiring Schematic">
 
 _Cybersystem Diagram_
 
