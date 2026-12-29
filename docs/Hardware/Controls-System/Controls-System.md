@@ -39,9 +39,9 @@ _Pixhawk SD Card Slot_
 The left side of the Pixhawk has the micro-USB port. The Pixhawk comes with a white micro-USB to USB cable that enables wired connection to a computer. When connected to a computer, the Pixhawk receives power and can exchange data with the computer.
 
 <div align="center">
-<img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Pixhawk-Left.jpg" width="400" alt="Pixhawk Pins">
+<img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Pixhawk-Left.jpg" width="400" alt="Pixhawk Micro-USB Port">
 
-_Pixhawk SD Card Slot_
+_Pixhawk Micro-USB Port_
 
 </div>
 
@@ -145,11 +145,11 @@ _Radio Telemetry Kit Modules and Antennas (Ground on top, Air on bottom)_
 <table>
   <tr>
     <td align="center"><img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/telemetry-kit.png" width="100%" alt="Telemetry Kit Parts"></td>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/telemetry-kit2.jpg" width="90%" alt="Telemetry Kit Parts (Ground on right, Air on left)"></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/telemetry-kit2.jpg" width="90%" alt="Telemetry Modules with Antennas (Air on left, Ground on right)"></td>
   </tr>
   <tr>
     <td align="center">Telemetry Kit Parts (Air on left, Ground on right)</td>
-    <td align="center">Telemetry Kit Parts (Ground on right, Air on left)</td>
+    <td align="center">Telemetry Modules with Antennas (Air on left, Ground on right)</td>
   </tr>
 </table>
 
@@ -176,7 +176,7 @@ _RC Receiver_
 </div>
 
 <div align="center">
-<img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/RC-Receiver-Main.jpg" width="400" alt="RC Receiver">
+<img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/RC-Receiver-Main.jpg" width="400" alt="RC Receiver Closeup">
 
 _RC Receiver Closeup_
 
@@ -212,7 +212,7 @@ _RC Receiver Pinout_
 Using female-to-female jumper wires, the RC receiver i-BUS SERVO pins are connected to the Pixhawk RC receiver input pins: ground to ground, positive to positive, and signal to signal.
 
 <div align="center">
-<img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/RC-Receiver-to-Pixhawk.jpg" width="100%" alt="RC Receiver Pinout">
+<img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/RC-Receiver-to-Pixhawk.jpg" width="100%" alt="RC Receiver Connected to Pixhawk">
 
 _RC Receiver Connected to Pixhawk_
 
