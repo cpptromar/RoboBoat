@@ -45,7 +45,7 @@ At the negative terminal:
 - Black wire from the E-stop button
 
 <div align="center">
-<img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Battery-Connections.jpg" width="400" alt="Battery with Connections">
+<img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Battery-Connections.jpg" width="600" alt="Battery with Connections">
 
 _Battery with Connections_
 
@@ -61,7 +61,7 @@ _Cybersystem Diagram_
 </div>
 
 <div align="center">
-<img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/RoboBoat-Cybersystem-Schematic.png" width="600" alt="Cybersystem Wiring Schematic">
+<img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/RoboBoat-Cybersystem-Schematic.png" width="800" alt="Cybersystem Wiring Schematic">
 
 _Cybersystem Wiring Schematic_
 
@@ -73,7 +73,7 @@ _Cybersystem Wiring Schematic_
 The low power system supplies power from the battery to  the controls system through a negative bus, buck converter, 15A fuse, and power module. It begins powering the controls system with the Pixhawk and then, the Pixhawk distributes the power to the GPS/compass, RC receiver, radio telemetry kit, and safety switch.
 
 <div align="center">
-<img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Low-Power-Portion.png" width="300" alt="Low Power System">
+<img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Low-Power-Portion.png" width="500" alt="Low Power System">
 
 _Low Power System_
 
@@ -108,14 +108,14 @@ _15A Fuse_
   - The fuse block with negative bus receives power from the battery, passes it through fuses and a buck converter, and provides it to the power module.
 
 <div align="center">
-<img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Negative-Bus-Closeup.jpg" width="300" alt="Fuse Block with Negative Bus">
+<img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Negative-Bus-Closeup.jpg" width="400" alt="Fuse Block with Negative Bus">
 
 _Fuse Block with Negative Bus_
 
 </div>
 
 <div align="center">
-<img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Negative-Bus.jpg" width="500" alt="Fuse Block with Negative Bus and Cables">
+<img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Negative-Bus.jpg" width="600" alt="Fuse Block with Negative Bus and Cables">
 
 _Fuse Block with Negative Bus and Cables_
 
@@ -209,7 +209,7 @@ _High Power System_
   </div>
 
   <div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Higher-Power-System.jpg" width="400" alt="Higher Power System">
+  <img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Higher-Power-System-Small.jpg" width="400" alt="Higher Power System">
   
   _Higher Power System (Early version before rewiring ESC. At the bottom, loose black wire has since been moved and loose red wire has been replaced)_
   
@@ -294,6 +294,7 @@ _2A Fuse_
     5. Right ground stud
     6. E-stop button
     7. Battery's negative terminal
+    
     - The solenoid's internal coil creates a magnetic field that closes the circuit between the battery and motor studs which allows power to flow from battery to the propulsion system.
 
   - When the E-stop button's circuit is open, the solenoid's excitation and ground studs have no connections to ground. The solenoid is inert and has no power flowing through it.
