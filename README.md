@@ -183,42 +183,43 @@ The cybersystem should already be attached to its plastic stand and stored in th
 - Bolt the thrusters onto the bottom of the back T-rail with the red propellers pointing back and with the mounting parallel to the bottom corners of the plastic enclosure
   - It's recommended to place the hulls on a table with the back T-rail hanging over the edge because the thrusters protrude out of the bottom and prevents the hulls from laying flat
   
-- Keep the plastic enclosure's lid open for now to allow access the cybersystem components inside. Use the photos of the boat in this repository as guidance.
-- The below collage shows an unfinished form of the boat, but the placement of the plastic enclosure upon the T-rails and the mounting of the thrusters to the back T-rail remained to the final form.
+- Keep the plastic enclosure's lid open for now to allow access the cybersystem components inside. Don't put it into the water yet!
+- Use all photos of the boat in this repository as guidance especially the ones below which show the progression of the physical boat design:
+  - The below collage shows an unfinished form of the boat, but the placement of the plastic enclosure upon the T-rails and the mounting of the thrusters to the back T-rail remained into the final form.
+  
+    <div align="center">
+    <img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Physical-Boat-Structural-Collage.jpg" width="650" alt="Physical Boat Structure">
+    
+    _Physical Boat Structure Collage_
+    
+    </div>
+  
+  - The below image shows the later addition of a third T-rail between the two from earlier. The plastic enclosure is meant to be bolted on the front and middle T-rails while the back is used for mounting the thrusters.
+  
+    <div align="center">
+    <img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Hull-Three-T-Rails.jpg" width="600" alt="Hulls with Three T-Rails">
+    
+    _Hulls with Three T-Rails (final form of boat had middle T-Rail added)_
+    
+    </div>
 
-  <div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Physical-Boat-Structural-Collage.jpg" width="650" alt="Physical Boat Structure">
-  
-  _Physical Boat Structure Collage_
-  
-  </div>
-
-- The below image shows the later addition of a third T-rail between the two from earlier. The plastic enclosure is meant to be bolted on the front and middle T-rails while the back is used for mounting the thrusters.
-
-  <div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Hull-Three-T-Rails.jpg" width="600" alt="Hulls with Three T-Rails">
-  
-  _Hulls with Three T-Rails (final form of boat had middle T-Rail added)_
-  
-  </div>
-
-- The below image show a preliminary buoyancy test of the physical system. The cybersystem was removed for security, and replaced with weights for simulating its mass. The enclosure was bolted with brackets onto the front and middle T-rails which were spread to accommodate the enclosure's length. The boat was pushed out into the water to check for floating capability and retrieved by means of pulling a rope tied to the back T-rail.
-  
-  <div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Boat-Physical-Only.jpg" width="600" alt="Physical Boat without Cybersystem">
-  
-  _Physical Boat without Cybersystem_
-  
-  </div>
-  
-- Iterating from the above image, the final form of the boat is shown below. It has the cybersystem placed inside of the enclosure. To access a deeper water level, the thrusters are mounted to protrude below the hulls' bottoms which are lower than pictured in the collage above. The entire diameter of the thrusters are now able to be submerged in the water, but WAIT! Don't put the boat into water yet!
-  
-  <div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Completed-Boat.jpg" width="600" alt="Finished Boat">
-  
-  _Finished Test-Ready Boat_
-  
-  </div>
+  - The below image show a preliminary buoyancy test of the physical system. The cybersystem was removed for security, and replaced with weights for simulating its mass. The enclosure was bolted with brackets onto the front and middle T-rails which were spread to accommodate the enclosure's length. The boat was pushed out into the water to check for floating capability and retrieved by means of pulling a rope tied to the back T-rail.
+    
+    <div align="center">
+    <img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Boat-Physical-Only.jpg" width="600" alt="Physical Boat without Cybersystem">
+    
+    _Physical Boat without Cybersystem_
+    
+    </div>
+    
+  - Iterating from the above image, the final form of the boat is shown below. It has the cybersystem placed inside of the enclosure. To access a deeper water level, the thrusters are mounted to protrude below the hulls' bottoms which are lower than pictured in the collage above. The entire diameter of the thrusters are now able to be fully submerged in the water.
+    
+    <div align="center">
+    <img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Completed-Boat.jpg" width="600" alt="Finished Boat">
+    
+    _Finished Test-Ready Boat Floating by Shore_
+    
+    </div>
 
 ### 5. Connect the cybersystem components
 Except for the five wires (2 red and 3 black) meant to be connected to the battery (wait until the next step), ensure that all components are properly wired up according the cybersystem [diagram](#cybersystem-diagram) and [photo/schematic](#cybersystem-wiring). The detailed hardware documentation for each of the boat's systems can be accessed by clicking the "Learn more..." links above in the [Cybersystem section](#1-cybersystem) near each of the system subheadings, or from here:
@@ -250,7 +251,7 @@ At the negative terminal:
 
 Refer to the cybersystem [diagram](#cybersystem-diagram) if it is unclear which wires are meant to be connected to the battery.
 
-Once the wires are connected, twist the E-stop button clockwise to release the spring and close the circuit that provides power from the battery to the propulsion system
+Once the wires are connected, twist the E-stop button clockwise to release its internal spring and to close the circuit that provides power from the battery to the propulsion system
   - Thusters should make a 3-beep sound pattern which signals that they are receiving proper power (Listen to Power-to-Thrusters-Audio.mp4 below)
       
       https://github.com/user-attachments/assets/f31e8861-a642-4b84-b059-b617c621e6ba
@@ -288,8 +289,8 @@ _Mission Planner (Ready for Wired Connection)_
 </div>
 
 ### 9. Check the battery's voltage level
-- Check the battery voltage level on Mission Planner
-  - This value can be seen in the bottom left corner of the HUD on the DATA tab
+Check the battery voltage level on Mission Planner
+- This value can be seen in the bottom left corner of the HUD on the DATA tab
   - On DATA tab > Quick tab (under HUD), you can double click on one of the six colored numbers to choose which measurements you want to keep on display such as battery voltage. Watch Monitor-Battery-Voltage.mp4 to see how to set this up below:
     
     https://github.com/user-attachments/assets/b7f221bb-cb31-4e83-ae33-77af9732e679
@@ -297,7 +298,7 @@ _Mission Planner (Ready for Wired Connection)_
     - It's wise to keep an eye on the voltage level to ensure that the boat won't run out of power and end up stranded out in the water
     - It's also possible to set the Quick tab to show other values
 - If equal to or less than 11.4V, the power is at risk of shutting off suddenly
-- IF LESS THAN 12V, it's recommended to charge to full before running any tests. Allocate a maximum of six hours of supervised charging and use the [ExpertPower 12.8V LiFePO Smart Charger](https://www.amazon.com/ExpertPower-Charger-Lithium-Rechargeable-Batteries/dp/B082LV7RKL/)
+- IF LESS THAN 12V, it's recommended to charge to full before running any tests. Allocate a maximum of six hours of supervised charging and use the ExpertPower 12.8V LiFePO Smart Charger ([Store link](https://www.amazon.com/ExpertPower-Charger-Lithium-Rechargeable-Batteries/dp/B082LV7RKL/))
   
   <div align="center">
   <img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Battery-Charger.jpg" width="600" alt="Battery Charger">
