@@ -36,7 +36,7 @@ The RoboBoat's hardware can be categorized into these systems:
     - Counterclockwise thruster on left side
     - Clockwise thruster on right side
 
-  - Above parts (two ESCs, two thrusters) were included in a purchased APISQUEEN thrusters kit ([Store link](https://www.underwaterthruster.com/products/apisqueen-12v-16v-2kg-thrust-u01-tow-set-brushless-underwater-thruster-propeller-with-bi-directional-control-esc-for-rov-boat))
+  - Above parts (two ESCs, two thrusters) were included in a purchased APISQUEEN thrusters kit ([Store link](https://www.underwaterthruster.com/products/apisqueen-12v-16v-2kg-thrust-u01-tow-set-brushless-underwater-thruster-propeller-with-bi-directional-control-esc-for-rov-boat?variant=45483177017572))
 
 - #### Power System ([Learn more...](docs/Hardware/Power-System/Power-System.md))
   - [HAYAEnergy 12.8V 30Ah LiFePO4 Battery](docs/Hardware/Power-System/Power-System.md#hayaenergy-128v-30ah-lifepo4-battery) ([Store link](https://www.amazon.com/LiFePO4-Battery-batteries-Off-Grid-Applications/dp/B09HKRC89D/))

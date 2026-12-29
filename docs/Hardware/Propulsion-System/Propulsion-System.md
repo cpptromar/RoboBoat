@@ -5,7 +5,7 @@ This is documentation for the propulsion system which includes:
   - Counterclockwise thruster on left side
   - Clockwise thruster on right side
 
-APISQUEEN thrusters kit was purchased [here](https://www.underwaterthruster.com/products/apisqueen-12v-16v-2kg-thrust-u01-tow-set-brushless-underwater-thruster-propeller-with-bi-directional-control-esc-for-rov-boat). Kit includes:
+APISQUEEN thrusters kit was purchased [here](https://www.underwaterthruster.com/products/apisqueen-12v-16v-2kg-thrust-u01-tow-set-brushless-underwater-thruster-propeller-with-bi-directional-control-esc-for-rov-boat?variant=45483177017572). Kit includes:
 - Above listed parts (two ESCs, two thrusters)
 - 3-way power splitter cable with power supply side having one male XT60 plug and ESC side having three female XT60 plugs
 - 5V-25V to 5V-6V BEC (battery eliminator circuit) power module

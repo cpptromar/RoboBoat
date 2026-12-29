@@ -209,7 +209,7 @@ _RC Receiver Pinout_
 
 </div>
 
-Using female-to-female jumper wires, the RC receiver is connected to the Pixhawk RC receiver input pins: ground to ground, positive to positive, and signal to signal.
+Using female-to-female jumper wires, the RC receiver i-BUS SERVO pins are connected to the Pixhawk RC receiver input pins: ground to ground, positive to positive, and signal to signal.
 
 <div align="center">
 <img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/RC-Receiver-to-Pixhawk.jpg" width="100%" alt="RC Receiver Pinout">
