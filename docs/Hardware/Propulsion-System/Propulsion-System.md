@@ -14,7 +14,7 @@ APISQUEEN thrusters kit was purchased [here](https://www.underwaterthruster.com/
 Only the thrusters, ESCs, and 3-way power splitter cable from the kit were used.
 
 <div align="center">
-<img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/APISQUEEN-Kit.png" width="400" alt="Purchased APISQUEEN Thruster Kit">
+<img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/APISQUEEN-Kit.png" width="600" alt="Purchased APISQUEEN Thruster Kit">
 
 _Purchased APISQUEEN Thruster Kit_
 
