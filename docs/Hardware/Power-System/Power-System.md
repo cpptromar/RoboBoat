@@ -85,7 +85,7 @@ _Low Power System_
   - The 15A fuse is stored in a waterproof inline fuse holder that connects the battery to the negative bus.
 
 <div align="center">
-<img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/15A-Fuse.jpg" width="300" alt="15A Fuse">
+<img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/15A-Fuse.jpg" width="400" alt="15A Fuse">
 
 _15A Fuse_
 
@@ -93,8 +93,8 @@ _15A Fuse_
 
 <table align="center">
   <tr>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Fuse-Holder1.jpg" width="300" alt="Waterproof Inline Fuse Holder"></td>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Fuse-Holder2.jpg" width="300" alt="Included Assortment of Fuses"></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Fuse-Holder1.jpg" width="400" alt="Waterproof Inline Fuse Holder"></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Fuse-Holder2.jpg" width="400" alt="Included Assortment of Fuses"></td>
   </tr>
   <tr>
     <td align="center">Waterproof Inline Fuse Holder</td>
@@ -115,7 +115,7 @@ _Fuse Block with Negative Bus_
 </div>
 
 <div align="center">
-<img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Negative-Bus.jpg" width="600" alt="Fuse Block with Negative Bus and Cables">
+<img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Negative-Bus.jpg" width="800" alt="Fuse Block with Negative Bus and Cables">
 
 _Fuse Block with Negative Bus and Cables_
 
@@ -190,7 +190,7 @@ _Fuse Block with Negative Bus and Cables_
 The high power system supplies power from the battery to  the propulsion system using a 50A fuse, 2A fuse, solenoid, diode, and E-stop button. The propulsion system (ESCs and thrusters) receives the power from the battery, but the high power system is required to easily control/regulate the flow of power for safety purposes.
 
 <div align="center">
-<img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/High-Power-Portion.png" width="300" alt="High Power System">
+<img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/High-Power-Portion.png" width="500" alt="High Power System">
 
 _High Power System_
 
@@ -209,7 +209,7 @@ _High Power System_
   </div>
 
   <div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Higher-Power-System-Small.jpg" width="400" alt="Higher Power System">
+  <img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Higher-Power-System-Small.jpg" width="600" alt="Higher Power System">
   
   _Higher Power System (Early version before rewiring ESC. At the bottom, loose black wire has since been moved and loose red wire has been replaced)_
   
@@ -305,14 +305,14 @@ _2A Fuse_
   - The diode is used as a safety measure on the solenoid's bottom studs to prevent inductive kickback. Its cathode (-) is connected to the left excitation stud, and the anode (+) is connected to the ground stud.
 
   <div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Diode.png" width="400" alt="Solenoid">
+  <img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Diode.png" width="500" alt="Solenoid">
   
   _1N5408 Rectifier Diode_
   
   </div>
 
   <div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Solenoid.jpg" width="400" alt="Solenoid">
+  <img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Solenoid.jpg" width="500" alt="Solenoid">
   
   _Diode Connected Between Solenoid's Excitation and Ground Studs (wrapped in pink heat shrink wrap)_
   
