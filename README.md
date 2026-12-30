@@ -484,6 +484,8 @@ After all the trips are done, logs can be extracted to get quantifiable data and
   - Files are named with the format "YYYY-MM-DD HH-MM-SS.bin" based on the GPS date and time of when it started receiving power
   - Has more measurements recorded than telemetry logs so it's recommended to extract data from dataflash logs instead
 
+- Extracting kmz files and using [Google Earth](https://earth.google.com/web/) to view waypoints and track paths the boat took during the mission
+
 - Learn more about logs from ArduPilot:
   - [Dataflash vs Telemetry Logs](https://ardupilot.org/planner/docs/common-logs.html)
   - [Telemetry Logs](https://ardupilot.org/planner/docs/mission-planner-telemetry-logs.html)
