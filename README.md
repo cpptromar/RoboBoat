@@ -454,16 +454,17 @@ When done with testing:
 ### 18. Extract logs and analyze results
 After all the trips are done, logs can be extracted to get quantifiable data and results about the testing. In the DATA tab and under the HUD, find the white tabs that say "Telemetry Logs" and "DataFlash Logs". Select the options to extract the logs for each
 - While telemetry logs can be found in your computer's local files, dataflash logs are stored on the Pixhawk's SD card
+- By default, the files are stored at or downloaded to C:\Users\YourUsername\Documents\Mission Planner\logs\SURFACE_BOAT\1
 
 - Telemetry logs
   - Whenever Mission Planner starts a connection with the Pixhawk, a telemetry log starts getting recorded onto the computer local files
-  - By default, the files are located at C:\Users\YourUsername\Documents\Mission Planner\logs\SURFACE_BOAT\1
   - Files are named with the format "YYYY-MM-DD HH-MM-SS.tlog" based on the computer's internal date and time of when it started the connection
   - Convenient for obtaining visual playback of the boat's travels
   - Watch Viewing-Telemetry-Log-Compressed.mp4 below:
     
     https://github.com/user-attachments/assets/bd9de847-01f7-48ff-844f-e045c4d50a1e
     
+    - See Viewing-Telemetry-Log.mp4 for a better quality video
     - In the video, there are demonstrations on:
       - Going to the "Telemetry Logs" tab
       - Loading a telemetry log file with "Load Log"
@@ -474,7 +475,6 @@ After all the trips are done, logs can be extracted to get quantifiable data and
       - Using the "Tlog > Kml or Graph" tool
       - Loading the telemetry log's variables with "Graph Log"
       - Choosing from available variables to display its value on a graph over time
-    - See Viewing-Telemetry-Log.mp4 for a better quality video
     - Although it's possible to extract and graph variables/values from a telemetry log, it's better to extract the dataflash logs instead. The primary usefulness of a telemetry log is to see the playback of the trip and maybe extract a kmz file for Google Earth
     - Watch Creating-kmz-from-Telemetry-Log.mp4 below to see how to create a kmz file and gpx file from a telemetry log
       
@@ -491,11 +491,17 @@ After all the trips are done, logs can be extracted to get quantifiable data and
         - Open the folder at C:\Users\YourUsername\Documents\Mission Planner\logs\SURFACE_BOAT\1 to find the kmz and gpx files with roughly the same name as the telemetry log from which they are derived from
 
 - DataFlash logs
-  - Whenever the Pixhawk starts receiving power, a dataflash log starts getting recorded onto the Pixhawk SD card
-  - Connect the Pixhawk to the computer through micro-USB wired method before trying to extract dataflash logs
-  - By default, the files will be downloaded to C:\Users\YourUsername\Documents\Mission Planner\logs\SURFACE_BOAT\1
-  - Files are named with the format "YYYY-MM-DD HH-MM-SS.bin" based on the GPS date and time of when it started receiving power
-  - Has more measurements recorded than telemetry logs so it's recommended to extract data from dataflash logs instead
+  - Whenever the Pixhawk is initially armed after receiving power, a dataflash log starts getting recorded onto the Pixhawk's SD card
+  - Files are named with the format "YYYY-MM-DD hh-mm-ss.bin" based on the GPS date and time of when it started receiving power
+  - To download the dataflash logs from the Pixhawk
+    - Connect the Pixhawk to the Mission Planner through micro-USB wired method
+    - Go to "DataFlash Logs" tab (which is next to the "Telemetry Logs" tab)
+    - Click "Download DataFlash Log Via Mavlink"
+    - Scroll through and search carefully for dataflash log with the correct date and time
+    - Select the dataflash log and click "Download Selected Logs"
+    - Wait for it to finish downloading. Depending on how long the the testing session was, this can take hours.
+  - When it's finished downloading, Mission Planner can be used to extract and analyze data from it
+    - Has more measurements recorded than telemetry logs so it's recommended to extract data from dataflash logs instead
 
 - Extracting kmz files and using [Google Earth](https://earth.google.com/web/) to view waypoints and track paths the boat took during the mission
 
