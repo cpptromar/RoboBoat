@@ -476,6 +476,8 @@ After all the trips are done, logs can be extracted to get quantifiable data and
       - Choosing from available variables to display its value on a graph over time
     - See Viewing-Telemetry-Log.mp4 for a better quality video
     - Although it's possible to extract and graph variables/values from a telemetry log, it's better to extract the dataflash logs instead. The primary usefulness of a telemetry log is to see the playback of the trip and maybe extract a kmz file for Google Earth
+    - Watch Creating-kmz-from-Telemetry-Log.mp4 below to see how to create a kmz file and gpx file from a telemetry log
+    
 
 - DataFlash logs
   - Whenever the Pixhawk starts receiving power, a dataflash log starts getting recorded onto the Pixhawk SD card
