@@ -477,7 +477,18 @@ After all the trips are done, logs can be extracted to get quantifiable data and
     - See Viewing-Telemetry-Log.mp4 for a better quality video
     - Although it's possible to extract and graph variables/values from a telemetry log, it's better to extract the dataflash logs instead. The primary usefulness of a telemetry log is to see the playback of the trip and maybe extract a kmz file for Google Earth
     - Watch Creating-kmz-from-Telemetry-Log.mp4 below to see how to create a kmz file and gpx file from a telemetry log
-    
+      
+      https://github.com/user-attachments/assets/9fd8b6ac-bc75-4007-8323-66908b29aaeb
+
+      - Steps shown in video:
+        - Go to "Telemetry Logs" tab
+        - Click "Tlog > Kml or Graph"
+        - Click "Create KML + GP"
+        - Load the telemetry file
+        - Wait for it to load
+        - Click "Cancel" to set absolute altitude
+        - Wait for it to load
+        - Open the folder at C:\Users\YourUsername\Documents\Mission Planner\logs\SURFACE_BOAT\1 to find the kmz and gpx files with roughly the same name as the telemetry log from which they are derived from
 
 - DataFlash logs
   - Whenever the Pixhawk starts receiving power, a dataflash log starts getting recorded onto the Pixhawk SD card
