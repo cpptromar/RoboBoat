@@ -465,13 +465,17 @@ After all the trips are done, logs can be extracted to get quantifiable data and
     https://github.com/user-attachments/assets/bd9de847-01f7-48ff-844f-e045c4d50a1e
     
     - In the video, there are demonstrations on:
-      - Loading a telemetry log file
+      - Going to the "Telemetry Logs" tab
+      - Loading a telemetry log file with "Load Log"
       - Watching the playback which including the boat's location on the map and other information on the HUD (operation mode, current mission command number, distance from next waypoint, battery voltage, etc.)
       - Zooming in on the map
       - Changing the playback's speed
       - Skipping to different points in time in the playback
-      - Loading the telemetry log's variables
+      - Using the "Tlog > Kml or Graph" tool
+      - Loading the telemetry log's variables with "Graph Log"
       - Choosing from available variables to display its value on a graph over time
+    - See Viewing-Telemetry-Log.mp4 for a better quality video
+    - Although it's possible to extract and graph variables/values from a telemetry log, it's better to extract the dataflash logs instead. The primary usefulness of a telemetry log is to see the playback of the trip and maybe extract a kmz file for Google Earth
 
 - DataFlash logs
   - Whenever the Pixhawk starts receiving power, a dataflash log starts getting recorded onto the Pixhawk SD card
@@ -479,6 +483,11 @@ After all the trips are done, logs can be extracted to get quantifiable data and
   - By default, the files will be downloaded to C:\Users\YourUsername\Documents\Mission Planner\logs\SURFACE_BOAT\1
   - Files are named with the format "YYYY-MM-DD HH-MM-SS.bin" based on the GPS date and time of when it started receiving power
   - Has more measurements recorded than telemetry logs so it's recommended to extract data from dataflash logs instead
+
+- Learn more about logs from ArduPilot:
+  - [Dataflash vs Telemetry Logs](https://ardupilot.org/planner/docs/common-logs.html)
+  - [Telemetry Logs](https://ardupilot.org/planner/docs/mission-planner-telemetry-logs.html)
+  - [Dataflash Logs](https://ardupilot.org/planner/docs/common-downloading-and-analyzing-data-logs-in-mission-planner.html)
 
 ### 19. The set parameters as of November 10, 2026, have been saved as a .param file. It is available for download in this repository.
 
