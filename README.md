@@ -498,15 +498,16 @@ After all the trips are done, logs can be extracted to get quantifiable data and
     - Go to "DataFlash Logs" tab (which is next to the "Telemetry Logs" tab)
     - Click "Download DataFlash Log Via Mavlink"
     - Scroll through and search carefully for dataflash log with the correct date and time
-    - Select the dataflash log and click "Download Selected Logs"
-    - Wait for it to finish downloading. Depending on how long the the testing session was, this can take hours.
+      - The files might not be listed in chronological order and there may be filler files of tests that never happened
+    - Select the dataflash log(s) and click "Download Selected Logs"
+    - Wait for it to finish downloading. Depending on how long the testing session was, this can take hours.
   - When it's finished downloading, Mission Planner can be used to extract and analyze data from it
     - Has more measurements recorded than telemetry logs so it's recommended to extract data from dataflash logs instead
 
 - Extracting kmz files and using [Google Earth](https://earth.google.com/web/) to view waypoints and track paths the boat took during the mission
 
 - Learn more about logs from ArduPilot:
-  - [Dataflash vs Telemetry Logs](https://ardupilot.org/planner/docs/common-logs.html)
+  - [DataFlash vs Telemetry Logs](https://ardupilot.org/planner/docs/common-logs.html)
   - [Telemetry Logs](https://ardupilot.org/planner/docs/mission-planner-telemetry-logs.html)
   - [Dataflash Logs](https://ardupilot.org/planner/docs/common-downloading-and-analyzing-data-logs-in-mission-planner.html)
 
