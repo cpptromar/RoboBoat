@@ -451,7 +451,7 @@ When done with testing:
 - Unscrew all of the five wires to fully disconnect the cybersystem from the battery
 - If necessary, follow the battery charging instructions from [step 9](#9-check-the-batterys-voltage-level)
 
-### 18. Extract logs and test results
+### 18. Extract logs and analyze results
 After all the trips are done, logs can be extracted to get quantifiable data and results about the testing. In the DATA tab and under the HUD, find the white tabs that say "Telemetry Logs" and "DataFlash Logs". Select the options to extract the logs for each
 - While telemetry logs can be found in your computer's local files, dataflash logs are stored on the Pixhawk's SD card
 
@@ -459,12 +459,14 @@ After all the trips are done, logs can be extracted to get quantifiable data and
   - Whenever Mission Planner starts a connection with the Pixhawk, a telemetry log starts getting recorded onto the computer local files
   - By default, the files are located at C:\Users\YourUsername\Documents\Mission Planner\logs\SURFACE_BOAT\1
   - Files are named with the format "YYYY-MM-DD HH-MM-SS.tlog" based on the computer's internal date and time of when it started the connection
+  - Convenient for obtaining visual playback of the boat's travels
 
 - DataFlash logs
   - Whenever the Pixhawk starts receiving power, a dataflash log starts getting recorded onto the Pixhawk SD card
   - Connect the Pixhawk to the computer through micro-USB wired method before trying to extract dataflash logs
   - By default, the files will be downloaded to C:\Users\YourUsername\Documents\Mission Planner\logs\SURFACE_BOAT\1
   - Files are named with the format "YYYY-MM-DD HH-MM-SS.bin" based on the GPS date and time of when it started receiving power
+  - Has more measurements recorded than telemetry logs so it's recommended to extract data from dataflash logs instead
 
 ### 19. The set parameters as of November 10, 2026, have been saved as a .param file. It is available for download in this repository.
 
