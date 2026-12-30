@@ -460,6 +460,18 @@ After all the trips are done, logs can be extracted to get quantifiable data and
   - By default, the files are located at C:\Users\YourUsername\Documents\Mission Planner\logs\SURFACE_BOAT\1
   - Files are named with the format "YYYY-MM-DD HH-MM-SS.tlog" based on the computer's internal date and time of when it started the connection
   - Convenient for obtaining visual playback of the boat's travels
+  - Watch Viewing-Telemetry-Log-Compressed.mp4 below:
+    
+    https://github.com/user-attachments/assets/bd9de847-01f7-48ff-844f-e045c4d50a1e
+    
+    - In the video, there are demonstrations on:
+      - Loading a telemetry log file
+      - Watching the playback which including the boat's location on the map and other information on the HUD (operation mode, current mission command number, distance from next waypoint, battery voltage, etc.)
+      - Zooming in on the map
+      - Changing the playback's speed
+      - Skipping to different points in time in the playback
+      - Loading the telemetry log's variables
+      - Choosing from available variables to display its value on a graph over time
 
 - DataFlash logs
   - Whenever the Pixhawk starts receiving power, a dataflash log starts getting recorded onto the Pixhawk SD card
