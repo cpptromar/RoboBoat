@@ -509,7 +509,7 @@ After all the trips are done, logs can be extracted to get quantifiable data and
       
       - Watch Viewing-DataFlash-Log.mp4 for better quality
       - The different categories of flight data messages can be filtered and then, exported in csv file format
-        - FMT (format) provides the names for all of the parameters' columns by message type
+        - FMT (format) provides the names for the parameters' columns by message type
       
       <div align="center">
       <img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/battery-output.png" width="600" alt="Battery Flight Data Messages">
@@ -518,7 +518,7 @@ After all the trips are done, logs can be extracted to get quantifiable data and
       
       </div>
     
-    - DataFlash files can also be used to create kmz files
+    - DataFlash files can also be used to extract all mission waypoints and create gpx, kmz, and param files
 
 - Extracting kmz files and using [Google Earth](https://earth.google.com/web/) to view waypoints and track paths the boat took during the mission
 
