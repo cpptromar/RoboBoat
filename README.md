@@ -514,7 +514,7 @@ After all the trips are done, logs can be extracted to get quantifiable data and
       <div align="center">
       <img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/battery-output.png" width="600" alt="Battery Flight Data Messages">
       
-      _Flight Data Messages for Battery Data (with Columns as Named by FMT: TimeUS, Inst, Volt, VoltR, Curr, CurrTot, EnrgTot, Temp, Res, RemPct, H, SH)_
+      _Flight Data Messages for Battery Data (with Columns: Line #, Date and Time, Data Message Type, TimeUS, Inst, Volt, VoltR, Curr, CurrTot, EnrgTot, Temp, Res, RemPct, H, SH)_
       
       </div>
     
