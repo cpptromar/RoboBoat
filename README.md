@@ -493,6 +493,7 @@ After all the trips are done, logs can be extracted to get quantifiable data and
 - DataFlash logs
   - Whenever the Pixhawk is initially armed after receiving power, a dataflash log starts getting recorded onto the Pixhawk's SD card
   - Files are named with the format "YYYY-MM-DD hh-mm-ss.bin" based on the GPS date and time of when it started receiving power
+  - Has more measurements recorded than telemetry logs so it's recommended to extract data from dataflash logs instead
   - To download the dataflash logs from the Pixhawk
     - Connect the Pixhawk to the Mission Planner through micro-USB wired method
     - Go to "DataFlash Logs" tab (which is next to the "Telemetry Logs" tab)
@@ -502,8 +503,10 @@ After all the trips are done, logs can be extracted to get quantifiable data and
     - Select the dataflash log(s) and click "Download Selected Logs"
     - Wait for it to finish downloading. Depending on how long the testing session was, this can take hours.
   - When it's finished downloading, Mission Planner can be used to extract and analyze data from it
-    - Has more measurements recorded than telemetry logs so it's recommended to extract data from dataflash logs instead
-
+    - Watch Viewing-DataFlash-Log.mp4 below to see how to access all of the measured variables and see them in graphs
+      
+      https://github.com/user-attachments/assets/4b2dd7ec-261c-4eab-8508-4eb0f61e42e7
+      
 - Extracting kmz files and using [Google Earth](https://earth.google.com/web/) to view waypoints and track paths the boat took during the mission
 
 - Learn more about logs from ArduPilot:
