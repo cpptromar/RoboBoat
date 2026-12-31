@@ -498,7 +498,7 @@ After all the trips are done, logs can be extracted to get quantifiable data and
     - Go to "DataFlash Logs" tab (which is next to the "Telemetry Logs" tab)
     - Click "Download DataFlash Log Via Mavlink"
     - Scroll through and search carefully for dataflash log with the correct date and time
-      - The files might not be listed in chronological order and there may be filler files of tests that never happened
+      - The files might not be listed in chronological order and there may be filler files of tests that never happened (named as though they are from 1979?)
     - Select the dataflash log(s) and click "Download Selected Logs"
     - Wait for it to finish downloading. Depending on how long the testing session was, this can take hours.
   - When it's finished downloading, Mission Planner can be used to extract and analyze data from it
