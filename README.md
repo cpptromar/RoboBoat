@@ -503,9 +503,9 @@ After all the trips are done, logs can be extracted to get quantifiable data and
     - Select the dataflash log(s) and click "Download Selected Logs"
     - Wait for it to finish downloading. Depending on how long the testing session was, this can take hours.
   - When it's finished downloading, Mission Planner can be used to extract and analyze data from it
-    - Watch Viewing-DataFlash-Log.mp4 below to see how to access all of the measured variables and see them in graphs
+    - Watch Viewing-DataFlash-Log-Compressed.mp4 below to see how to access all of the measured variables and see them in graphs
       
-      https://github.com/user-attachments/assets/4b2dd7ec-261c-4eab-8508-4eb0f61e42e7
+      https://github.com/user-attachments/assets/0b1b7331-f99a-4f46-97db-730ba4d1b42a
       
 - Extracting kmz files and using [Google Earth](https://earth.google.com/web/) to view waypoints and track paths the boat took during the mission
 
