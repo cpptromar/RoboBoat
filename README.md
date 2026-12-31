@@ -456,9 +456,9 @@ After all the trips are done, logs can be extracted to get quantifiable data and
 - While telemetry logs can be found in your computer's local files, dataflash logs are stored on the Pixhawk's SD card
 - By default, the files are stored at or downloaded to C:\Users\YourUsername\Documents\Mission Planner\logs\SURFACE_BOAT\1
 
-- Telemetry logs
+- #### Telemetry logs
   - Whenever Mission Planner starts a connection with the Pixhawk, a telemetry log starts getting recorded onto the computer local files
-  - Files are named with the format "YYYY-MM-DD HH-MM-SS.tlog" based on the computer's internal date and time of when it started the connection
+  - Files are named with the format "YYYY-MM-DD hh-mm-ss.tlog" based on the computer's internal date and time of when it started the connection
   - Convenient for obtaining visual playback of the boat's travels
   - Watch Viewing-Telemetry-Log-Compressed.mp4 below:
     
@@ -490,7 +490,7 @@ After all the trips are done, logs can be extracted to get quantifiable data and
         - Wait for it to load
         - Open the folder at C:\Users\YourUsername\Documents\Mission Planner\logs\SURFACE_BOAT\1 to find the kmz and gpx files with roughly the same name as the telemetry log from which they are derived from
 
-- DataFlash logs
+- #### DataFlash logs
   - Whenever the Pixhawk is initially armed after receiving power, a dataflash log starts getting recorded onto the Pixhawk's SD card
   - Files are named with the format "YYYY-MM-DD hh-mm-ss.bin" based on the GPS date and time of when it started receiving power
   - Has more measurements recorded than telemetry logs so it's recommended to extract data from dataflash logs instead
