@@ -2,7 +2,7 @@
 
 Our RoboBoat protoype is an unmanned RC boat with autonomous capabilities which is otherwise known as an Autonomous Surface Vehicle (ASV). Designed and constructed for our Cal Poly Pomona Senior Design Project, it is intended to be a foundation for creating an eligible future competitor for the annual [RoboBoat Competition](https://roboboat.org/) (requirements found in [guidebook resource](https://robonation.gitbook.io/roboboat-resources)). The boat's current autonomy level is classified as low since it operates using GPS-based waypoint navigation and has an RC override for users to take control at any time.  However, planned future improvements will increase the autonomy level with the addition of object detection and object avoidance capabilities.
 
-This repository is the documentation of our work including tutorials for future contributors. Search through all folders and files in this repository for information.
+This repository is the documentation of our work including tutorials for future contributors. Search through all folders and files in this repository for information. This includes videos in their higher quality forms before compression/clipping due to GitHub file size limitations and for accessibility/embedding in this README page. All files that cannot be previewed on GitHub can be downloaded and viewed with third-party applications such as a modern web browser.
 
 <div align="center">
 <img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Hull-on-Water.jpg" width="500" alt="RoboBoat on Water">
@@ -507,6 +507,19 @@ After all the trips are done, logs can be extracted to get quantifiable data and
       
       https://github.com/user-attachments/assets/0b1b7331-f99a-4f46-97db-730ba4d1b42a
       
+      - Watch Viewing-DataFlash-Log.mp4 for better quality
+      - The different categories of flight data messages can be filtered and then, exported in csv file format
+        - FMT (format) provides the names for all of the parameters' columns by message type
+      
+      <div align="center">
+      <img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/battery-output.png" width="600" alt="Battery Flight Data Messages">
+      
+      _Flight Data Messages for Battery Data (with Columns as Named by FMT: TimeUS, Inst, Volt, VoltR, Curr, CurrTot, EnrgTot, Temp, Res, RemPct, H, SH)_
+      
+      </div>
+    
+    - DataFlash files can also be used to create kmz files
+
 - Extracting kmz files and using [Google Earth](https://earth.google.com/web/) to view waypoints and track paths the boat took during the mission
 
 - Learn more about logs from ArduPilot:
