@@ -560,8 +560,10 @@ After all the trips are done, logs can be extracted to get quantifiable data and
       - After importing a local kml/kmz file [Test 2 2026-11-07 (Main).tlog.kmz](https://github.com/cpptromar/RoboBoat/blob/main/test-logs/Telemetry/Test-2-on-11-07-2026/Test%202%202026-11-07%20(Main).tlog.kmz), Google Earth will show all location points in "Points 1" folder. It also numbered and showed all paths that the boat took every time the operational mode switched between AUTO and MANUAL
       - After deleting all paths from failed runs, only one successful AUTO path and one successful MANUAL path are left. The results are then saved into another kmz file called [Successful Test 2 2026-11-07 (Main).tlog.kmz](https://github.com/cpptromar/RoboBoat/blob/main/test-logs/Telemetry/Test-2-on-11-07-2026/Successful%20Test%202%202026-11-07%20(Main).tlog.kmz)
     
-  - Watch DataFlash-kmz.mp4
-
+  - Watch DataFlash-kmz-Compressed.mp4
+    
+    https://github.com/user-attachments/assets/e4e65c5d-463f-4ea5-98f2-5c34fa85dcd2
+    
 ### 19. The set parameters as of November 10, 2026, have been saved as a .param file. It is available for download in this repository.
 
 ### 20. If you want to make any configuation changes, check official [ArduPilot](https://ardupilot.org/rover/) and [Mission Planner](https://ardupilot.org/planner/index.html) documentation for help. Since ArduPilot/Mission Planner are both popular and open-source, it's also easy and possible to search elsewhere online for how and which parameters should be changed.
