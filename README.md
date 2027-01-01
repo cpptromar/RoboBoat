@@ -544,13 +544,15 @@ After all the trips are done, logs can be extracted to get quantifiable data and
           - Going to CONFIG tab > Full Parameters List
           - Clicking "Load from file" button on right side
           - Clicking "Write Params" button on right side
-      
-- Extract kmz files and using [Google Earth](https://earth.google.com/web/) to view waypoints and track paths the boat took during the mission
 
 - Learn more about logs from ArduPilot:
   - [DataFlash vs Telemetry Logs](https://ardupilot.org/planner/docs/common-logs.html)
   - [Telemetry Logs](https://ardupilot.org/planner/docs/mission-planner-telemetry-logs.html)
   - [Dataflash Logs](https://ardupilot.org/planner/docs/common-downloading-and-analyzing-data-logs-in-mission-planner.html)
+
+- #### Examine kmz files with Google Earth
+  - Extract kmz files and using [Google Earth](https://earth.google.com/web/) to view waypoints and track paths the boat took during the mission
+    - Watch Telemetry-kmz.mp4 below to observe the process of taking the kmz file derived from the telemetry log, importing it into Google Earth, and parsing through which paths are the successful ones
 
 ### 19. The set parameters as of November 10, 2026, have been saved as a .param file. It is available for download in this repository.
 
