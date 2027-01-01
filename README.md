@@ -560,13 +560,27 @@ After all the trips are done, logs can be extracted to get quantifiable data and
       - After importing a local kml/kmz file [Test 2 2026-11-07 (Main).tlog.kmz](https://github.com/cpptromar/RoboBoat/blob/main/test-logs/Telemetry/Test-2-on-11-07-2026/Test%202%202026-11-07%20(Main).tlog.kmz), Google Earth will show all location points in "Points 1" folder. It also numbered and showed all paths that the boat took every time the operational mode switched between AUTO and MANUAL
       - After deleting all paths from failed runs, only one successful AUTO path and one successful MANUAL path are left. The results are then saved into another kmz file called [Successful Test 2 2026-11-07 (Main).tlog.kmz](https://github.com/cpptromar/RoboBoat/blob/main/test-logs/Telemetry/Test-2-on-11-07-2026/Successful%20Test%202%202026-11-07%20(Main).tlog.kmz)
     
-  - Watch DataFlash-kmz-Compressed.mp4
-    
-    https://github.com/user-attachments/assets/e4e65c5d-463f-4ea5-98f2-5c34fa85dcd2
-    
-### 19. The set parameters as of November 10, 2026, have been saved as a .param file. It is available for download in this repository.
+    - Watch [DataFlash-kmz-Compressed.mp4](https://github.com/cpptromar/RoboBoat/blob/main/docs/images-and-videos/DataFlash-kmz-Compressed.mp4) below to observe the process of taking the kmz file derived from the dataflash log, importing it into Google Earth, parsing through which paths are the successful ones, and figuring out which waypoints belong to the relevant mission
+      
+      https://github.com/user-attachments/assets/e4e65c5d-463f-4ea5-98f2-5c34fa85dcd2
+      
+      - Watch [DataFlash-kmz.mp4](https://github.com/cpptromar/RoboBoat/blob/main/docs/images-and-videos/DataFlash-kmz.mp4) for better quality
+      - After importing a local kml/kmz file [2026-11-07 12-45-36 (main).kmz](https://github.com/cpptromar/RoboBoat/blob/main/test-logs/DataFlash/Test-2-on-11-07-2026/2026-11-07%2012-45-36%20(main).kmz), Google Earth will show and number all paths that the boat took every time the operational mode switched between AUTO and MANUAL. It will also show the waypoints of every mission written on the Pixhawk so they correspond to the waypoints text files numbered 0 to 24. Both types of data will also display altitude as if the vehicle is a flying drone even though it's irrelevant for our boat.
+      - After deleting all paths from failed runs, only one successful AUTO path and one successful MANUAL path are left. Then, all waypoints were deleted except for the ones from the relevant mission. The results are then saved into another kmz file called [Successful 2026-11-07 12-45-36 (main).kmz](https://github.com/cpptromar/RoboBoat/blob/main/test-logs/DataFlash/Test-2-on-11-07-2026/Successful%202026-11-07%2012-45-36%20(main).kmz)
 
-### 20. If you want to make any configuation changes, check official [ArduPilot](https://ardupilot.org/rover/) and [Mission Planner](https://ardupilot.org/planner/index.html) documentation for help. Since ArduPilot/Mission Planner are both popular and open-source, it's also easy and possible to search elsewhere online for how and which parameters should be changed.
+  - It is important to pay attention to and remember actions taken with the boat during the testing so you can properly interpret the information provided by the logs.
+
+### 19. Collect and save data for presentation
+For the benefit of future contributors and for remembering the work done throughout the entirety of your time working on this project, you should diligently collect and save:
+- Photos and videos of progress and improvements on the boat's physcial components and its systems (found [here](https://github.com/cpptromar/RoboBoat/tree/main/docs/images-and-videos))
+- Notes on project set up, all parts, and parameter changes (found [here](https://github.com/cpptromar/RoboBoat/tree/main/docs/original-notes))
+- param files for ArduPilot's parameters
+  - The final set of parameters as of November 10, 2026, have been saved made available for download [here](https://github.com/cpptromar/RoboBoat/blob/main/Full-Parameters-List-(11-10-26).param)
+- Telemetry and DataFlash logs for all testing sessions
+  - Including the files that are derived from such logs
+
+### 20. Future Changes and Improvements
+If you want to make any configuation changes, check official [ArduPilot](https://ardupilot.org/rover/) and [Mission Planner](https://ardupilot.org/planner/index.html) documentation for help. Since ArduPilot/Mission Planner are both popular and open-source, it's also easy and possible to search elsewhere online for how and which parameters should be changed.
 
 ## Contribution
 
