@@ -552,8 +552,10 @@ After all the trips are done, logs can be extracted to get quantifiable data and
 
 - #### Examine kmz files with Google Earth
   - Extract kmz files and using [Google Earth](https://earth.google.com/web/) to view waypoints and track paths the boat took during the mission
-    - Watch Telemetry-kmz.mp4 below to observe the process of taking the kmz file derived from the telemetry log, importing it into Google Earth, and parsing through which paths are the successful ones
-
+    - Watch [Telemetry-kmz.mp4] below to observe the process of taking the kmz file derived from the telemetry log, importing it into Google Earth, and parsing through which paths are the successful ones
+      
+      https://github.com/user-attachments/assets/acf48695-a106-43e3-89cf-e5d3dc5075f1
+      
 ### 19. The set parameters as of November 10, 2026, have been saved as a .param file. It is available for download in this repository.
 
 ### 20. If you want to make any configuation changes, check official [ArduPilot](https://ardupilot.org/rover/) and [Mission Planner](https://ardupilot.org/planner/index.html) documentation for help. Since ArduPilot/Mission Planner are both popular and open-source, it's also easy and possible to search elsewhere online for how and which parameters should be changed.
