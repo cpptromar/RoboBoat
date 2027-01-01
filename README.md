@@ -252,7 +252,7 @@ At the negative terminal:
 Refer to the cybersystem [diagram](#cybersystem-diagram) if it is unclear which wires are meant to be connected to the battery.
 
 Once the wires are connected, twist the E-stop button clockwise to release its internal spring and to close the circuit that provides power from the battery to the propulsion system
-  - Thusters should make a 3-beep sound pattern which signals that they are receiving proper power (Listen to Power-to-Thrusters-Audio.mp4 below)
+  - Thusters should make a 3-beep sound pattern which signals that they are receiving proper power (Listen to [Power-to-Thrusters-Audio.mp4](https://github.com/cpptromar/RoboBoat/blob/main/docs/images-and-videos/Power-to-Thrusters-Audio.mp4) below)
       
       https://github.com/user-attachments/assets/f31e8861-a642-4b84-b059-b617c621e6ba
       
@@ -265,11 +265,11 @@ Connected to the Pixhawk, hold the safety switch button for a few seconds until 
   
   </div>
 
-  - Thrusters should make a sustained 2-beep sound pattern which means that they are receiving proper signal from the Pixhawk (Listen to Signal-to-Thrusters-Audio.mp4 below)
+  - Thrusters should make a sustained 2-beep sound pattern which means that they are receiving proper signal from the Pixhawk (Listen to [Signal-to-Thrusters-Audio.mp4](https://github.com/cpptromar/RoboBoat/blob/main/docs/images-and-videos/Signal-to-Thrusters-Audio.mp4) below)
   
     https://github.com/user-attachments/assets/91f484e6-5160-4d22-a8ce-c3f29ba83819
     
-  - If the safety switch is already disabled/solid red when releasing the E-stop button, then both beeping patterns will play automatically with the power indicator before the signal indicator (Watch Power-and-Signal-to-Thrusters.mp4 below)
+  - If the safety switch is already disabled/solid red when releasing the E-stop button, then both beeping patterns will play automatically with the power indicator before the signal indicator (Watch [Power-and-Signal-to-Thrusters.mp4](https://github.com/cpptromar/RoboBoat/blob/main/docs/images-and-videos/Power-and-Signal-to-Thrusters.mp4) below)
     
     https://github.com/user-attachments/assets/4cf03125-3202-4237-a0a3-e5e7ffee2848
 
@@ -291,7 +291,7 @@ _Mission Planner (Ready for Wired Connection)_
 ### 9. Check the battery's voltage level
 Check the battery voltage level on Mission Planner
 - This value can be seen in the bottom left corner of the HUD on the DATA tab
-  - On DATA tab > Quick tab (under HUD), you can double click on one of the six colored numbers to choose which measurements you want to keep on display such as battery voltage. Watch Monitor-Battery-Voltage.mp4 to see how to set this up below:
+  - On DATA tab > Quick tab (under HUD), you can double click on one of the six colored numbers to choose which measurements you want to keep on display such as battery voltage. Watch [Monitor-Battery-Voltage.mp4](https://github.com/cpptromar/RoboBoat/blob/main/docs/images-and-videos/Monitor-Battery-Voltage.mp4) to see how to set this up below:
     
     https://github.com/user-attachments/assets/b7f221bb-cb31-4e83-ae33-77af9732e679
     
@@ -383,10 +383,11 @@ Look at the HUD screen in the top left side of Mission Planner. It should look l
 Once "Ready to Arm", find SWD switch located at top right of RC remote.
   - Flip SWD switch down to switch the Pixhawk from DISARMED to ARMED
   - SWD can be flipped back up at any time to set EMERGENCY MOTOR STOP. In this state, the Pixhawk can't send signals to the ESCs and the thrusters are effectively disabled despite signals being sent from the RC remote. They will stay disabled until SWD is flipped back down to ARM.
-  - Watch the Pixhawk being ARMED, a demonstration of MANUAL mode propulsion in the thrusters, and then, the Pixhawk set to EMERGENCY MOTOR STOP in Arm-Propel-and-Emergency-Motor-Stop-3xSpeed-Compressed.mp4 below. _Note: Video was taken before boat and wiring were finalized, but featured functions are the same._
+  - Watch the Pixhawk being ARMED, a demonstration of MANUAL mode propulsion in the thrusters, and then, the Pixhawk set to EMERGENCY MOTOR STOP in [Arm-Propel-and-Emergency-Motor-Stop-3xSpeed-Compressed.mp4](https://github.com/cpptromar/RoboBoat/blob/main/docs/images-and-videos/Arm-Propel-and-Emergency-Motor-Stop-3xSpeed-Compressed.mp4) below. _Note: Video was taken before boat and wiring were finalized, but featured functions are the same._
       
-      https://github.com/user-attachments/assets/c8ac5b5d-bde1-4ccd-afb5-4644144c8bf9
+    https://github.com/user-attachments/assets/c8ac5b5d-bde1-4ccd-afb5-4644144c8bf9
       
+    - Full original video is too large for GitHub so it was sped up to 3x speed into [Full-Arm-Propel-and-Emergency-Motor-Stop-3xSpeed.mp4](https://github.com/cpptromar/RoboBoat/blob/main/docs/images-and-videos/Full-Arm-Propel-and-Emergency-Motor-Stop-3xSpeed.mp4) and a high quality regular speed version of the clip is [Arm-Propel-and-Emergency-Motor-Stop.mp4](https://github.com/cpptromar/RoboBoat/blob/main/docs/images-and-videos/Arm-Propel-and-Emergency-Motor-Stop.mp4)
   - Mission Planner's HUD text now says ARMED, and the operation mode says "Manual" in HUD's bottom right corner along with how far away it is from the next waypoint
 
     <div align="center">
@@ -416,11 +417,11 @@ Once "Ready to Arm", find SWD switch located at top right of RC remote.
   - Use GUI to add commands and set waypoint locations
     - Can add waypoints by right-clicking points on the map and choosing "Insert Wp"
   - Write to Pixhawk with the green "Write" button
-  - Watch Planning-a-Mission.mp4 below to see how to plan a mission with three WAYPOINTs and a command to RETURN_TO_LAUNCH/HOME
+  - Watch [Planning-a-Mission.mp4](https://github.com/cpptromar/RoboBoat/blob/main/docs/images-and-videos/Planning-a-Mission.mp4) below to see how to plan a mission with three WAYPOINTs and a command to RETURN_TO_LAUNCH/HOME
   
     https://github.com/user-attachments/assets/2ed3ac5b-6c13-4a3c-9463-4cacc1738e00
   
-  - The waypoints we used have been saved to the text file in this repository called "2026-11-07 12-45-36 (Main).bin12wp.txt". It can be reused by clicking "Load File" and "Write "in the PLAN tab. This will load our mission into Mission Planner and write it into the Pixhawk.
+  - The waypoints we used have been saved to the text file called "2026-11-07 12-45-36 (Main).bin12wp.txt" (download from [here](https://github.com/cpptromar/RoboBoat/blob/main/test-logs/DataFlash/Test-2-on-11-07-2026/2026-11-07%2012-45-36%20(Main).bin12wp.txt)). It can be reused by clicking "Load File" and "Write "in the PLAN tab. This will load our mission into Mission Planner and write it into the Pixhawk.
   
     <div align="center">
     <img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Loaded-Mission.png" width="600" alt="Mission Waypoints">
@@ -429,11 +430,11 @@ Once "Ready to Arm", find SWD switch located at top right of RC remote.
     
     </div>
 
-  - Flip the SWC switch on the RC remote all the way down to activate the AUTO mode. The boat should immediately start following the commands in order. Watch Mission-Planner-vs-Live-Testing-Compressed.mp4 below to see the boat's path on the Mission Planner map compared side-by-side with live video
+  - Flip the SWC switch on the RC remote all the way down to activate the AUTO mode. The boat should immediately start following the commands in order. Watch [Mission-Planner-vs-Live-Testing-Compressed.mp4](https://github.com/cpptromar/RoboBoat/blob/main/docs/images-and-videos/Mission-Planner-vs-Live-Testing-Compressed.mp4) below to see the boat's path on the Mission Planner map compared side-by-side with live video
     
     https://github.com/user-attachments/assets/56028ee8-fd31-4d2a-92e0-4f5bdb3be2bb
     
-    - See Mission-Planner-vs-Live-Testing.mp4 for the same video but in better quality
+    - See [Mission-Planner-vs-Live-Testing.mp4](https://github.com/cpptromar/RoboBoat/blob/main/docs/images-and-videos/Mission-Planner-vs-Live-Testing.mp4) for the same video but in better quality
 
   - If anything goes wrong:
     - SWD can be flipped up at any time to activate EMERGENCY MOTOR STOP and halt the thrusters
@@ -461,11 +462,11 @@ After all the trips are done, logs can be extracted to get quantifiable data and
   - Whenever Mission Planner starts a connection with the Pixhawk, a telemetry log starts getting recorded onto the computer local files
   - Files are named with the format "YYYY-MM-DD hh-mm-ss.tlog" based on the computer's internal date and time of when it started the connection
   - Convenient for obtaining visual playback of the boat's travels
-  - Watch Viewing-Telemetry-Log-Compressed.mp4 below:
+  - For a tutorial on using telemetry logs, watch [Viewing-Telemetry-Log-Compressed.mp4](https://github.com/cpptromar/RoboBoat/blob/main/docs/images-and-videos/Viewing-Telemetry-Log-Compressed.mp4) below:
     
     https://github.com/user-attachments/assets/bd9de847-01f7-48ff-844f-e045c4d50a1e
     
-    - For a tutorial on using telemetry logs, watch Viewing-Telemetry-Log.mp4 for a better quality video
+    - Watch [Viewing-Telemetry-Log.mp4](https://github.com/cpptromar/RoboBoat/blob/main/docs/images-and-videos/Viewing-Telemetry-Log.mp4) for a better quality video
     - In the video, there are demonstrations on:
       - Going to the "Telemetry Logs" tab
       - Loading a telemetry log file with "Load Log"
@@ -477,9 +478,9 @@ After all the trips are done, logs can be extracted to get quantifiable data and
       - Loading the telemetry log's variables with "Graph Log"
       - Choosing from available variables to display its value on a graph over time
 
-    - "10-24-26 Test 1.tlog" and "Test 2 2026-11-07 (Main).tlog" can be downloaded from this repository to load and analyze
+    - "10-24-26 Test 1.tlog" (download from [here](https://github.com/cpptromar/RoboBoat/blob/main/test-logs/Telemetry/Test-1-on-10-24-2026/10-24-26%20Test%201.tlog)) and "Test 2 2026-11-07 (Main).tlog" (download from [here](https://github.com/cpptromar/RoboBoat/blob/main/test-logs/Telemetry/Test-2-on-11-07-2026/Test%202%202026-11-07%20(Main).tlog)) can be downloaded from this repository to load and analyze
     - Although it's possible to extract and graph variables/values from a telemetry log, it's better to extract the dataflash logs instead. The primary usefulness of a telemetry log is to see the playback of the trip and maybe extract a kmz file for Google Earth
-    - Watch Creating-kmz-from-Telemetry-Log.mp4 below to see how to create a kmz file and gpx file from a telemetry log
+    - Watch [Creating-kmz-from-Telemetry-Log.mp4](https://github.com/cpptromar/RoboBoat/blob/main/docs/images-and-videos/Creating-kmz-from-Telemetry-Log.mp4) below to see how to create a kmz file and gpx file from a telemetry log
       
       https://github.com/user-attachments/assets/9fd8b6ac-bc75-4007-8323-66908b29aaeb
 
@@ -492,7 +493,7 @@ After all the trips are done, logs can be extracted to get quantifiable data and
         - Click "Cancel" to set absolute altitude
         - Wait for it to load
         - Open the folder at C:\Users\YourUsername\Documents\Mission Planner\logs\SURFACE_BOAT\1 to find the kmz and gpx files with roughly the same name as the telemetry log from which they are derived from
-          - "Test 2 2026-11-07 (Main).gpx" and "Test 2 2026-11-07 (Main).tlog.kmz" can be downloaded from this repository
+          - "Test 2 2026-11-07 (Main).gpx" (download from [here](https://github.com/cpptromar/RoboBoat/blob/main/test-logs/Telemetry/Test-2-on-11-07-2026/Test%202%202026-11-07%20(Main).gpx)) and "Test 2 2026-11-07 (Main).tlog.kmz" (download from [here](https://github.com/cpptromar/RoboBoat/blob/main/test-logs/Telemetry/Test-2-on-11-07-2026/Test%202%202026-11-07%20(Main).tlog.kmz)) can be downloaded from this repository
 
 - #### DataFlash logs
   - Whenever the Pixhawk is initially armed after receiving power, a dataflash log starts getting recorded onto the Pixhawk's SD card
@@ -503,17 +504,18 @@ After all the trips are done, logs can be extracted to get quantifiable data and
     - Go to "DataFlash Logs" tab (which is next to the "Telemetry Logs" tab)
     - Click "Download DataFlash Log Via Mavlink"
     - Scroll through and search carefully for dataflash log with the correct date and time
-      - The files might not be listed in chronological order and there may be filler files of tests that never happened (named as though they are from 1979?)
+      - The files might not be listed in chronological order and have filler files of tests that never happened (named as though they are from 1979?)
     - Select the dataflash log(s) and click "Download Selected Logs"
     - Wait for it to finish downloading. Depending on how long the testing session was, this can take hours.
   - When it's finished downloading, Mission Planner can be used to extract and analyze data from it
-    - Watch Viewing-DataFlash-Log-Compressed.mp4 below to see how to access all of the measured variables and see them in graphs
+    - Watch [Viewing-DataFlash-Log-Compressed.mp4](https://github.com/cpptromar/RoboBoat/blob/main/docs/images-and-videos/Viewing-DataFlash-Log-Compressed.mp4) below to see how to access all of the measured variables and see them in graphs
       
       https://github.com/user-attachments/assets/0b1b7331-f99a-4f46-97db-730ba4d1b42a
       
-      - Watch Viewing-DataFlash-Log.mp4 for better quality
+      - Watch [Viewing-DataFlash-Log.mp4](https://github.com/cpptromar/RoboBoat/blob/main/docs/images-and-videos/Viewing-DataFlash-Log.mp4) for better quality
       - The different categories of flight data messages can be filtered and then, exported in csv file format
         - FMT (format) provides the names for the parameters' columns by message type
+        - battery-output.csv example can be downloaded from [here](https://github.com/cpptromar/RoboBoat/blob/main/test-logs/DataFlash/Test-2-on-11-07-2026/battery-output.csv)
       
       <div align="center">
       <img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/battery-output.png" width="600" alt="Battery Flight Data Messages">
@@ -522,20 +524,26 @@ After all the trips are done, logs can be extracted to get quantifiable data and
       
       </div>
     
-    - "2026-10-24 12-25-44.bin" and "2026-11-07 12-45-36 (Main).bin" (compressed in zip file) can be found and downloaded from this repository
-    - By clicking "Create KML + gpx", DataFlash files can also be used to extract all mission waypoints and create gpx, kmz, and param files. Watch Extracting-from-DataFlash-Log.mp4 below
+    - "2026-10-24 12-25-44.bin" (download from [here](https://github.com/cpptromar/RoboBoat/blob/main/test-logs/DataFlash/Test-1-on-10-24-2026/2026-10-24%2012-25-44.bin)) and "2026-11-07 12-45-36 (Main).bin" (compressed in zip file so download from [here](https://github.com/cpptromar/RoboBoat/blob/main/test-logs/DataFlash/Test-2-on-11-07-2026/2026-11-07%2012-45-36%20(Main).zip) and extract) can be found and downloaded from this repository
+    - By clicking "Create KML + gpx", DataFlash files can also be used to extract all mission waypoints and create gpx, kmz, and param files. Watch [Extracting-from-DataFlash-Log.mp4](https://github.com/cpptromar/RoboBoat/blob/main/docs/images-and-videos/Extracting-from-DataFlash-Log.mp4) below
       
       https://github.com/user-attachments/assets/eacfe8fe-470b-4737-972c-a76a561dd15d
 
-      - "2026-11-07 12-45-36 (Main).bin.gpx" and "2026-11-07 12-45-36 (main).kmz" can be found and downloaded from this repository
+      - "2026-11-07 12-45-36 (Main).bin.gpx" (download from [here](https://github.com/cpptromar/RoboBoat/blob/main/test-logs/DataFlash/Test-2-on-11-07-2026/2026-11-07%2012-45-36%20(Main).bin.gpx)) and "2026-11-07 12-45-36 (main).kmz" (download from [here](https://github.com/cpptromar/RoboBoat/blob/main/test-logs/DataFlash/Test-2-on-11-07-2026/2026-11-07%2012-45-36%20(main).kmz)) can be found and downloaded from this repository
       - For every mission written to the Pixhawk during the testing, there will be a text file that captures the waypoints' information
-        - Example: For our testing session we sent many missions to attempt successful AUTO mode. This has resulted in many text files that end with name format ".bin#wp.txt" in which # represents 0 to 24. The only successful AUTO test run used "2026-11-07 12-45-36 (Main).bin12wp.txt" which can be found and downloaded from this repository
+        - Example: For our testing session we sent many missions to attempt successful AUTO mode. This has resulted in many text files that end with name format ".bin#wp.txt" in which # represents 0 to 24. The only successful AUTO test run used "2026-11-07 12-45-36 (Main).bin12wp.txt" which can be found and downloaded from this repository [here](https://github.com/cpptromar/RoboBoat/blob/main/test-logs/DataFlash/Test-2-on-11-07-2026/2026-11-07%2012-45-36%20(Main).bin12wp.txt)
         - Each waypoint text file can be loaded into the Pixhawk by clicking "Load File" and "Write" in the PLAN tab
 
-      - The param file captures only what the ArduPilot parameters were during the initial arming. If they were changed during the mission, the new parameters won't be obtained with the "Create KML + gpx" button. The final parameters that were set during our successful tests can be found in Full-Parameters-List-(11-10-26).param file in this repository and loaded to the Pixhawk with "Load from file" button. These final parameters were saved by:
-        - Connecting Pixhawk to Mission Planner
-        - Going to CONFIG tab > Full Parameters List
-        - Clicking "Save to file" button on right side
+      - The param file captures only what the ArduPilot parameters were during the initial arming. If they were changed during the mission, the new parameters won't be obtained with the "Create KML + gpx" button. The final parameters that were set during our successful tests can be found in Full-Parameters-List-(11-10-26).param file in this repository [here](https://github.com/cpptromar/RoboBoat/blob/main/Full-Parameters-List-(11-10-26).param)
+        - These final parameters were saved by:
+          - Connecting Pixhawk to Mission Planner
+          - Going to CONFIG tab > Full Parameters List
+          - Clicking "Save to file" button on right side
+        - It can be loaded onto the Pixhawk by:
+          - Connecting Pixhawk to Mission Planner
+          - Going to CONFIG tab > Full Parameters List
+          - Clicking "Load from file" button on right side
+          - Clicking "Write Params" button on right side
       
 - Extract kmz files and using [Google Earth](https://earth.google.com/web/) to view waypoints and track paths the boat took during the mission
 
