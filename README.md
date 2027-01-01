@@ -519,7 +519,9 @@ After all the trips are done, logs can be extracted to get quantifiable data and
       </div>
     
     - DataFlash files can also be used to extract all mission waypoints and create gpx, kmz, and param files
-
+      
+      https://github.com/user-attachments/assets/eacfe8fe-470b-4737-972c-a76a561dd15d
+      
 - Extracting kmz files and using [Google Earth](https://earth.google.com/web/) to view waypoints and track paths the boat took during the mission
 
 - Learn more about logs from ArduPilot:
