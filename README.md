@@ -420,7 +420,7 @@ Once "Ready to Arm", find SWD switch located at top right of RC remote.
   
     https://github.com/user-attachments/assets/2ed3ac5b-6c13-4a3c-9463-4cacc1738e00
   
-  - The waypoints we used have been saved to the text file in this repository called "2026-11-07 12-45-36 (Main).bin12wp.txt". It can be reused by clicking "Load File" in the PLAN tab and will load our mission.
+  - The waypoints we used have been saved to the text file in this repository called "2026-11-07 12-45-36 (Main).bin12wp.txt". It can be reused by clicking "Load File" and "Write "in the PLAN tab. This will load our mission into Mission Planner and write it into the Pixhawk.
   
     <div align="center">
     <img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Loaded-Mission.png" width="600" alt="Mission Waypoints">
@@ -455,6 +455,7 @@ When done with testing:
 After all the trips are done, logs can be extracted to get quantifiable data and results about the testing. In the DATA tab and under the HUD, find the white tabs that say "Telemetry Logs" and "DataFlash Logs". Select the options to extract the logs for each
 - While telemetry logs can be found in your computer's local files, dataflash logs are stored on the Pixhawk's SD card
 - By default, the files are stored at or downloaded to C:\Users\YourUsername\Documents\Mission Planner\logs\SURFACE_BOAT\1
+- After downloading the log files for a specific test session, we recommend renaming them so they can be easily found and distinguished from all other non-test log files
 
 - #### Telemetry logs
   - Whenever Mission Planner starts a connection with the Pixhawk, a telemetry log starts getting recorded onto the computer local files
@@ -464,7 +465,7 @@ After all the trips are done, logs can be extracted to get quantifiable data and
     
     https://github.com/user-attachments/assets/bd9de847-01f7-48ff-844f-e045c4d50a1e
     
-    - See Viewing-Telemetry-Log.mp4 for a better quality video
+    - For a tutorial on using telemetry logs, watch Viewing-Telemetry-Log.mp4 for a better quality video
     - In the video, there are demonstrations on:
       - Going to the "Telemetry Logs" tab
       - Loading a telemetry log file with "Load Log"
@@ -475,6 +476,8 @@ After all the trips are done, logs can be extracted to get quantifiable data and
       - Using the "Tlog > Kml or Graph" tool
       - Loading the telemetry log's variables with "Graph Log"
       - Choosing from available variables to display its value on a graph over time
+
+    - "10-24-26 Test 1.tlog" and "Test 2 2026-11-07 (Main).tlog" can be downloaded from this repository to load and analyze
     - Although it's possible to extract and graph variables/values from a telemetry log, it's better to extract the dataflash logs instead. The primary usefulness of a telemetry log is to see the playback of the trip and maybe extract a kmz file for Google Earth
     - Watch Creating-kmz-from-Telemetry-Log.mp4 below to see how to create a kmz file and gpx file from a telemetry log
       
@@ -489,6 +492,7 @@ After all the trips are done, logs can be extracted to get quantifiable data and
         - Click "Cancel" to set absolute altitude
         - Wait for it to load
         - Open the folder at C:\Users\YourUsername\Documents\Mission Planner\logs\SURFACE_BOAT\1 to find the kmz and gpx files with roughly the same name as the telemetry log from which they are derived from
+          - "Test 2 2026-11-07 (Main).gpx" and "Test 2 2026-11-07 (Main).tlog.kmz" can be downloaded from this repository
 
 - #### DataFlash logs
   - Whenever the Pixhawk is initially armed after receiving power, a dataflash log starts getting recorded onto the Pixhawk's SD card
@@ -518,11 +522,22 @@ After all the trips are done, logs can be extracted to get quantifiable data and
       
       </div>
     
-    - DataFlash files can also be used to extract all mission waypoints and create gpx, kmz, and param files
+    - "2026-10-24 12-25-44.bin" and "2026-11-07 12-45-36 (Main).bin" (compressed in zip file) can be found and downloaded from this repository
+    - By clicking "Create KML + gpx", DataFlash files can also be used to extract all mission waypoints and create gpx, kmz, and param files. Watch Extracting-from-DataFlash-Log.mp4 below
       
       https://github.com/user-attachments/assets/eacfe8fe-470b-4737-972c-a76a561dd15d
+
+      - "2026-11-07 12-45-36 (Main).bin.gpx" and "2026-11-07 12-45-36 (main).kmz" can be found and downloaded from this repository
+      - For every mission written to the Pixhawk during the testing, there will be a text file that captures the waypoints' information
+        - Example: For our testing session we sent many missions to attempt successful AUTO mode. This has resulted in many text files that end with name format ".bin#wp.txt" in which # represents 0 to 24. The only successful AUTO test run used "2026-11-07 12-45-36 (Main).bin12wp.txt" which can be found and downloaded from this repository
+        - Each waypoint text file can be loaded into the Pixhawk by clicking "Load File" and "Write" in the PLAN tab
+
+      - The param file captures only what the ArduPilot parameters were during the initial arming. If they were changed during the mission, the new parameters won't be obtained with the "Create KML + gpx" button. The final parameters that were set during our successful tests can be found in Full-Parameters-List-(11-10-26).param file in this repository and loaded to the Pixhawk with "Load from file" button. These final parameters were saved by:
+        - Connecting Pixhawk to Mission Planner
+        - Going to CONFIG tab > Full Parameters List
+        - Clicking "Save to file" button on right side
       
-- Extracting kmz files and using [Google Earth](https://earth.google.com/web/) to view waypoints and track paths the boat took during the mission
+- Extract kmz files and using [Google Earth](https://earth.google.com/web/) to view waypoints and track paths the boat took during the mission
 
 - Learn more about logs from ArduPilot:
   - [DataFlash vs Telemetry Logs](https://ardupilot.org/planner/docs/common-logs.html)
