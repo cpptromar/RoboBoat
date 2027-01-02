@@ -607,13 +607,15 @@ Be aware of limitations for GitHub free users:
 
 Tools used for documentation of this project:
 - Smartphone cameras for photos and videos
-- Office suite productivity software such as [Microsoft Office Online](https://www.microsoft.com/en-us/microsoft-365/free-office-online-for-the-web) and [LibreOffice](https://www.libreoffice.org/download/) for taking notes, writing reports, creating presentations, and viewing documents
+- Office suite productivity software such as [Microsoft Office Online](https://www.microsoft.com/en-us/microsoft-365/free-office-online-for-the-web) and [LibreOffice](https://www.libreoffice.org/download/) (v7.2.5.2) for taking notes, writing reports, creating presentations, and viewing documents
 - Microsoft Paint, Snipping Tool, and [Photopea](https://www.photopea.com/) for taking screenshots and editing images
-- [OBS (Open Broadcaster Software)](https://obsproject.com/) for screen recordings
-- [Google Earth](https://earth.google.com/web/) for viewing kmz files
+- [OBS (Open Broadcaster Software)](https://obsproject.com/) (v33.0.3) for screen recordings
+- [Google Earth website](https://earth.google.com/web/) for viewing kmz files
 - [Online Video Cutter](https://online-video-cutter.com/), [OnlineConverter.com](https://www.onlineconverter.com/), [OpenReplay Video Compressor](https://openreplay.com/tools/video-compressor/), and [FreeConvert Video Compressor](https://www.freeconvert.com/video-compressor) were used to convert, clip, compress, and otherwise edit videos
 - [Overleaf](https://www.overleaf.com/) for creating reports
 - [Canva Whiteboard](https://www.canva.com/online-whiteboard/) for creating diagrams
+- [Visual Studio Code](https://code.visualstudio.com/) (v1.150.0) for editing and coding this repository's markdown files
+- [GitHub website](https://github.com/) and [GitHub Desktop](https://github.com/apps/desktop) (v4.0.1) for storing, editing, uploading, and displaying all documentation for this repository
 
 ### 20. Future Changes
 If you want to make any configuation changes, check official [ArduPilot](https://ardupilot.org/rover/) and [Mission Planner](https://ardupilot.org/planner/) documentation for help. Since ArduPilot and Mission Planner are both popular and open-source, it's also easy and possible to search elsewhere online for how and which parameters should be changed.
