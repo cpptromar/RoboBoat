@@ -1,8 +1,10 @@
 # RoboBoat
 
-Our RoboBoat protoype is an unmanned RC boat with autonomous capabilities which is otherwise known as an Autonomous Surface Vehicle (ASV). Designed and constructed for our Cal Poly Pomona Senior Design Project, it is intended to be a foundation for creating an eligible future competitor for the annual [RoboBoat Competition](https://roboboat.org/) (requirements found in [guidebook resource](https://robonation.gitbook.io/roboboat-resources)). The boat's current autonomy level is classified as low since it operates using GPS-based waypoint navigation and has an RC override for users to take control at any time.  However, planned future improvements will increase the autonomy level with the addition of object detection and object avoidance capabilities.
+## [[Report](https://github.com/cpptromar/RoboBoat/blob/main/reports-posters-presentations/Roboboat-Final-Report.pdf)] [[Poster](https://github.com/cpptromar/RoboBoat/blob/main/reports-posters-presentations/IEEESCSETech2026_Poster_RoboBoat.pdf)] [[Presentation](https://github.com/cpptromar/RoboBoat/blob/main/reports-posters-presentations/ASV%20Presentation%20for%20IEEE%20(2026-11-12).pdf)]
 
-This repository is the documentation of our work including tutorials for future contributors. Search through all folders and files in this repository for information. This includes videos in their higher quality forms before compression/clipping due to GitHub file size limitations and for accessibility/embedding in this README page. All files that cannot be previewed on GitHub can be downloaded and viewed with third-party applications such as a modern web browser.
+Our RoboBoat protoype is an unmanned RC boat with autonomous capabilities which is otherwise known as an Autonomous Surface Vehicle (ASV). Designed and constructed for our Cal Poly Pomona Senior Design Project, it is intended to be a foundation for creating an eligible future competitor for the annual [RoboBoat Competition](https://roboboat.org/) (requirements found in [guidebook resource](https://robonation.gitbook.io/roboboat-resources)). The boat's current autonomy level is classified as low since it operates using GPS-based waypoint navigation and has an RC override for users to take control at any time.  However, proposed future improvements will increase the autonomy level with the addition of object detection and object avoidance capabilities.
+
+This repository is the documentation of our work including tutorials for future contributors. Search through all folders and files in this repository for information. This includes some videos in higher quality forms before compression/clipping due to GitHub file size limitations and for accessibility/embedding in this README page. If an image/video/audio file isn't loading or playing smoothly, try refreshing the page. All files that cannot be previewed on GitHub can be downloaded and viewed with third-party applications such as a modern web browser.
 
 <div align="center">
 <img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Hull-on-Water.jpg" width="500" alt="RoboBoat on Water">
@@ -516,6 +518,7 @@ After all the trips are done, logs can be extracted to get quantifiable data and
       - The different categories of flight data messages can be filtered and then, exported in csv file format
         - FMT (format) provides the names for the parameters' columns by message type
         - battery-output.csv example can be downloaded from [here](https://github.com/cpptromar/RoboBoat/blob/main/test-logs/DataFlash/Test-2-on-11-07-2026/battery-output.csv)
+        - Spreadsheet software can be used to turn the data into graphs/table/charts
       
       <div align="center">
       <img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/battery-output.png" width="600" alt="Battery Flight Data Messages">
@@ -555,6 +558,13 @@ After all the trips are done, logs can be extracted to get quantifiable data and
     - Watch [Telemetry-kmz-Compressed.mp4](https://github.com/cpptromar/RoboBoat/blob/main/docs/images-and-videos/Telemetry-kmz-Compressed.mp4) below to observe the process of taking the kmz file derived from the telemetry log, importing it into Google Earth, and parsing through which paths are the successful ones
       
       https://github.com/user-attachments/assets/acf48695-a106-43e3-89cf-e5d3dc5075f1
+
+      <div align="center">
+      <img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Google-Earth-Telemetry-Paths.png" width="600" alt="AUTO and MANUAL Paths Recorded by Telemetry Log">
+      
+      _AUTO and MANUAL Paths Recorded by Telemetry Log_
+      
+      </div>
       
       - Watch [Telemetry-kmz.mp4](https://github.com/cpptromar/RoboBoat/blob/main/docs/images-and-videos/Telemetry-kmz.mp4) for better quality
       - After importing a local kml/kmz file [Test 2 2026-11-07 (Main).tlog.kmz](https://github.com/cpptromar/RoboBoat/blob/main/test-logs/Telemetry/Test-2-on-11-07-2026/Test%202%202026-11-07%20(Main).tlog.kmz), Google Earth will show all location points in "Points 1" folder. It also numbered and showed all paths that the boat took every time the operational mode switched between AUTO and MANUAL
@@ -563,6 +573,17 @@ After all the trips are done, logs can be extracted to get quantifiable data and
     - Watch [DataFlash-kmz-Compressed.mp4](https://github.com/cpptromar/RoboBoat/blob/main/docs/images-and-videos/DataFlash-kmz-Compressed.mp4) below to observe the process of taking the kmz file derived from the dataflash log, importing it into Google Earth, parsing through which paths are the successful ones, and figuring out which waypoints belong to the relevant mission
       
       https://github.com/user-attachments/assets/e4e65c5d-463f-4ea5-98f2-5c34fa85dcd2
+
+      <table align="center">
+        <tr>
+          <td align="center"><img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Google-Earth-DataFlash-Paths-Waypoints.png" width="500" alt="Waypoints, AUTO, and MANUAL Paths Recorded by DataFlash Log"></td>
+          <td align="center"><img src="https://cdn.jsdelivr.net/gh/cpptromar/RoboBoat@main/docs/images-and-videos/Google-Earth-DataFlash-Paths.png" width="600" alt="Overall, AUTO, and MANUAL Paths Recorded by DataFlash Log"></td>
+        </tr>
+        <tr>
+          <td align="center">Waypoints, AUTO, and MANUAL Paths Recorded by DataFlash Log</td>
+          <td align="center">Overall, AUTO, and MANUAL Paths Recorded by DataFlash Log</td>
+        </tr>
+      </table>
       
       - Watch [DataFlash-kmz.mp4](https://github.com/cpptromar/RoboBoat/blob/main/docs/images-and-videos/DataFlash-kmz.mp4) for better quality
       - After importing a local kml/kmz file [2026-11-07 12-45-36 (main).kmz](https://github.com/cpptromar/RoboBoat/blob/main/test-logs/DataFlash/Test-2-on-11-07-2026/2026-11-07%2012-45-36%20(main).kmz), Google Earth will show and number all paths that the boat took every time the operational mode switched between AUTO and MANUAL. It will also show the waypoints of every mission written on the Pixhawk so they correspond to the waypoints text files numbered 0 to 24. Both types of data will also display altitude as if the vehicle is a flying drone even though it's irrelevant for our boat.
@@ -575,16 +596,31 @@ For the benefit of future contributors and for remembering the work done through
 - Photos and videos of progress and improvements on the boat's physcial components and its systems (found [here](https://github.com/cpptromar/RoboBoat/tree/main/docs/images-and-videos))
 - Notes on project set up, all parts, and parameter changes (found [here](https://github.com/cpptromar/RoboBoat/tree/main/docs/original-notes))
 - param files for ArduPilot's parameters
+  - Helps track configuration changes to default firmware parameters
   - The final set of parameters as of November 10, 2026, have been saved made available for download [here](https://github.com/cpptromar/RoboBoat/blob/main/Full-Parameters-List-(11-10-26).param)
-- Telemetry and DataFlash logs for all testing sessions
-  - Including the files that are derived from such logs
+- Telemetry and DataFlash logs for all testing sessions including the files that are derived from such logs (found [here](https://github.com/cpptromar/RoboBoat/tree/main/test-logs))
 
-### 20. Future Changes and Improvements
-If you want to make any configuation changes, check official [ArduPilot](https://ardupilot.org/rover/) and [Mission Planner](https://ardupilot.org/planner/index.html) documentation for help. Since ArduPilot/Mission Planner are both popular and open-source, it's also easy and possible to search elsewhere online for how and which parameters should be changed.
+Be aware of limitations for GitHub free users:
+- Some videos couldn't be uploaded to the repository in original high quality form because of GitHub's 100MiB file size limit so they were only uploaded after being clipped/compressed/and sped up using third-party tools
+- Videos embedded into this README were added by going into edit mode on the GitHub website and dragging them from a local folder over to the in-page md (markdown) file editor. This is a method with a 10MiB file size limit that uploads the video to GitHub. Then, it creates a unique user-attachment URL that allows for the video to play on the README page.
+- The DataFlash log for testing session 2 was too large to be uploaded by itself to the repository so it had to be compressed into a zip file first. It must be extracted before it can be analyzed
 
-## Contribution
+Tools used for documentation of this project:
+- Smartphone cameras for photos and videos
+- Office suite productivity software such as [Microsoft Office Online](https://www.microsoft.com/en-us/microsoft-365/free-office-online-for-the-web) and [LibreOffice](https://www.libreoffice.org/download/) for taking notes, writing reports, creating presentations, and viewing documents
+- Microsoft Paint, Snipping Tool, and [Photopea](https://www.photopea.com/) for taking screenshots and editing images
+- [OBS (Open Broadcaster Software)](https://obsproject.com/) for screen recordings
+- [Google Earth](https://earth.google.com/web/) for viewing kmz files
+- [Online Video Cutter](https://online-video-cutter.com/), [OnlineConverter.com](https://www.onlineconverter.com/), [OpenReplay Video Compressor](https://openreplay.com/tools/video-compressor/), and [FreeConvert Video Compressor](https://www.freeconvert.com/video-compressor) were used to convert, clip, compress, and otherwise edit videos
+- [Overleaf](https://www.overleaf.com/) for creating reports
+- [Canva Whiteboard](https://www.canva.com/online-whiteboard/) for creating diagrams
 
-2026  
+### 20. Future Changes
+If you want to make any configuation changes, check official [ArduPilot](https://ardupilot.org/rover/) and [Mission Planner](https://ardupilot.org/planner/) documentation for help. Since ArduPilot and Mission Planner are both popular and open-source, it's also easy and possible to search elsewhere online for how and which parameters should be changed.
+
+## Contributions
+
+Spring 2026 to Fall 2026:  
 Manuel Castañon  
 Rachel Soohoo - [rjsoohoo](https://github.com/rjsoohoo) on GitHub  
 Crystal Zamora
@@ -592,6 +628,9 @@ Crystal Zamora
 Cal Poly Pomona Advisor:  
 Dr. Tamer Omar
 
-Future contributors to be added...
+### 2026 development is complete, but future improvements are coming...
 
-### Updates coming soon...
+Fall 2026 to Spring 2027:  
+Christopher Shank
+
+Future contributors to be added...
